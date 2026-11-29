@@ -27,7 +27,8 @@ from . import momentum_filter, robustness
 from .engine import summarize
 from .tradestore import read_trades, write_trades
 from .run_all import RESULTS, VIDEOS
-from .strategies import (ha_psar, nr7, pre_holiday, tradedots_breakout,
+from .strategies import (bb_breakout_tc, cvr3_vix, last_stochastic, sr_trend,
+                         ha_psar, nr7, pre_holiday, tradedots_breakout,
                          chartart_stoch_rsi, macd_reloaded, six_month_macd, slope_performance,
                          bollinger_pb_mfi, chartart_macd_stoch, fractal_breakout, fw_pullback,
                          double7, ichimoku_tradepro, qs_5tage_tief, serdar_ao_stoch, stoch_pop,
@@ -138,6 +139,22 @@ def jobs_for(U):
         ("NR7 Schluss", lambda: nr7.run(U, exit_rule="close")),
         ("Vergleich NR7 Gewinn", lambda: nr7.run(U, baseline=True)),
         ("Vergleich NR7 Schluss", lambda: nr7.run(U, baseline=True, exit_rule="close")),
+        ("SR Trend", lambda: sr_trend.run(U)),
+        ("SR Trend Long", lambda: sr_trend.run(U, shorts=False)),
+        ("Vergleich SR Trend", lambda: sr_trend.run(U, baseline=True)),
+        ("Vergleich SR Trend Long", lambda: sr_trend.run(U, baseline=True, shorts=False)),
+        ("TC BB", lambda: bb_breakout_tc.run(U)),
+        ("TC BB Long", lambda: bb_breakout_tc.run(U, shorts=False)),
+        ("Vergleich TC BB", lambda: bb_breakout_tc.run(U, baseline=True)),
+        ("Vergleich TC BB Long", lambda: bb_breakout_tc.run(U, baseline=True, shorts=False)),
+        ("CVR3", lambda: cvr3_vix.run(U)),
+        ("CVR3 Long", lambda: cvr3_vix.run(U, shorts=False)),
+        ("CVR3 3 Tage", lambda: cvr3_vix.run(U, exit_rule="3")),
+        ("Vergleich CVR3", lambda: cvr3_vix.run(U, baseline=True)),
+        ("LastStoch", lambda: last_stochastic.run(U)),
+        ("LastStoch Long", lambda: last_stochastic.run(U, shorts=False)),
+        ("Vergleich LastStoch", lambda: last_stochastic.run(U, baseline=True)),
+        ("Vergleich LastStoch Long", lambda: last_stochastic.run(U, baseline=True, shorts=False)),
     ]
 
 
