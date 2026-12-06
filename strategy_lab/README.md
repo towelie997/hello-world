@@ -48,130 +48,146 @@ im großen Test als `big/trades-01.csv.gz`, `-02` … in Teilen unter 100 MB),
   dieselben Ein- und Ausstiegsregeln ohne das besondere Signal der Quelle. Ist die
   Strategie nicht besser als ihr Vergleich, bringt das Signal nichts.
 
-## Rangliste (Stand 22.11.2026)
+## Rangliste (Stand 29.11.2026)
 
 > Schneller Vortest mit 26 Werten (`run_all`). Für Tages-/Wochenstrategien zählt die
 > Tabelle im Abschnitt **„Großer Test: 200 Werte aus S&P 500 und DAX“** weiter unten.
 
 | Strategie | Quelle | Daten | Trades | Treffer | Ø je Trade | Profit-Faktor | Max. DD |
 |---|---|---|---|---|---|---|---|
-| ChartSchool Slope Performance Trend (1M) | [StockCharts ChartSchool](https://chartschool.stockcharts.com/table-of-contents/trading-strategies-and-models/trading-strategies/slope-performance-trend) | Monatsschlusskurse seit 2005 | 183 | 59,6 % | +21,39 R | **10,10** | −38 R |
-| Vergleich: nur 12-Monats-Steigung des Kurses (1M) | – | Monatsschlusskurse seit 2005 | 243 | 53,1 % | +15,44 R | **6,50** | −60 R |
-| ChartArt MACD + SMA200 (1d, nur Long) | [TV: ChartArt](https://www.tradingview.com/script/yMCa3XZD/) | Tageskerzen seit 2005 | 182 | 52,2 % | +19,99 R | **6,31** | −85 R |
-| ChartArt Bollinger + RSI (1d, nur Long) | [TV: ChartArt](https://www.tradingview.com/script/uCV8I4xA/) | Tageskerzen seit 2005 | 146 | 76,7 % | +5,64 R | **5,04** | −85 R |
-| TradeDots Kurs + Volumen-Ausbruch (1d) | [TV: TradeDots](https://www.tradingview.com/script/jc2hs2qK/) | Tageskerzen seit 2005 | 232 | 49,1 % | +8,60 R | **4,58** | −51 R |
-| ChartArt Golden Cross (1d) | [TV: ChartArt](https://www.tradingview.com/script/6ZReHYKn/) | Tageskerzen seit 2005 | 393 | 48,3 % | +8,39 R | **4,24** | −90 R |
-| Weinstein Stufe 2 (1w) | [Trade With Trend (Weinstein)](https://youtu.be/Ux_uuOj-gKs) | Wochenkerzen seit 2005 | 278 | 48,2 % | +0,96 R | **4,22** | −10 R |
-| Vergleich: Stufe 2 ohne rel. Stärke (1w) | – | Wochenkerzen seit 2005 | 334 | 44,3 % | +0,86 R | **3,86** | −13 R |
-| ChartArt Stochastik + RSI (1d, nur Long) | [TV: ChartArt](https://www.tradingview.com/script/IGJPEi7L/) | Tageskerzen seit 2005 | 280 | 76,1 % | +4,33 R | **3,72** | −153 R |
-| Vergleich: 60-Tage-Ausbruch ohne Volumen (1d) | – | Tageskerzen seit 2005 | 575 | 38,8 % | +5,33 R | **3,56** | −99 R |
-| ChartArt MACD + Stochastik (1d, nur Long) | [TV: ChartArt](https://www.tradingview.com/script/G5ro3y87/) | Tageskerzen seit 2005 | 87 | 73,6 % | +5,99 R | **3,48** | −39 R |
-| Moving Momentum (1d, nur Long) | [StockCharts ChartSchool (A. Hill)](https://chartschool.stockcharts.com/table-of-contents/trading-strategies-and-models/trading-strategies/moving-momentum) | Tageskerzen seit 2005 | 587 | 35,1 % | +1,15 R | **2,93** | −30 R |
-| Sy Harding Six-Month Cycle MACD (1d) | [StockCharts ChartSchool (Sy Harding)](https://chartschool.stockcharts.com/table-of-contents/trading-strategies-and-models/trading-strategies/six-month-cycle-macd) | Tageskerzen seit 2005 | 583 | 65,5 % | +3,56 R | **2,86** | −134 R |
-| Vergleich: Kurs kreuzt SMA200 (1d) | – | Tageskerzen seit 2005 | 2143 | 26,1 % | +1,31 R | **2,76** | −89 R |
-| Vergleich: Saison 16.10.–20.04. ohne MACD (1d) | – | Tageskerzen seit 2005 | 584 | 65,4 % | +3,39 R | **2,75** | −126 R |
-| Vergleich: 6-Wochen-Hoch-Ausbruch (1w) | – | Wochenkerzen seit 2005 | 1157 | 35,4 % | +0,97 R | **2,66** | −61 R |
-| Squeeze + EMA21/34 (1w) | [BrandonTrades](https://youtu.be/OKl208tuiIs) | Wochenkerzen seit 2005 | 579 | 34,0 % | +1,12 R | **2,44** | −31 R |
-| ChartArt MACD + SMA200 (1d) | [TV: ChartArt](https://www.tradingview.com/script/yMCa3XZD/) | Tageskerzen seit 2005 | 354 | 38,4 % | +7,60 R | **2,41** | −204 R |
-| Vergleich: EMA21/34 ohne Squeeze (1w) | – | Wochenkerzen seit 2005 | 1290 | 30,2 % | +1,20 R | **2,41** | −90 R |
+| ChartSchool Slope Performance Trend (1M) | [StockCharts ChartSchool](https://chartschool.stockcharts.com/table-of-contents/trading-strategies-and-models/trading-strategies/slope-performance-trend) | Monatsschlusskurse seit 2005 | 183 | 60,1 % | +21,67 R | **10,41** | −35 R |
+| Vergleich: nur 12-Monats-Steigung des Kurses (1M) | – | Monatsschlusskurse seit 2005 | 243 | 53,1 % | +15,65 R | **6,65** | −54 R |
+| ChartArt MACD + SMA200 (1d, nur Long) | [TV: ChartArt](https://www.tradingview.com/script/yMCa3XZD/) | Tageskerzen seit 2005 | 182 | 53,8 % | +20,43 R | **6,53** | −85 R |
+| ChartArt Bollinger + RSI (1d, nur Long) | [TV: ChartArt](https://www.tradingview.com/script/uCV8I4xA/) | Tageskerzen seit 2005 | 147 | 76,2 % | +5,66 R | **5,15** | −85 R |
+| TradeDots Kurs + Volumen-Ausbruch (1d) | [TV: TradeDots](https://www.tradingview.com/script/jc2hs2qK/) | Tageskerzen seit 2005 | 232 | 49,1 % | +8,62 R | **4,59** | −51 R |
+| ChartArt Golden Cross (1d) | [TV: ChartArt](https://www.tradingview.com/script/6ZReHYKn/) | Tageskerzen seit 2005 | 393 | 48,6 % | +8,51 R | **4,33** | −90 R |
+| Weinstein Stufe 2 (1w) | [Trade With Trend (Weinstein)](https://youtu.be/Ux_uuOj-gKs) | Wochenkerzen seit 2005 | 278 | 48,2 % | +0,96 R | **4,25** | −10 R |
+| Vergleich: Stufe 2 ohne rel. Stärke (1w) | – | Wochenkerzen seit 2005 | 334 | 44,3 % | +0,86 R | **3,88** | −13 R |
+| ChartArt Stochastik + RSI (1d, nur Long) | [TV: ChartArt](https://www.tradingview.com/script/IGJPEi7L/) | Tageskerzen seit 2005 | 285 | 76,8 % | +4,32 R | **3,83** | −153 R |
+| ChartArt MACD + Stochastik (1d, nur Long) | [TV: ChartArt](https://www.tradingview.com/script/G5ro3y87/) | Tageskerzen seit 2005 | 87 | 73,6 % | +6,20 R | **3,64** | −39 R |
+| Vergleich: 60-Tage-Ausbruch ohne Volumen (1d) | – | Tageskerzen seit 2005 | 575 | 39,1 % | +5,37 R | **3,60** | −99 R |
+| Sy Harding Six-Month Cycle MACD (1d) | [StockCharts ChartSchool (Sy Harding)](https://chartschool.stockcharts.com/table-of-contents/trading-strategies-and-models/trading-strategies/six-month-cycle-macd) | Tageskerzen seit 2005 | 583 | 66,2 % | +3,66 R | **2,98** | −134 R |
+| Moving Momentum (1d, nur Long) | [StockCharts ChartSchool (A. Hill)](https://chartschool.stockcharts.com/table-of-contents/trading-strategies-and-models/trading-strategies/moving-momentum) | Tageskerzen seit 2005 | 587 | 35,1 % | +1,16 R | **2,94** | −30 R |
+| Vergleich: Saison 16.10.–20.04. ohne MACD (1d) | – | Tageskerzen seit 2005 | 584 | 66,1 % | +3,50 R | **2,87** | −126 R |
+| Vergleich: Kurs kreuzt SMA200 (1d) | – | Tageskerzen seit 2005 | 2146 | 26,3 % | +1,32 R | **2,77** | −89 R |
+| Vergleich: 6-Wochen-Hoch-Ausbruch (1w) | – | Wochenkerzen seit 2005 | 1157 | 35,4 % | +0,98 R | **2,66** | −61 R |
+| ChartArt MACD + SMA200 (1d) | [TV: ChartArt](https://www.tradingview.com/script/yMCa3XZD/) | Tageskerzen seit 2005 | 354 | 38,4 % | +7,78 R | **2,44** | −204 R |
+| Squeeze + EMA21/34 (1w) | [BrandonTrades](https://youtu.be/OKl208tuiIs) | Wochenkerzen seit 2005 | 581 | 33,9 % | +1,11 R | **2,44** | −31 R |
+| Vergleich: EMA21/34 ohne Squeeze (1w) | – | Wochenkerzen seit 2005 | 1293 | 30,2 % | +1,21 R | **2,42** | −90 R |
+| Vergleich: RSI kreuzt 30/70 (1d, nur Long) | – | Tageskerzen seit 2005 | 524 | 72,7 % | +1,88 R | **2,31** | −171 R |
 | Vergleich: umgekehrte Saison 20.04.–16.10. (1d) | – | Tageskerzen seit 2005 | 560 | 60,2 % | +2,82 R | **2,26** | −263 R |
-| Vergleich: RSI kreuzt 30/70 (1d, nur Long) | – | Tageskerzen seit 2005 | 520 | 72,3 % | +1,84 R | **2,25** | −171 R |
-| TradingLab Bollinger + RSI (1d, nur Long) | [TradingLab](https://youtu.be/pCmJ8wsAS_w) | Tageskerzen seit 2005 | 418 | 72,5 % | +0,76 R | **1,97** | −99 R |
-| QS 3 Swing-Regeln (SPY, 1d) | [Quantified Strategies](https://youtu.be/lKzoUptU2io) | SPY Tageskerzen seit 2005 | 531 | 70,8 % | +0,32 R | **1,90** | −17 R |
-| QS/Connors %b 3 Tage (1d) | [Quantified Strategies (Connors)](https://youtu.be/gX8FjjKR7ec) | Tageskerzen seit 2005 | 1121 | 72,9 % | +0,32 R | **1,88** | −25 R |
-| Wochen-Ausbruch + MACD-Ausstieg (1w) | [Financial Wisdom](https://youtu.be/tPjz1esBQVc) | Wochenkerzen seit 2005 | 809 | 36,6 % | +0,48 R | **1,87** | −32 R |
-| Vergleich: Moving Momentum ohne Stochastik (1d) | – | Tageskerzen seit 2005 | 1398 | 25,8 % | +0,57 R | **1,83** | −78 R |
-| QS 5 Regeln (SPY, 1d) | [Quantified Strategies](https://youtu.be/KuXV0LRfJx8) | SPY Tageskerzen seit 2005 | 630 | 73,3 % | +0,25 R | **1,77** | −18 R |
-| Connors RSI(2) (1d) | Connors & Alvarez (Buch 2008) | Tageskerzen seit 2005 | 2004 | 69,5 % | +0,28 R | **1,75** | −45 R |
-| Trade Pro Ichimoku (1d, nur Long) | [Trade Pro](https://youtu.be/KE_SAzserLE) | Tageskerzen seit 2005 | 1086 | 47,5 % | +0,41 R | **1,75** | −40 R |
-| KivancOzbilgic SuperTrend (1d, nur Long) | [TV: KivancOzbilgic](https://www.tradingview.com/script/P5Gu6F8k/) | Tageskerzen seit 2005 | 2105 | 44,0 % | +0,92 R | **1,73** | −174 R |
-| Moving Momentum (1d) | [StockCharts ChartSchool (A. Hill)](https://chartschool.stockcharts.com/table-of-contents/trading-strategies-and-models/trading-strategies/moving-momentum) | Tageskerzen seit 2005 | 1103 | 27,3 % | +0,44 R | **1,67** | −73 R |
-| Turtles tmr0 (1d, nur Long) | [TV: tmr0](https://www.tradingview.com/script/Q1O23zJP/) | Tageskerzen seit 2005 | 4762 | 44,1 % | +0,68 R | **1,66** | −208 R |
-| QS/Connors R3 (1d) | [Quantified Strategies (Connors)](https://youtu.be/gX8FjjKR7ec) | Tageskerzen seit 2005 | 3619 | 71,3 % | +0,27 R | **1,63** | −74 R |
-| QS/Connors RSI(5) 30/50 (1d) | [Quantified Strategies (Connors)](https://youtu.be/gX8FjjKR7ec) | Tageskerzen seit 2005 | 2842 | 71,5 % | +0,29 R | **1,59** | −95 R |
+| TradeChartist BB Breakout (1d, nur Long) | [TV: TradeChartist](https://www.tradingview.com/script/GKgxKjlC/) | Tageskerzen seit 2005 | 1295 | 42,7 % | +1,73 R | **2,16** | −166 R |
+| TradingLab Bollinger + RSI (1d, nur Long) | [TradingLab](https://youtu.be/pCmJ8wsAS_w) | Tageskerzen seit 2005 | 420 | 72,6 % | +0,78 R | **2,03** | −99 R |
+| QS 3 Swing-Regeln (SPY, 1d) | [Quantified Strategies](https://youtu.be/lKzoUptU2io) | SPY Tageskerzen seit 2005 | 531 | 70,8 % | +0,32 R | **1,93** | −17 R |
+| ChartSchool Last Stochastic (1d, nur Long) | [StockCharts ChartSchool](https://chartschool.stockcharts.com/table-of-contents/trading-strategies-and-models/trading-strategies/the-last-stochastic-technique) | Tageskerzen seit 2005 | 2268 | 38,8 % | +0,84 R | **1,90** | −138 R |
+| Vergleich: SR-Trendwechsel ohne Ausbruch (1d, nur Long) | – | Tageskerzen seit 2005 | 2058 | 41,6 % | +1,08 R | **1,89** | −162 R |
+| QS/Connors %b 3 Tage (1d) | [Quantified Strategies (Connors)](https://youtu.be/gX8FjjKR7ec) | Tageskerzen seit 2005 | 1121 | 73,0 % | +0,32 R | **1,89** | −25 R |
+| Wochen-Ausbruch + MACD-Ausstieg (1w) | [Financial Wisdom](https://youtu.be/tPjz1esBQVc) | Wochenkerzen seit 2005 | 809 | 36,6 % | +0,49 R | **1,88** | −32 R |
+| pmk07 SR Trend (1d, nur Long) | [TV: pmk07](https://www.tradingview.com/script/hwHKYkE0/) | Tageskerzen seit 2005 | 1758 | 44,8 % | +1,16 R | **1,88** | −153 R |
+| Vergleich: Moving Momentum ohne Stochastik (1d) | – | Tageskerzen seit 2005 | 1400 | 25,6 % | +0,57 R | **1,83** | −78 R |
+| QS 5 Regeln (SPY, 1d) | [Quantified Strategies](https://youtu.be/KuXV0LRfJx8) | SPY Tageskerzen seit 2005 | 630 | 73,3 % | +0,26 R | **1,80** | −18 R |
+| Connors RSI(2) (1d) | – | Tageskerzen seit 2005 | 2005 | 69,6 % | +0,28 R | **1,76** | −45 R |
+| Trade Pro Ichimoku (1d, nur Long) | [Trade Pro](https://youtu.be/KE_SAzserLE) | Tageskerzen seit 2005 | 1086 | 47,7 % | +0,41 R | **1,76** | −40 R |
+| KivancOzbilgic SuperTrend (1d, nur Long) | [TV: KivancOzbilgic](https://www.tradingview.com/script/P5Gu6F8k/) | Tageskerzen seit 2005 | 2105 | 44,0 % | +0,93 R | **1,73** | −174 R |
+| Vergleich: Kurs kreuzt SMA55 (1d, nur Long) | – | Tageskerzen seit 2005 | 4691 | 30,1 % | +0,46 R | **1,69** | −174 R |
+| Moving Momentum (1d) | [StockCharts ChartSchool (A. Hill)](https://chartschool.stockcharts.com/table-of-contents/trading-strategies-and-models/trading-strategies/moving-momentum) | Tageskerzen seit 2005 | 1103 | 27,3 % | +0,44 R | **1,68** | −73 R |
+| Turtles tmr0 (1d, nur Long) | [TV: tmr0](https://www.tradingview.com/script/Q1O23zJP/) | Tageskerzen seit 2005 | 4763 | 44,2 % | +0,69 R | **1,67** | −208 R |
+| QS/Connors R3 (1d) | [Quantified Strategies (Connors)](https://youtu.be/gX8FjjKR7ec) | Tageskerzen seit 2005 | 3619 | 71,3 % | +0,27 R | **1,64** | −74 R |
+| QS/Connors RSI(5) 30/50 (1d) | [Quantified Strategies (Connors)](https://youtu.be/gX8FjjKR7ec) | Tageskerzen seit 2005 | 2844 | 71,5 % | +0,30 R | **1,61** | −95 R |
+| Vergleich: Stochastik(39) kreuzt 50 (1d, nur Long) | – | Tageskerzen seit 2005 | 5348 | 30,9 % | +0,40 R | **1,59** | −240 R |
 | KivancOzbilgic MACD ReLoaded (1d, nur Long) | [TV: KivancOzbilgic](https://www.tradingview.com/script/VO6DY8s1/) | Tageskerzen seit 2005 | 2919 | 40,5 % | +0,61 R | **1,56** | −169 R |
-| QS/Connors 4 von 5 Tagen runter (1d) | [Quantified Strategies (Connors)](https://youtu.be/gX8FjjKR7ec) | Tageskerzen seit 2005 | 4041 | 69,8 % | +0,20 R | **1,53** | −49 R |
-| Vergleich: EMA21/34 ohne Squeeze (1d) | – | Tageskerzen seit 2005 | 6424 | 27,0 % | +0,48 R | **1,49** | −380 R |
-| Connors Double 7s (1d) | [StatOasis (Connors)](https://youtu.be/2CwM3u_8daY) | Tageskerzen seit 2005 | 4748 | 70,5 % | +0,28 R | **1,47** | −169 R |
-| QS/Connors 3 Tage tiefere Hochs/Tiefs (1d) | [Quantified Strategies (Connors)](https://youtu.be/gX8FjjKR7ec) | Tageskerzen seit 2005 | 2648 | 70,4 % | +0,18 R | **1,46** | −51 R |
-| Glow Ribbon Flip (1d, nur Long) | [TV: blitz_locked](https://www.tradingview.com/script/OUOx3rYT/) | Tageskerzen seit 2005 | 2442 | 40,4 % | +0,18 R | **1,45** | −44 R |
-| QuantNomad Heikin-Ashi PSAR (1d, nur Long) | [TV: QuantNomad](https://www.tradingview.com/script/0iKy7lyG/) | Tageskerzen seit 2005 | 4831 | 46,7 % | +0,42 R | **1,44** | −208 R |
+| QS/Connors 4 von 5 Tagen runter (1d) | [Quantified Strategies (Connors)](https://youtu.be/gX8FjjKR7ec) | Tageskerzen seit 2005 | 4044 | 69,8 % | +0,21 R | **1,55** | −49 R |
+| Vergleich: EMA21/34 ohne Squeeze (1d) | – | Tageskerzen seit 2005 | 6429 | 27,1 % | +0,48 R | **1,49** | −380 R |
+| Connors Double 7s (1d) | [StatOasis (Connors)](https://youtu.be/2CwM3u_8daY) | Tageskerzen seit 2005 | 4748 | 70,5 % | +0,29 R | **1,48** | −169 R |
+| QS/Connors 3 Tage tiefere Hochs/Tiefs (1d) | [Quantified Strategies (Connors)](https://youtu.be/gX8FjjKR7ec) | Tageskerzen seit 2005 | 2648 | 70,5 % | +0,18 R | **1,46** | −51 R |
+| QuantNomad Heikin-Ashi PSAR (1d, nur Long) | [TV: QuantNomad](https://www.tradingview.com/script/0iKy7lyG/) | Tageskerzen seit 2005 | 4834 | 46,7 % | +0,42 R | **1,45** | −208 R |
+| Glow Ribbon Flip (1d, nur Long) | [TV: blitz_locked](https://www.tradingview.com/script/OUOx3rYT/) | Tageskerzen seit 2005 | 2442 | 40,5 % | +0,19 R | **1,45** | −44 R |
+| Vergleich: MACD-Histogramm kreuzt 0 (1d, nur Long) | – | Tageskerzen seit 2005 | 5614 | 40,0 % | +0,34 R | **1,43** | −168 R |
 | EMA200 + RSI + Engulfing (1d) | [TradingLab](https://youtu.be/XBcMiYK7qYY) | Tageskerzen seit 2005 | 1610 | 42,4 % | +0,26 R | **1,43** | −25 R |
-| Vergleich: MACD-Histogramm kreuzt 0 (1d, nur Long) | – | Tageskerzen seit 2005 | 5609 | 40,0 % | +0,33 R | **1,42** | −168 R |
 | Squeeze + EMA21/34 (1d) | [BrandonTrades](https://youtu.be/OKl208tuiIs) | Tageskerzen seit 2005 | 2599 | 29,6 % | +0,36 R | **1,40** | −139 R |
-| QS 3 Swing-Regeln (1d) | [Quantified Strategies](https://youtu.be/lKzoUptU2io) | Tageskerzen seit 2005 | 13585 | 67,1 % | +0,17 R | **1,39** | −125 R |
-| Vergleich: Kurs kreuzt EMA20 (1d, nur Long) | – | Tageskerzen seit 2005 | 9115 | 33,5 % | +0,21 R | **1,38** | −247 R |
-| QS/Connors Double 5 (1d) | [Quantified Strategies (Connors)](https://youtu.be/gX8FjjKR7ec) | Tageskerzen seit 2005 | 7015 | 69,7 % | +0,18 R | **1,36** | −144 R |
-| Vergleich: PSAR auf normalen Kerzen (1d, nur Long) | – | Tageskerzen seit 2005 | 5226 | 45,2 % | +0,34 R | **1,36** | −248 R |
+| Vergleich: Kurs kreuzt EMA20 (1d, nur Long) | – | Tageskerzen seit 2005 | 9121 | 33,5 % | +0,21 R | **1,39** | −247 R |
+| QS 3 Swing-Regeln (1d) | [Quantified Strategies](https://youtu.be/lKzoUptU2io) | Tageskerzen seit 2005 | 13589 | 67,1 % | +0,17 R | **1,39** | −125 R |
+| Vergleich: PSAR auf normalen Kerzen (1d, nur Long) | – | Tageskerzen seit 2005 | 5228 | 45,2 % | +0,34 R | **1,37** | −248 R |
+| QS/Connors Double 5 (1d) | [Quantified Strategies (Connors)](https://youtu.be/gX8FjjKR7ec) | Tageskerzen seit 2005 | 7015 | 69,7 % | +0,19 R | **1,37** | −144 R |
 | Bollinger %B + MFI (1d, nur Long) | [StockCharts ChartSchool (Bollinger)](https://chartschool.stockcharts.com/table-of-contents/trading-strategies-and-models/trading-strategies/percent-b-money-flow) | Tageskerzen seit 2005 | 1114 | 41,8 % | +0,14 R | **1,35** | −26 R |
 | ChartSchool Stochastic Pop (1d, nur Long) | [StockCharts ChartSchool](https://chartschool.stockcharts.com/table-of-contents/trading-strategies-and-models/trading-strategies/stochastic-pop-and-drop) | Tageskerzen seit 2005 | 623 | 40,8 % | +0,10 R | **1,34** | −20 R |
-| Vergleich: grüne Kerze > EMA200 (1d) | – | Tageskerzen seit 2005 | 4273 | 40,6 % | +0,21 R | **1,33** | −69 R |
-| QS 5 Regeln (1d) | [Quantified Strategies](https://youtu.be/KuXV0LRfJx8) | Tageskerzen seit 2005 | 14699 | 67,9 % | +0,14 R | **1,32** | −166 R |
-| Vergleich: 5-Tage-Tief ohne Zeitstopp (1d) | – | Tageskerzen seit 2005 | 12596 | 66,9 % | +0,13 R | **1,30** | −157 R |
-| Vergleich: Fraktal-Ausbruch ohne Trendfilter (1d) | – | Tageskerzen seit 2005 | 12131 | 53,4 % | +0,18 R | **1,29** | −346 R |
-| Vergleich: Kauf nach rotem Tag (1d) | – | Tageskerzen seit 2005 | 22798 | 67,5 % | +0,12 R | **1,27** | −214 R |
-| Vergleich: roter Tag > SMA200 (1d) | – | Tageskerzen seit 2005 | 19532 | 67,3 % | +0,08 R | **1,25** | −121 R |
-| Vergleich: Umkehrtag im Aufwärtstrend (1d) | – | Tageskerzen seit 2005 | 5712 | 24,6 % | +0,18 R | **1,22** | −130 R |
-| QS 5-Tage-Tief + Zeitstopp (1d) | [Quantified Strategies](https://youtu.be/UkoTdKV65yk) | Tageskerzen seit 2005 | 14627 | 63,6 % | +0,08 R | **1,18** | −170 R |
-| Donchian 50 + MACD (1d) | [TV: LordRobrecht](https://www.tradingview.com/script/bGjB7COd/) | Tageskerzen seit 2005 | 2078 | 37,3 % | +0,06 R | **1,15** | −66 R |
-| Vergleich: Donchian 50 ohne MACD (1d) | – | Tageskerzen seit 2005 | 2139 | 38,1 % | +0,06 R | **1,15** | −70 R |
-| Turtles tmr0 (1d) | [TV: tmr0](https://www.tradingview.com/script/Q1O23zJP/) | Tageskerzen seit 2005 | 8765 | 38,8 % | +0,16 R | **1,14** | −635 R |
-| EMA200 + RSI + Engulfing (1h) | [TradingLab](https://youtu.be/XBcMiYK7qYY) | 1 Std, 2 Jahre | 1951 | 37,4 % | +0,09 R | **1,13** | −42 R |
-| Vergleich: grüne Kerze > EMA200 (1h) | – | 1 Std, 2 Jahre | 3223 | 38,4 % | +0,09 R | **1,13** | −98 R |
-| Trade Pro Ichimoku (1d) | [Trade Pro](https://youtu.be/KE_SAzserLE) | Tageskerzen seit 2005 | 1473 | 36,9 % | +0,09 R | **1,13** | −45 R |
+| QS 5 Regeln (1d) | [Quantified Strategies](https://youtu.be/KuXV0LRfJx8) | Tageskerzen seit 2005 | 14703 | 67,9 % | +0,14 R | **1,33** | −166 R |
+| Vergleich: grüne Kerze > EMA200 (1d) | – | Tageskerzen seit 2005 | 4278 | 40,6 % | +0,21 R | **1,33** | −69 R |
+| Vergleich: 5-Tage-Tief ohne Zeitstopp (1d) | – | Tageskerzen seit 2005 | 12597 | 66,9 % | +0,14 R | **1,31** | −157 R |
+| Vergleich: Fraktal-Ausbruch ohne Trendfilter (1d) | – | Tageskerzen seit 2005 | 12138 | 53,5 % | +0,18 R | **1,29** | −346 R |
+| Vergleich: Kauf nach rotem Tag (1d) | – | Tageskerzen seit 2005 | 22811 | 67,5 % | +0,12 R | **1,28** | −214 R |
+| Vergleich: roter Tag > SMA200 (1d) | – | Tageskerzen seit 2005 | 19537 | 67,3 % | +0,08 R | **1,26** | −121 R |
+| Vergleich: Umkehrtag im Aufwärtstrend (1d) | – | Tageskerzen seit 2005 | 5715 | 24,7 % | +0,18 R | **1,22** | −130 R |
+| QS 5-Tage-Tief + Zeitstopp (1d) | [Quantified Strategies](https://youtu.be/UkoTdKV65yk) | Tageskerzen seit 2005 | 14630 | 63,6 % | +0,09 R | **1,18** | −170 R |
+| TradeChartist BB Breakout (1d) | [TV: TradeChartist](https://www.tradingview.com/script/GKgxKjlC/) | Tageskerzen seit 2005 | 2605 | 34,5 % | +0,33 R | **1,18** | −348 R |
+| Vergleich: SR-Trendwechsel ohne Ausbruch (1d) | – | Tageskerzen seit 2005 | 4124 | 34,6 % | +0,22 R | **1,16** | −409 R |
+| Vergleich: Donchian 50 ohne MACD (1d) | – | Tageskerzen seit 2005 | 2141 | 38,1 % | +0,06 R | **1,14** | −70 R |
+| pmk07 SR Trend (1d) | [TV: pmk07](https://www.tradingview.com/script/hwHKYkE0/) | Tageskerzen seit 2005 | 3492 | 36,7 % | +0,22 R | **1,14** | −444 R |
+| Turtles tmr0 (1d) | [TV: tmr0](https://www.tradingview.com/script/Q1O23zJP/) | Tageskerzen seit 2005 | 8771 | 38,7 % | +0,16 R | **1,14** | −635 R |
+| Donchian 50 + MACD (1d) | [TV: LordRobrecht](https://www.tradingview.com/script/bGjB7COd/) | Tageskerzen seit 2005 | 2080 | 37,3 % | +0,06 R | **1,14** | −66 R |
+| EMA200 + RSI + Engulfing (1h) | [TradingLab](https://youtu.be/XBcMiYK7qYY) | 1 Std, 2 Jahre | 1944 | 37,7 % | +0,10 R | **1,14** | −42 R |
+| ChartSchool Pre-Holiday (2 Tage vorher, 1d) | [StockCharts ChartSchool](https://chartschool.stockcharts.com/table-of-contents/trading-strategies-and-models/trading-strategies/the-pre-holiday-effect) | Tageskerzen seit 2005 | 5138 | 54,7 % | +0,04 R | **1,14** | −110 R |
 | EMA50 Pullback (1d) | [Data Trader](https://youtu.be/7Ds9djcEKB4) | Tageskerzen seit 2005 | 1663 | 36,6 % | +0,09 R | **1,13** | −49 R |
-| ChartSchool Pre-Holiday (2 Tage vorher, 1d) | [StockCharts ChartSchool](https://chartschool.stockcharts.com/table-of-contents/trading-strategies-and-models/trading-strategies/the-pre-holiday-effect) | Tageskerzen seit 2005 | 5112 | 54,6 % | +0,04 R | **1,13** | −110 R |
-| ChartArt Fractal Breakout (1d) | [TV: ChartArt](https://www.tradingview.com/script/EjLwVtgp/) | Tageskerzen seit 2005 | 5945 | 53,5 % | +0,05 R | **1,10** | −128 R |
-| Vergleich: Stochastik-Kreuz ohne ADX/Volumen (1d) | – | Tageskerzen seit 2005 | 4840 | 36,7 % | +0,03 R | **1,09** | −64 R |
+| Trade Pro Ichimoku (1d) | [Trade Pro](https://youtu.be/KE_SAzserLE) | Tageskerzen seit 2005 | 1475 | 36,9 % | +0,09 R | **1,13** | −45 R |
+| Vergleich: grüne Kerze > EMA200 (1h) | – | 1 Std, 2 Jahre | 3191 | 38,5 % | +0,09 R | **1,12** | −94 R |
+| Vergleich: Kurs kreuzt SMA55 (1d) | – | Tageskerzen seit 2005 | 9392 | 26,7 % | +0,08 R | **1,11** | −345 R |
+| ChartArt Fractal Breakout (1d) | [TV: ChartArt](https://www.tradingview.com/script/EjLwVtgp/) | Tageskerzen seit 2005 | 5946 | 53,5 % | +0,05 R | **1,10** | −128 R |
+| Vergleich: Stochastik-Kreuz ohne ADX/Volumen (1d) | – | Tageskerzen seit 2005 | 4842 | 36,6 % | +0,03 R | **1,09** | −64 R |
+| Vergleich: Stochastik(39) kreuzt 50 (1d) | – | Tageskerzen seit 2005 | 10704 | 28,1 % | +0,07 R | **1,09** | −305 R |
+| Connors CVR3 VIX (VIX-Stop, 1d, nur Long) | [StockCharts ChartSchool (Connors/Landry)](https://chartschool.stockcharts.com/table-of-contents/trading-strategies-and-models/trading-strategies/cvr3-vix-market-timing) | Tageskerzen seit 2005 | 3233 | 62,8 % | +0,06 R | **1,09** | −389 R |
 | Glow Ribbon Flip (1d) | [TV: blitz_locked](https://www.tradingview.com/script/OUOx3rYT/) | Tageskerzen seit 2005 | 4603 | 34,7 % | +0,03 R | **1,07** | −80 R |
-| Crabel NR7 (Schluss Einstiegstag, 1d) | [StockCharts ChartSchool (Crabel)](https://chartschool.stockcharts.com/table-of-contents/trading-strategies-and-models/trading-strategies/narrow-range-day-nr7) | Tageskerzen seit 2005 | 21457 | 48,8 % | +0,02 R | **1,07** | −127 R |
-| Crabel NR7 (erster Gewinn-Schluss, 1d) | [StockCharts ChartSchool (Crabel)](https://chartschool.stockcharts.com/table-of-contents/trading-strategies-and-models/trading-strategies/narrow-range-day-nr7) | Tageskerzen seit 2005 | 18868 | 62,3 % | +0,03 R | **1,07** | −142 R |
-| Vergleich: nur %B 0,8/0,2 + SAR (1d) | – | Tageskerzen seit 2005 | 8394 | 38,2 % | +0,02 R | **1,06** | −108 R |
-| KivancOzbilgic SuperTrend (1d) | [TV: KivancOzbilgic](https://www.tradingview.com/script/P5Gu6F8k/) | Tageskerzen seit 2005 | 4221 | 37,2 % | +0,10 R | **1,06** | −315 R |
-| QuantNomad Heikin-Ashi PSAR (1d) | [TV: QuantNomad](https://www.tradingview.com/script/0iKy7lyG/) | Tageskerzen seit 2005 | 9674 | 41,1 % | +0,06 R | **1,05** | −323 R |
-| Vergleich: Kurs kreuzt EMA20 (1d) | – | Tageskerzen seit 2005 | 18243 | 30,7 % | +0,02 R | **1,03** | −269 R |
-| Vergleich: EMA21-Kreuz, fester Stop (1d) | – | Tageskerzen seit 2005 | 17772 | 30,8 % | +0,01 R | **1,03** | −92 R |
-| Vergleich: MACD-Histogramm kreuzt 0 (1d) | – | Tageskerzen seit 2005 | 11223 | 35,3 % | +0,02 R | **1,02** | −491 R |
+| Crabel NR7 (erster Gewinn-Schluss, 1d) | [StockCharts ChartSchool (Crabel)](https://chartschool.stockcharts.com/table-of-contents/trading-strategies-and-models/trading-strategies/narrow-range-day-nr7) | Tageskerzen seit 2005 | 18875 | 62,3 % | +0,03 R | **1,07** | −142 R |
+| Crabel NR7 (Schluss Einstiegstag, 1d) | [StockCharts ChartSchool (Crabel)](https://chartschool.stockcharts.com/table-of-contents/trading-strategies-and-models/trading-strategies/narrow-range-day-nr7) | Tageskerzen seit 2005 | 21464 | 48,8 % | +0,02 R | **1,07** | −127 R |
+| Vergleich: nur %B 0,8/0,2 + SAR (1d) | – | Tageskerzen seit 2005 | 8398 | 38,1 % | +0,02 R | **1,06** | −108 R |
+| KivancOzbilgic SuperTrend (1d) | [TV: KivancOzbilgic](https://www.tradingview.com/script/P5Gu6F8k/) | Tageskerzen seit 2005 | 4222 | 37,2 % | +0,09 R | **1,06** | −315 R |
+| Pattern Scalp (Rumers) | [The Rumers](https://youtu.be/T0H_jpQXdVI) | 5 Min, 60 Tage | 736 | 45,4 % | +0,03 R | **1,05** | −39 R |
+| QuantNomad Heikin-Ashi PSAR (1d) | [TV: QuantNomad](https://www.tradingview.com/script/0iKy7lyG/) | Tageskerzen seit 2005 | 9680 | 41,1 % | +0,05 R | **1,05** | −323 R |
+| ChartSchool Last Stochastic (1d) | [StockCharts ChartSchool](https://chartschool.stockcharts.com/table-of-contents/trading-strategies-and-models/trading-strategies/the-last-stochastic-technique) | Tageskerzen seit 2005 | 4546 | 34,7 % | +0,05 R | **1,04** | −557 R |
+| Vergleich: Kurs kreuzt EMA20 (1d) | – | Tageskerzen seit 2005 | 18251 | 30,7 % | +0,01 R | **1,03** | −269 R |
+| Vergleich: EMA21-Kreuz, fester Stop (1d) | – | Tageskerzen seit 2005 | 17778 | 30,8 % | +0,01 R | **1,03** | −92 R |
+| Vergleich: normales Wochenende Fr→Mo (1d) | – | Tageskerzen seit 2005 | 25238 | 51,4 % | +0,00 R | **1,02** | −346 R |
+| Vergleich: Ausbruch aus jedem Vortag (Schluss Einstiegstag, 1d) | – | Tageskerzen seit 2005 | 122272 | 48,8 % | +0,00 R | **1,01** | −348 R |
 | SerdarYILMAZ AO+Stoch+RSI+ATR (1d, nur Long) | [TV: SerdarYILMAZ](https://www.tradingview.com/script/RpYoQCVJ/) | Tageskerzen seit 2005 | 361 | 58,4 % | +0,01 R | **1,01** | −28 R |
-| Vergleich: normales Wochenende Fr→Mo (1d) | – | Tageskerzen seit 2005 | 25212 | 51,3 % | +0,00 R | **1,01** | −346 R |
-| Vergleich: Ausbruch aus jedem Vortag (Schluss Einstiegstag, 1d) | – | Tageskerzen seit 2005 | 122177 | 48,8 % | +0,00 R | **1,01** | −348 R |
-| Vergleich: Ausbruch aus jedem Vortag (erster Gewinn-Schluss, 1d) | – | Tageskerzen seit 2005 | 71889 | 69,3 % | +0,00 R | **1,01** | −190 R |
-| Bollinger %B + MFI (1d) | [StockCharts ChartSchool (Bollinger)](https://chartschool.stockcharts.com/table-of-contents/trading-strategies-and-models/trading-strategies/percent-b-money-flow) | Tageskerzen seit 2005 | 1832 | 36,1 % | −0,00 R | **1,00** | −61 R |
-| Vergleich: PSAR auf normalen Kerzen (1d) | – | Tageskerzen seit 2005 | 10461 | 39,7 % | +0,00 R | **1,00** | −575 R |
-| KivancOzbilgic MACD ReLoaded (1d) | [TV: KivancOzbilgic](https://www.tradingview.com/script/VO6DY8s1/) | Tageskerzen seit 2005 | 5842 | 34,2 % | −0,00 R | **1,00** | −423 R |
-| Pattern Scalp | [The Rumers](https://youtu.be/T0H_jpQXdVI) | 5 Min, 60 Tage | 743 | 44,0 % | −0,01 R | **0,99** | −51 R |
-| Vergleich: nur Schluss über/unter Wolke (1d) | – | Tageskerzen seit 2005 | 2770 | 34,0 % | −0,01 R | **0,99** | −102 R |
-| EMA50 Pullback (1h) | [Data Trader](https://youtu.be/7Ds9djcEKB4) | Forex + Aktien 1 Std, 2 Jahre | 2476 | 33,9 % | −0,02 R | **0,98** | −125 R |
-| ORB 15 Min + Trend | [The Moving Average](https://youtu.be/jlShztsY3oA) | 5 Min, 60 Tage | 403 | 44,9 % | −0,02 R | **0,96** | −55 R |
-| Vergleich: jede MACD-Kreuzung (1d) | – | Tageskerzen seit 2005 | 9587 | 42,2 % | −0,05 R | **0,96** | −893 R |
-| Vergleich: nur Stochastik 20/80 + ATR (1d) | – | Tageskerzen seit 2005 | 16802 | 55,5 % | −0,02 R | **0,95** | −503 R |
-| Vergleich: MACD+RSI ohne Stochastik (30m) | – | Forex 30 Min, 60 Tage | 449 | 41,6 % | −0,05 R | **0,93** | −51 R |
-| Vergleich: nur Bollinger 30 (1d) | – | Tageskerzen seit 2005 | 3835 | 65,2 % | −0,09 R | **0,93** | −360 R |
-| ORB 15 Min | [The Moving Average](https://youtu.be/jlShztsY3oA) | 5 Min, 60 Tage | 836 | 44,3 % | −0,03 R | **0,93** | −75 R |
-| ChartSchool Pre-Holiday (1 Tag vorher, 1d) | [StockCharts ChartSchool](https://chartschool.stockcharts.com/table-of-contents/trading-strategies-and-models/trading-strategies/the-pre-holiday-effect) | Tageskerzen seit 2005 | 5112 | 50,5 % | −0,01 R | **0,93** | −115 R |
-| ChartSchool Stochastic Pop & Drop (1d) | [StockCharts ChartSchool](https://chartschool.stockcharts.com/table-of-contents/trading-strategies-and-models/trading-strategies/stochastic-pop-and-drop) | Tageskerzen seit 2005 | 1754 | 34,8 % | −0,03 R | **0,92** | −72 R |
-| Williams %R (1h, base) | [The Transparent Trader](https://youtu.be/GyikfniCLqU) | Forex 1 Std, 2 Jahre | 1718 | 61,2 % | −0,01 R | **0,92** | −13 R |
-| Williams %R (1h, filter) | [The Transparent Trader](https://youtu.be/GyikfniCLqU) | Forex 1 Std, 2 Jahre | 964 | 61,7 % | −0,01 R | **0,91** | −9 R |
-| 5-Min Range + FVG | [Casper Trading](https://youtu.be/mzFXoK2pbNE) | 1 Min, ~7 Tage | 119 | 37,0 % | −0,08 R | **0,90** | −22 R |
+| Vergleich: MACD-Histogramm kreuzt 0 (1d) | – | Tageskerzen seit 2005 | 11233 | 35,3 % | +0,01 R | **1,01** | −491 R |
+| Vergleich: Ausbruch aus jedem Vortag (erster Gewinn-Schluss, 1d) | – | Tageskerzen seit 2005 | 71944 | 69,3 % | +0,00 R | **1,01** | −190 R |
+| Bollinger %B + MFI (1d) | [StockCharts ChartSchool (Bollinger)](https://chartschool.stockcharts.com/table-of-contents/trading-strategies-and-models/trading-strategies/percent-b-money-flow) | Tageskerzen seit 2005 | 1833 | 36,1 % | −0,00 R | **1,00** | −61 R |
+| Connors CVR3 VIX (VIX-Stop, 1d) | [StockCharts ChartSchool (Connors/Landry)](https://chartschool.stockcharts.com/table-of-contents/trading-strategies-and-models/trading-strategies/cvr3-vix-market-timing) | Tageskerzen seit 2005 | 5169 | 59,0 % | +0,00 R | **1,00** | −558 R |
+| Vergleich: PSAR auf normalen Kerzen (1d) | – | Tageskerzen seit 2005 | 10466 | 39,6 % | −0,00 R | **1,00** | −575 R |
+| KivancOzbilgic MACD ReLoaded (1d) | [TV: KivancOzbilgic](https://www.tradingview.com/script/VO6DY8s1/) | Tageskerzen seit 2005 | 5845 | 34,1 % | −0,01 R | **1,00** | −423 R |
+| Vergleich: nur Schluss über/unter Wolke (1d) | – | Tageskerzen seit 2005 | 2772 | 34,0 % | −0,01 R | **0,99** | −102 R |
+| Vergleich: VIX 10 % über/unter SMA10 (VIX-Stop, 1d) | – | Tageskerzen seit 2005 | 11279 | 57,1 % | −0,01 R | **0,99** | −787 R |
+| Connors CVR3 VIX (3 Tage, 1d) | [StockCharts ChartSchool (Connors/Landry)](https://chartschool.stockcharts.com/table-of-contents/trading-strategies-and-models/trading-strategies/cvr3-vix-market-timing) | Tageskerzen seit 2005 | 5888 | 51,2 % | −0,02 R | **0,97** | −621 R |
+| EMA50 Pullback (1h) | [Data Trader](https://youtu.be/7Ds9djcEKB4) | Forex + Aktien 1 Std, 2 Jahre | 2482 | 33,9 % | −0,02 R | **0,97** | −124 R |
+| Sneaky Pivot | [The Rumers](https://youtu.be/zspMXJVbfAY) | 15 Min, 60 Tage | 275 | 42,5 % | −0,02 R | **0,95** | −35 R |
+| Vergleich: nur Stochastik 20/80 + ATR (1d) | – | Tageskerzen seit 2005 | 16821 | 55,5 % | −0,02 R | **0,95** | −503 R |
+| Vergleich: jede MACD-Kreuzung (1d) | – | Tageskerzen seit 2005 | 9593 | 42,1 % | −0,05 R | **0,95** | −893 R |
+| Vergleich: nur Bollinger 30 (1d) | – | Tageskerzen seit 2005 | 3837 | 65,3 % | −0,08 R | **0,94** | −360 R |
+| ChartSchool Pre-Holiday (1 Tag vorher, 1d) | [StockCharts ChartSchool](https://chartschool.stockcharts.com/table-of-contents/trading-strategies-and-models/trading-strategies/the-pre-holiday-effect) | Tageskerzen seit 2005 | 5138 | 50,6 % | −0,01 R | **0,94** | −115 R |
+| ORB 15 Min | [The Moving Average](https://youtu.be/jlShztsY3oA) | 5 Min, 60 Tage | 817 | 44,3 % | −0,03 R | **0,93** | −74 R |
+| ORB 15 Min + Trend | [The Moving Average](https://youtu.be/jlShztsY3oA) | 5 Min, 60 Tage | 383 | 44,1 % | −0,03 R | **0,92** | −53 R |
+| Williams %R (1h, filter) | [The Transparent Trader](https://youtu.be/GyikfniCLqU) | Forex 1 Std, 2 Jahre | 965 | 61,8 % | −0,01 R | **0,91** | −9 R |
+| Williams %R (1h, base) | [The Transparent Trader](https://youtu.be/GyikfniCLqU) | Forex 1 Std, 2 Jahre | 1720 | 61,2 % | −0,01 R | **0,91** | −13 R |
+| ChartSchool Stochastic Pop & Drop (1d) | [StockCharts ChartSchool](https://chartschool.stockcharts.com/table-of-contents/trading-strategies-and-models/trading-strategies/stochastic-pop-and-drop) | Tageskerzen seit 2005 | 1755 | 34,6 % | −0,03 R | **0,91** | −72 R |
+| Vergleich: MACD+RSI ohne Stochastik (30m) | – | Forex 30 Min, 60 Tage | 458 | 41,3 % | −0,07 R | **0,90** | −50 R |
 | Financial Wisdom Pullback (1d) | [Financial Wisdom](https://youtu.be/AKkeB8RJ6jM) | Tageskerzen seit 2005 | 219 | 18,7 % | −0,09 R | **0,89** | −51 R |
-| Williams %R (1h, day) | [The Transparent Trader](https://youtu.be/GyikfniCLqU) | Forex 1 Std, 2 Jahre | 1361 | 55,4 % | −0,01 R | **0,88** | −11 R |
-| Day Trader Skill ORB (2R) | [GitHub: Jakeschincariol (Claude-Skill)](https://github.com/Jakeschincariol/day-trader-skill) | 5 Min, 60 Tage | 530 | 38,3 % | −0,08 R | **0,86** | −51 R |
-| Vergleich: MACD+RSI ohne Stochastik (1h) | – | Forex 1 Std, 2 Jahre | 3580 | 40,0 % | −0,10 R | **0,86** | −353 R |
-| Data Trader Stoch+RSI+MACD (30m) | [Data Trader](https://youtu.be/hh3BKTFE1dc) | Forex 30 Min, 60 Tage | 235 | 40,0 % | −0,10 R | **0,85** | −40 R |
+| Data Trader Stoch+RSI+MACD (30m) | [Data Trader](https://youtu.be/hh3BKTFE1dc) | Forex 30 Min, 60 Tage | 242 | 40,9 % | −0,08 R | **0,87** | −35 R |
+| Williams %R (1h, day) | [The Transparent Trader](https://youtu.be/GyikfniCLqU) | Forex 1 Std, 2 Jahre | 1359 | 55,4 % | −0,01 R | **0,87** | −11 R |
+| Vergleich: MACD+RSI ohne Stochastik (1h) | – | Forex 1 Std, 2 Jahre | 3583 | 40,1 % | −0,09 R | **0,86** | −342 R |
+| Vergleich: Kauf 9:45 ohne Ausbruch (1R) | – | 5 Min, 60 Tage | 911 | 48,8 % | −0,08 R | **0,85** | −103 R |
 | SerdarYILMAZ AO+Stoch+RSI+ATR (1d) | [TV: SerdarYILMAZ](https://www.tradingview.com/script/RpYoQCVJ/) | Tageskerzen seit 2005 | 1588 | 52,3 % | −0,07 R | **0,85** | −144 R |
-| Sneaky Pivot | [The Rumers](https://youtu.be/zspMXJVbfAY) | 15 Min, 60 Tage | 283 | 40,6 % | −0,09 R | **0,82** | −38 R |
-| Vergleich: Kauf 9:45 ohne Ausbruch (2R) | – | 5 Min, 60 Tage | 930 | 34,6 % | −0,13 R | **0,81** | −122 R |
-| TradingLab Bollinger + RSI (1d) | [TradingLab](https://youtu.be/pCmJ8wsAS_w) | Tageskerzen seit 2005 | 1090 | 61,8 % | −0,32 R | **0,81** | −358 R |
-| Day Trader Skill ORB (1R) | [GitHub: Jakeschincariol (Claude-Skill)](https://github.com/Jakeschincariol/day-trader-skill) | 5 Min, 60 Tage | 530 | 46,2 % | −0,10 R | **0,80** | −62 R |
-| Vergleich: Kauf 9:45 ohne Ausbruch (1R) | – | 5 Min, 60 Tage | 930 | 47,2 % | −0,11 R | **0,79** | −116 R |
-| Data Trader Stoch+RSI+MACD (1h) | [Data Trader](https://youtu.be/hh3BKTFE1dc) | Forex 1 Std, 2 Jahre | 1580 | 37,2 % | −0,17 R | **0,75** | −279 R |
-| Vergleich: RSI kreuzt 30/70 (1d) | – | Tageskerzen seit 2005 | 1038 | 61,8 % | −1,86 R | **0,59** | −2070 R |
-| Williams %R (30m, filter) | [The Transparent Trader](https://youtu.be/GyikfniCLqU) | Forex 30 Min, 60 Tage | 140 | 54,3 % | −0,02 R | **0,53** | −4 R |
-| ChartArt Stochastik + RSI (1d) | [TV: ChartArt](https://www.tradingview.com/script/IGJPEi7L/) | Tageskerzen seit 2005 | 562 | 63,2 % | −4,11 R | **0,52** | −2448 R |
-| Williams %R (30m, base) | [The Transparent Trader](https://youtu.be/GyikfniCLqU) | Forex 30 Min, 60 Tage | 248 | 52,4 % | −0,03 R | **0,50** | −6 R |
-| Vergleich: nur Bollinger-Kreuz (1d) | – | Tageskerzen seit 2005 | 431 | 61,9 % | −6,46 R | **0,39** | −2816 R |
-| ChartArt Bollinger + RSI (1d) | [TV: ChartArt](https://www.tradingview.com/script/uCV8I4xA/) | Tageskerzen seit 2005 | 305 | 58,7 % | −15,86 R | **0,25** | −5026 R |
-| ChartArt MACD + Stochastik (1d) | [TV: ChartArt](https://www.tradingview.com/script/G5ro3y87/) | Tageskerzen seit 2005 | 178 | 55,1 % | −135,33 R | **0,05** | −24299 R |
+| Vergleich: Kauf 9:45 ohne Ausbruch (2R) | – | 5 Min, 60 Tage | 911 | 35,6 % | −0,11 R | **0,83** | −119 R |
+| Day Trader Skill ORB (2R) | [GitHub: Jakeschincariol (Claude-Skill)](https://github.com/Jakeschincariol/day-trader-skill) | 5 Min, 60 Tage | 532 | 37,2 % | −0,11 R | **0,82** | −69 R |
+| TradingLab Bollinger + RSI (1d) | [TradingLab](https://youtu.be/pCmJ8wsAS_w) | Tageskerzen seit 2005 | 1092 | 61,8 % | −0,32 R | **0,81** | −358 R |
+| Data Trader Stoch+RSI+MACD (1h) | [Data Trader](https://youtu.be/hh3BKTFE1dc) | Forex 1 Std, 2 Jahre | 1588 | 37,1 % | −0,18 R | **0,75** | −284 R |
+| Day Trader Skill ORB (1R) | [GitHub: Jakeschincariol (Claude-Skill)](https://github.com/Jakeschincariol/day-trader-skill) | 5 Min, 60 Tage | 532 | 44,7 % | −0,13 R | **0,74** | −77 R |
+| 5-Min Range + FVG (1 Min) | [Casper Trading](https://youtu.be/mzFXoK2pbNE) | 1 Min, ~7 Tage | 105 | 25,7 % | −0,29 R | **0,62** | −32 R |
+| Vergleich: RSI kreuzt 30/70 (1d) | – | Tageskerzen seit 2005 | 1042 | 62,0 % | −1,86 R | **0,59** | −2074 R |
+| Williams %R (30m, filter) | [The Transparent Trader](https://youtu.be/GyikfniCLqU) | Forex 30 Min, 60 Tage | 140 | 52,9 % | −0,03 R | **0,51** | −4 R |
+| ChartArt Stochastik + RSI (1d) | [TV: ChartArt](https://www.tradingview.com/script/IGJPEi7L/) | Tageskerzen seit 2005 | 567 | 63,3 % | −4,59 R | **0,49** | −2740 R |
+| Williams %R (30m, base) | [The Transparent Trader](https://youtu.be/GyikfniCLqU) | Forex 30 Min, 60 Tage | 250 | 52,0 % | −0,03 R | **0,48** | −7 R |
+| Vergleich: nur Bollinger-Kreuz (1d) | – | Tageskerzen seit 2005 | 431 | 61,0 % | −6,57 R | **0,39** | −2856 R |
+| ChartArt Bollinger + RSI (1d) | [TV: ChartArt](https://www.tradingview.com/script/uCV8I4xA/) | Tageskerzen seit 2005 | 306 | 58,5 % | −16,02 R | **0,24** | −5064 R |
+| ChartArt MACD + Stochastik (1d) | [TV: ChartArt](https://www.tradingview.com/script/G5ro3y87/) | Tageskerzen seit 2005 | 178 | 55,1 % | −154,00 R | **0,04** | −27631 R |
 
 ## Erkenntnisse
 
@@ -349,6 +365,28 @@ im großen Test als `big/trades-01.csv.gz`, `-02` … in Teilen unter 100 MB),
     - Vergleich: roter Tag > SMA200 (1d): PF 1,20 (Zufall 1,14)
     - QS 5-Tage-Tief + Zeitstopp (1d): PF 1,19 (Zufall 1,15)
 
+38. **Neu (29.11.2026)** – vier Strategien, PF 26 / 200 Werte, jeweils mit Vergleich.
+    Keine ist robust. Die Long-Varianten liegen über ihrem Vergleich, aber nicht über Zufall:
+    - *pmk07 SR Trend* ([TV](https://www.tradingview.com/script/hwHKYkE0/), Wechsel bei
+      Bruch des letzten Pivot-Hochs/-Tiefs): L/S 1,14 / 0,99; nur Long 1,88 / 1,52.
+      Vergleich Trendwechsel ohne Ausbruchsprüfung: 1,16 / 0,99 bzw. 1,89 / 1,52, also kein
+      Unterschied. Zufall (Long, 200) 1,76.
+    - *TradeChartist BB Breakout* ([TV](https://www.tradingview.com/script/GKgxKjlC/), SMA55
+      ±1 Std.-Abw.): L/S 1,18 / 1,04; nur Long 2,16 / 1,74. Vergleich Kurs kreuzt SMA55:
+      1,11 / 1,02 bzw. 1,69 / 1,47. Zufall (Long, 200) 1,99.
+    - *Connors/Landry CVR3 VIX* (ChartSchool; VIX ≥ 10 % über SMA10 = Kauf): VIX-Ausstieg
+      1,00 / 1,01; 3-Tage-Ausstieg 0,97 / 1,01; nur Long 1,09 / 1,08. Vergleich nur
+      10-%-Regel 0,99 / 0,99. Die letzten 5 Jahre sind schwächer.
+    - *ChartSchool Last Stochastic* (Stochastik(39) kreuzt 50 + 5-Tage-Ausbruch): L/S
+      1,04 / 1,02; nur Long 1,90 / 1,67. Vergleich nur Stochastik-Kreuz 1,09 / 1,01 bzw.
+      1,59 / 1,41. Zufall (Long, 200) 1,65, rohes p = 0,09.
+    Plausibilität: Der PF 2,16 bei BB Long (26 Werte) kommt von langen Haltedauern (Median
+    73 Tage) auf Gewinneraktien (NVDA, AAPL, AMD, TSLA). Ohne die besten 5 % der Trades
+    bleibt PF 1,22. Zufällige Einstiege mit gleicher Haltedauer erreichen 2,32. Das ist
+    Long-Beta, kein Vorteil. Handrechnung CVR3 (SPY 25.–29.03.2019): +1,21 %, wie die Engine.
+    **Kein Stop** bei SR Trend, BB Breakout, Last Stochastic (Wechsel nur bei Gegensignal) und
+    CVR3 (Ausstieg über VIX oder Zeit).
+
 ## Robustheits-Prüfung
 
 ```bash
@@ -429,6 +467,11 @@ Von den Neuen der letzten Wochen sind robust: Connors Double 7s, QS 5-Tage-Tief 
 Six-Month Cycle MACD. Pre-Holiday (2 Tage vorher) bleibt 2/4 (verfehlt Gewinnjahre und
 Trennjahre).
 
+**Nachtrag (29.11.2026):** Neue Strategien auf 200 Werten: SR Trend, BB Breakout und Last
+Stochastic jeweils 0/4 (nur Long 3/4), CVR3 VIX 0/4 bis 1/4. Bei allen scheitert der
+Zufallstest echt. Es bleiben 16 robuste Strategien; die Holm-Untergrenze liegt bei 0,011
+(110 Strategien).
+
 ## Momentum-Filter (Aktienauswahl)
 
 ```bash
@@ -482,102 +525,118 @@ strategien, gleiche Kosten, gleiche Robustheits-Kriterien. Grenze: heutige Index
 
 | Strategie | PF 26 Werte | PF 200 Werte | PF letzte 5 J. | Gewinnjahre | PF Strategie / Zufall | Urteil |
 |---|---|---|---|---|---|---|
-| ChartSchool Slope Performance Trend (1M) | 10,10 | **5,85** | 5,88 | 95 % | 6,41 / 6,29 | nein (3/4) |
-| Vergleich: nur 12-Monats-Steigung des Kurses (1M) | 6,50 | **5,58** | 5,22 | 91 % | 5,92 / 5,60 | nein (3/4) |
-| ChartArt MACD + SMA200 (1d, nur Long) | 6,31 | **5,41** | 4,38 | 95 % | 5,99 / 7,36 | nein (3/4) |
-| ChartArt MACD + Stochastik (1d, nur Long) | 3,48 | **4,51** | 3,57 | 91 % | 4,95 / 6,04 | nein (3/4) |
-| ChartArt Bollinger + RSI (1d, nur Long) | 5,04 | **4,05** | 3,79 | 95 % | 5,04 / 4,59 | nein (3/4) |
-| ChartArt Stochastik + RSI (1d, nur Long) | 3,72 | **3,38** | 3,25 | 91 % | 3,69 / 3,18 | nein (3/4) |
-| Sy Harding Six-Month Cycle MACD (1d) | 2,86 | **3,02** | 2,41 | 82 % | 3,05 / 2,41 | robust |
-| Vergleich: Saison 16.10.–20.04. ohne MACD (1d) | 2,75 | **3,02** | 2,37 | 82 % | 2,99 / 2,39 | robust |
-| Weinstein Stufe 2 (1w) | 4,22 | **2,92** | 2,49 | 86 % | 3,17 / 3,53 | nein (3/4) |
-| ChartArt Golden Cross (1d) | 4,24 | **2,86** | 2,87 | 82 % | 3,22 / 3,71 | nein (3/4) |
-| Vergleich: Stufe 2 ohne rel. Stärke (1w) | 3,86 | **2,84** | 2,53 | 82 % | 3,10 / 3,48 | nein (3/4) |
-| TradeDots Kurs + Volumen-Ausbruch (1d) | 4,58 | **2,62** | 2,55 | 82 % | 2,91 / 3,50 | nein (3/4) |
-| Vergleich: RSI kreuzt 30/70 (1d, nur Long) | 2,25 | **2,53** | 2,83 | 91 % | 2,52 / 2,31 | nein (3/4) |
-| Vergleich: 60-Tage-Ausbruch ohne Volumen (1d) | 3,56 | **2,48** | 2,11 | 73 % | 2,69 / 3,05 | nein (3/4) |
-| ChartArt MACD + SMA200 (1d) | 2,41 | **2,22** | 1,57 | 91 % | 1,89 / 5,35 | nein (3/4) |
-| Vergleich: Kurs kreuzt SMA200 (1d) | 2,76 | **2,13** | 1,91 | 77 % | 2,26 / 2,11 | nein (3/4) |
-| Moving Momentum (1d, nur Long) | 2,93 | **2,06** | 1,56 | 73 % | 2,33 / 2,51 | nein (3/4) |
+| ChartSchool Slope Performance Trend (1M) | 10,41 | **5,85** | 5,88 | 95 % | 6,41 / 6,31 | nein (3/4) |
+| Vergleich: nur 12-Monats-Steigung des Kurses (1M) | 6,65 | **5,58** | 5,22 | 91 % | 5,92 / 5,60 | nein (3/4) |
+| ChartArt MACD + SMA200 (1d, nur Long) | 6,53 | **5,41** | 4,38 | 95 % | 5,99 / 7,34 | nein (3/4) |
+| ChartArt MACD + Stochastik (1d, nur Long) | 3,64 | **4,51** | 3,57 | 91 % | 4,95 / 6,02 | nein (3/4) |
+| ChartArt Bollinger + RSI (1d, nur Long) | 5,15 | **4,05** | 3,79 | 95 % | 5,04 / 4,59 | nein (3/4) |
+| ChartArt Stochastik + RSI (1d, nur Long) | 3,83 | **3,38** | 3,25 | 91 % | 3,69 / 3,17 | nein (3/4) |
+| Sy Harding Six-Month Cycle MACD (1d) | 2,98 | **3,02** | 2,41 | 82 % | 3,05 / 2,41 | robust |
+| Vergleich: Saison 16.10.–20.04. ohne MACD (1d) | 2,87 | **3,02** | 2,37 | 82 % | 2,99 / 2,39 | robust |
+| Weinstein Stufe 2 (1w) | 4,25 | **2,92** | 2,49 | 86 % | 3,17 / 3,53 | nein (3/4) |
+| ChartArt Golden Cross (1d) | 4,33 | **2,86** | 2,87 | 82 % | 3,22 / 3,72 | nein (3/4) |
+| Vergleich: Stufe 2 ohne rel. Stärke (1w) | 3,88 | **2,84** | 2,53 | 82 % | 3,10 / 3,48 | nein (3/4) |
+| TradeDots Kurs + Volumen-Ausbruch (1d) | 4,59 | **2,62** | 2,55 | 82 % | 2,91 / 3,48 | nein (3/4) |
+| Vergleich: RSI kreuzt 30/70 (1d, nur Long) | 2,31 | **2,53** | 2,83 | 91 % | 2,52 / 2,31 | nein (3/4) |
+| Vergleich: 60-Tage-Ausbruch ohne Volumen (1d) | 3,60 | **2,48** | 2,11 | 73 % | 2,69 / 3,05 | nein (3/4) |
+| ChartArt MACD + SMA200 (1d) | 2,44 | **2,22** | 1,57 | 91 % | 1,89 / 5,35 | nein (3/4) |
+| Vergleich: Kurs kreuzt SMA200 (1d) | 2,77 | **2,13** | 1,91 | 77 % | 2,26 / 2,11 | nein (3/4) |
+| Moving Momentum (1d, nur Long) | 2,94 | **2,06** | 1,56 | 73 % | 2,33 / 2,51 | nein (3/4) |
 | Squeeze + EMA21/34 (1w) | 2,44 | **1,97** | 1,78 | 77 % | 2,11 / 2,29 | nein (3/4) |
-| Vergleich: EMA21/34 ohne Squeeze (1w) | 2,41 | **1,94** | 1,65 | 77 % | 2,15 / 2,26 | nein (3/4) |
+| Vergleich: EMA21/34 ohne Squeeze (1w) | 2,42 | **1,94** | 1,65 | 77 % | 2,15 / 2,26 | nein (3/4) |
+| TradeChartist BB Breakout (1d, nur Long) | 2,16 | **1,74** | 1,36 | 77 % | 1,80 / 1,99 | nein (3/4) |
+| ChartSchool Last Stochastic (1d, nur Long) | 1,90 | **1,67** | 1,55 | 77 % | 1,70 / 1,65 | nein (3/4) |
 | Vergleich: 6-Wochen-Hoch-Ausbruch (1w) | 2,66 | **1,67** | 1,44 | 73 % | 1,81 / 2,02 | nein (3/4) |
-| TradingLab Bollinger + RSI (1d, nur Long) | 1,97 | **1,59** | 2,18 | 91 % | 1,63 / 1,44 | nein (3/4) |
+| TradingLab Bollinger + RSI (1d, nur Long) | 2,03 | **1,59** | 2,18 | 91 % | 1,63 / 1,44 | nein (3/4) |
 | Vergleich: umgekehrte Saison 20.04.–16.10. (1d) | 2,26 | **1,57** | 1,37 | 73 % | 1,86 / 2,39 | nein (2/4) |
 | KivancOzbilgic SuperTrend (1d, nur Long) | 1,73 | **1,55** | 1,31 | 73 % | 1,62 / 1,70 | nein (3/4) |
-| QS/Connors %b 3 Tage (1d) | 1,88 | **1,51** | 1,33 | 82 % | 1,58 / 1,18 | robust |
-| Trade Pro Ichimoku (1d, nur Long) | 1,75 | **1,49** | 1,32 | 77 % | 1,69 / 2,16 | nein (3/4) |
-| Wochen-Ausbruch + MACD-Ausstieg (1w) | 1,87 | **1,49** | 1,36 | 68 % | 1,54 / 1,93 | nein (2/4) |
-| Connors RSI(2) (1d) | 1,75 | **1,47** | 1,24 | 82 % | 1,52 / 1,17 | robust |
-| QS/Connors RSI(5) 30/50 (1d) | 1,59 | **1,46** | 1,19 | 82 % | 1,52 / 1,24 | robust |
-| QS/Connors R3 (1d) | 1,63 | **1,43** | 1,17 | 82 % | 1,47 / 1,20 | robust |
+| Vergleich: SR-Trendwechsel ohne Ausbruch (1d, nur Long) | 1,89 | **1,52** | 1,26 | 77 % | 1,58 / 1,74 | nein (3/4) |
+| pmk07 SR Trend (1d, nur Long) | 1,88 | **1,52** | 1,27 | 77 % | 1,58 / 1,76 | nein (3/4) |
+| QS/Connors %b 3 Tage (1d) | 1,89 | **1,51** | 1,33 | 82 % | 1,58 / 1,18 | robust |
+| Trade Pro Ichimoku (1d, nur Long) | 1,76 | **1,49** | 1,32 | 77 % | 1,69 / 2,16 | nein (3/4) |
+| Wochen-Ausbruch + MACD-Ausstieg (1w) | 1,88 | **1,49** | 1,36 | 68 % | 1,54 / 1,93 | nein (2/4) |
+| Connors RSI(2) (1d) | 1,76 | **1,47** | 1,24 | 82 % | 1,52 / 1,17 | robust |
+| Vergleich: Kurs kreuzt SMA55 (1d, nur Long) | 1,69 | **1,47** | 1,24 | 77 % | 1,49 / 1,53 | nein (3/4) |
+| QS/Connors RSI(5) 30/50 (1d) | 1,61 | **1,46** | 1,19 | 82 % | 1,52 / 1,24 | robust |
+| QS/Connors R3 (1d) | 1,64 | **1,43** | 1,17 | 82 % | 1,47 / 1,20 | robust |
 | QS/Connors 3 Tage tiefere Hochs/Tiefs (1d) | 1,46 | **1,41** | 1,27 | 82 % | 1,48 / 1,18 | robust |
+| Vergleich: Stochastik(39) kreuzt 50 (1d, nur Long) | 1,59 | **1,41** | 1,29 | 73 % | 1,42 / 1,47 | nein (3/4) |
 | KivancOzbilgic MACD ReLoaded (1d, nur Long) | 1,56 | **1,39** | 1,30 | 73 % | 1,46 / 1,53 | nein (3/4) |
-| Connors Double 7s (1d) | 1,47 | **1,38** | 1,17 | 82 % | 1,41 / 1,28 | robust |
-| QS/Connors 4 von 5 Tagen runter (1d) | 1,53 | **1,38** | 1,20 | 82 % | 1,42 / 1,18 | robust |
+| Connors Double 7s (1d) | 1,48 | **1,38** | 1,17 | 82 % | 1,41 / 1,28 | robust |
+| QS/Connors 4 von 5 Tagen runter (1d) | 1,55 | **1,38** | 1,20 | 82 % | 1,42 / 1,18 | robust |
 | Glow Ribbon Flip (1d, nur Long) | 1,45 | **1,37** | 1,19 | 77 % | 1,41 / 1,53 | nein (3/4) |
-| QS/Connors Double 5 (1d) | 1,36 | **1,34** | 1,18 | 82 % | 1,36 / 1,22 | robust |
-| Turtles tmr0 (1d, nur Long) | 1,66 | **1,34** | 1,21 | 73 % | 1,36 / 1,52 | nein (3/4) |
+| QS/Connors Double 5 (1d) | 1,37 | **1,34** | 1,18 | 82 % | 1,36 / 1,22 | robust |
+| Turtles tmr0 (1d, nur Long) | 1,67 | **1,34** | 1,21 | 73 % | 1,36 / 1,52 | nein (3/4) |
 | Vergleich: EMA21/34 ohne Squeeze (1d) | 1,49 | **1,32** | 1,20 | 73 % | 1,32 / 1,40 | nein (3/4) |
 | QS 3 Swing-Regeln (1d) | 1,39 | **1,29** | 1,20 | 95 % | 1,35 / 1,18 | robust |
-| Vergleich: MACD-Histogramm kreuzt 0 (1d, nur Long) | 1,42 | **1,29** | 1,24 | 82 % | 1,32 / 1,35 | nein (3/4) |
+| Vergleich: MACD-Histogramm kreuzt 0 (1d, nur Long) | 1,43 | **1,29** | 1,24 | 82 % | 1,32 / 1,35 | nein (3/4) |
 | EMA200 + RSI + Engulfing (1d) | 1,43 | **1,28** | 1,12 | 68 % | 1,35 / 1,62 | nein (2/4) |
 | Squeeze + EMA21/34 (1d) | 1,40 | **1,27** | 1,16 | 77 % | 1,29 / 1,43 | nein (3/4) |
-| Vergleich: 5-Tage-Tief ohne Zeitstopp (1d) | 1,30 | **1,27** | 1,18 | 86 % | 1,32 / 1,18 | robust |
-| Vergleich: Moving Momentum ohne Stochastik (1d) | 1,83 | **1,27** | 1,16 | 68 % | 1,27 / 2,26 | nein (2/4) |
+| Vergleich: 5-Tage-Tief ohne Zeitstopp (1d) | 1,31 | **1,27** | 1,18 | 86 % | 1,32 / 1,18 | robust |
+| Vergleich: Moving Momentum ohne Stochastik (1d) | 1,83 | **1,27** | 1,16 | 68 % | 1,27 / 2,27 | nein (2/4) |
 | ChartSchool Stochastic Pop (1d, nur Long) | 1,34 | **1,26** | 1,32 | 82 % | 1,28 / 1,40 | nein (3/4) |
 | Financial Wisdom Pullback (1d) | 0,89 | **1,26** | 1,00 | 64 % | 1,33 / 1,47 | nein (1/4) |
-| QS 5 Regeln (1d) | 1,32 | **1,26** | 1,16 | 86 % | 1,30 / 1,18 | robust |
-| QuantNomad Heikin-Ashi PSAR (1d, nur Long) | 1,44 | **1,25** | 1,16 | 77 % | 1,27 / 1,38 | nein (3/4) |
-| Vergleich: Kurs kreuzt EMA20 (1d, nur Long) | 1,38 | **1,25** | 1,16 | 77 % | 1,25 / 1,31 | nein (3/4) |
+| QS 5 Regeln (1d) | 1,33 | **1,26** | 1,16 | 86 % | 1,30 / 1,18 | robust |
+| QuantNomad Heikin-Ashi PSAR (1d, nur Long) | 1,45 | **1,25** | 1,16 | 77 % | 1,27 / 1,38 | nein (3/4) |
+| Vergleich: Kurs kreuzt EMA20 (1d, nur Long) | 1,39 | **1,25** | 1,16 | 77 % | 1,25 / 1,31 | nein (3/4) |
 | Vergleich: grüne Kerze > EMA200 (1d) | 1,33 | **1,25** | 1,12 | 77 % | 1,32 / 1,62 | nein (3/4) |
-| Moving Momentum (1d) | 1,67 | **1,24** | 1,03 | 55 % | 1,28 / 2,23 | nein (2/4) |
-| ChartSchool Pre-Holiday (2 Tage vorher, 1d) | 1,13 | **1,23** | 1,07 | 68 % | 1,25 / 1,11 | nein (3/4) |
+| Moving Momentum (1d) | 1,68 | **1,24** | 1,03 | 55 % | 1,28 / 2,23 | nein (2/4) |
+| ChartSchool Pre-Holiday (2 Tage vorher, 1d) | 1,14 | **1,23** | 1,07 | 68 % | 1,25 / 1,11 | nein (3/4) |
 | Vergleich: Fraktal-Ausbruch ohne Trendfilter (1d) | 1,29 | **1,23** | 1,18 | 77 % | 1,27 / 1,27 | nein (3/4) |
-| Vergleich: Kauf nach rotem Tag (1d) | 1,27 | **1,23** | 1,13 | 82 % | 1,26 / 1,18 | robust |
-| Vergleich: PSAR auf normalen Kerzen (1d, nur Long) | 1,36 | **1,23** | 1,13 | 77 % | 1,24 / 1,37 | nein (3/4) |
+| Vergleich: Kauf nach rotem Tag (1d) | 1,28 | **1,23** | 1,13 | 82 % | 1,26 / 1,18 | robust |
+| Vergleich: PSAR auf normalen Kerzen (1d, nur Long) | 1,37 | **1,23** | 1,13 | 77 % | 1,24 / 1,36 | nein (3/4) |
 | SerdarYILMAZ AO+Stoch+RSI+ATR (1d, nur Long) | 1,01 | **1,22** | 1,20 | 77 % | 1,28 / 1,15 | nein (3/4) |
-| Vergleich: roter Tag > SMA200 (1d) | 1,25 | **1,20** | 1,10 | 77 % | 1,22 / 1,14 | robust |
+| Vergleich: roter Tag > SMA200 (1d) | 1,26 | **1,20** | 1,10 | 77 % | 1,22 / 1,14 | robust |
 | QS 5-Tage-Tief + Zeitstopp (1d) | 1,18 | **1,19** | 1,13 | 86 % | 1,22 / 1,15 | robust |
 | ChartArt Fractal Breakout (1d) | 1,10 | **1,14** | 1,12 | 82 % | 1,15 / 1,14 | nein (3/4) |
 | Bollinger %B + MFI (1d, nur Long) | 1,35 | **1,12** | 1,15 | 64 % | 1,13 / 1,34 | nein (2/4) |
 | Vergleich: Umkehrtag im Aufwärtstrend (1d) | 1,22 | **1,11** | 1,05 | 73 % | 1,16 / 1,32 | nein (3/4) |
 | Trade Pro Ichimoku (1d) | 1,13 | **1,10** | 0,99 | 68 % | 1,01 / 2,28 | nein (1/4) |
-| Vergleich: nur Bollinger 30 (1d) | 0,93 | **1,04** | 1,05 | 64 % | 1,06 / 1,47 | nein (1/4) |
+| Connors CVR3 VIX (VIX-Stop, 1d, nur Long) | 1,09 | **1,08** | 1,00 | 68 % | 1,09 / 1,17 | nein (1/4) |
+| TradeChartist BB Breakout (1d) | 1,18 | **1,04** | 0,90 | 55 % | 1,05 / 1,86 | nein (0/4) |
+| Vergleich: nur Bollinger 30 (1d) | 0,94 | **1,04** | 1,05 | 64 % | 1,06 / 1,47 | nein (1/4) |
 | TradingLab Bollinger + RSI (1d) | 0,81 | **1,03** | 1,09 | 59 % | 1,09 / 1,52 | nein (0/4) |
+| ChartSchool Last Stochastic (1d) | 1,04 | **1,02** | 1,06 | 45 % | 1,02 / 1,62 | nein (0/4) |
+| Vergleich: Kurs kreuzt SMA55 (1d) | 1,11 | **1,02** | 0,93 | 59 % | 1,02 / 1,46 | nein (0/4) |
 | Vergleich: nur Stochastik 20/80 + ATR (1d) | 0,95 | **1,02** | 1,01 | 59 % | 1,05 / 1,15 | nein (1/4) |
+| Connors CVR3 VIX (3 Tage, 1d) | 0,97 | **1,01** | 0,85 | 50 % | 0,99 / 1,13 | nein (0/4) |
+| Connors CVR3 VIX (VIX-Stop, 1d) | 1,00 | **1,01** | 0,92 | 55 % | 1,02 / 1,19 | nein (0/4) |
 | EMA50 Pullback (1d) | 1,13 | **1,01** | 0,91 | 48 % | 0,97 / 1,65 | nein (0/4) |
 | Glow Ribbon Flip (1d) | 1,07 | **1,01** | 0,98 | 45 % | 0,98 / 1,51 | nein (0/4) |
+| Vergleich: Stochastik(39) kreuzt 50 (1d) | 1,09 | **1,01** | 1,01 | 59 % | 1,01 / 1,42 | nein (0/4) |
 | KivancOzbilgic SuperTrend (1d) | 1,06 | **1,00** | 0,94 | 45 % | 1,02 / 1,64 | nein (0/4) |
 | Crabel NR7 (Schluss Einstiegstag, 1d) | 1,07 | **0,99** | 0,96 | 45 % | 1,01 / 1,06 | nein (0/4) |
-| Crabel NR7 (erster Gewinn-Schluss, 1d) | 1,07 | **0,99** | 0,95 | 41 % | 1,01 / 1,06 | nein (0/4) |
-| Donchian 50 + MACD (1d) | 1,15 | **0,99** | 0,81 | 59 % | 0,95 / 1,77 | nein (0/4) |
-| SerdarYILMAZ AO+Stoch+RSI+ATR (1d) | 0,85 | **0,99** | 1,02 | 45 % | 1,05 / 1,16 | nein (0/4) |
+| Crabel NR7 (erster Gewinn-Schluss, 1d) | 1,07 | **0,99** | 0,95 | 41 % | 1,01 / 1,07 | nein (0/4) |
+| Donchian 50 + MACD (1d) | 1,14 | **0,99** | 0,81 | 59 % | 0,95 / 1,77 | nein (0/4) |
+| SerdarYILMAZ AO+Stoch+RSI+ATR (1d) | 0,85 | **0,99** | 1,02 | 45 % | 1,05 / 1,15 | nein (0/4) |
 | Turtles tmr0 (1d) | 1,14 | **0,99** | 0,93 | 45 % | 0,97 / 1,47 | nein (0/4) |
-| Vergleich: Donchian 50 ohne MACD (1d) | 1,15 | **0,99** | 0,82 | 59 % | 0,95 / 1,77 | nein (0/4) |
+| Vergleich: Donchian 50 ohne MACD (1d) | 1,14 | **0,99** | 0,82 | 59 % | 0,95 / 1,77 | nein (0/4) |
+| Vergleich: SR-Trendwechsel ohne Ausbruch (1d) | 1,16 | **0,99** | 0,91 | 50 % | 1,01 / 1,66 | nein (0/4) |
+| Vergleich: VIX 10 % über/unter SMA10 (VIX-Stop, 1d) | 0,99 | **0,99** | 0,98 | 50 % | 1,01 / 1,19 | nein (0/4) |
+| pmk07 SR Trend (1d) | 1,14 | **0,99** | 0,92 | 45 % | 1,00 / 1,68 | nein (0/4) |
 | Vergleich: Ausbruch aus jedem Vortag (Schluss Einstiegstag, 1d) | 1,01 | **0,98** | 0,97 | 27 % | 0,97 / 1,06 | nein (0/4) |
 | Vergleich: EMA21-Kreuz, fester Stop (1d) | 1,03 | **0,98** | 1,00 | 59 % | 0,97 / 1,22 | nein (0/4) |
 | Vergleich: nur Schluss über/unter Wolke (1d) | 0,99 | **0,98** | 1,01 | 41 % | 0,95 / 1,60 | nein (0/4) |
 | Vergleich: Ausbruch aus jedem Vortag (erster Gewinn-Schluss, 1d) | 1,01 | **0,97** | 0,97 | 18 % | 0,96 / 1,08 | nein (0/4) |
-| Vergleich: MACD-Histogramm kreuzt 0 (1d) | 1,02 | **0,97** | 1,02 | 36 % | 0,99 / 1,35 | nein (0/4) |
-| Vergleich: normales Wochenende Fr→Mo (1d) | 1,01 | **0,97** | 0,94 | 50 % | 0,98 / 1,06 | nein (0/4) |
+| Vergleich: MACD-Histogramm kreuzt 0 (1d) | 1,01 | **0,97** | 1,02 | 36 % | 0,99 / 1,35 | nein (0/4) |
+| Vergleich: normales Wochenende Fr→Mo (1d) | 1,02 | **0,97** | 0,94 | 50 % | 0,98 / 1,06 | nein (0/4) |
 | QuantNomad Heikin-Ashi PSAR (1d) | 1,05 | **0,96** | 0,97 | 32 % | 0,95 / 1,36 | nein (0/4) |
 | Vergleich: Kurs kreuzt EMA20 (1d) | 1,03 | **0,96** | 0,97 | 45 % | 0,95 / 1,28 | nein (0/4) |
 | Vergleich: Stochastik-Kreuz ohne ADX/Volumen (1d) | 1,09 | **0,96** | 0,94 | 41 % | 0,94 / 1,37 | nein (0/4) |
 | KivancOzbilgic MACD ReLoaded (1d) | 1,00 | **0,95** | 0,97 | 27 % | 0,98 / 1,52 | nein (0/4) |
 | Vergleich: PSAR auf normalen Kerzen (1d) | 1,00 | **0,95** | 0,95 | 23 % | 0,94 / 1,35 | nein (0/4) |
 | Bollinger %B + MFI (1d) | 1,00 | **0,93** | 0,92 | 36 % | 0,87 / 1,33 | nein (0/4) |
-| ChartSchool Pre-Holiday (1 Tag vorher, 1d) | 0,93 | **0,93** | 0,65 | 41 % | 0,92 / 1,06 | nein (0/4) |
-| Vergleich: jede MACD-Kreuzung (1d) | 0,96 | **0,93** | 0,98 | 36 % | 0,94 / 1,36 | nein (0/4) |
+| ChartSchool Pre-Holiday (1 Tag vorher, 1d) | 0,94 | **0,93** | 0,65 | 41 % | 0,92 / 1,06 | nein (0/4) |
+| Vergleich: jede MACD-Kreuzung (1d) | 0,95 | **0,93** | 0,98 | 36 % | 0,94 / 1,36 | nein (0/4) |
 | Vergleich: nur %B 0,8/0,2 + SAR (1d) | 1,06 | **0,92** | 0,96 | 18 % | 0,91 / 1,31 | nein (0/4) |
-| ChartSchool Stochastic Pop & Drop (1d) | 0,92 | **0,89** | 0,90 | 23 % | 0,90 / 1,35 | nein (0/4) |
+| ChartSchool Stochastic Pop & Drop (1d) | 0,91 | **0,89** | 0,90 | 23 % | 0,90 / 1,35 | nein (0/4) |
 | Vergleich: RSI kreuzt 30/70 (1d) | 0,59 | **0,78** | 0,88 | 32 % | 0,77 / 2,69 | nein (0/4) |
-| ChartArt Stochastik + RSI (1d) | 0,52 | **0,63** | 0,72 | 36 % | 0,69 / 4,04 | nein (0/4) |
+| ChartArt Stochastik + RSI (1d) | 0,49 | **0,63** | 0,72 | 36 % | 0,69 / 4,04 | nein (0/4) |
 | Vergleich: nur Bollinger-Kreuz (1d) | 0,39 | **0,45** | 0,44 | 23 % | 0,54 / 4,69 | nein (0/4) |
-| ChartArt Bollinger + RSI (1d) | 0,25 | **0,34** | 0,51 | 23 % | 0,44 / 7,20 | nein (0/4) |
-| ChartArt MACD + Stochastik (1d) | 0,05 | **0,15** | 0,63 | 9 % | 0,17 / 14,26 | nein (0/4) |
+| ChartArt Bollinger + RSI (1d) | 0,24 | **0,34** | 0,51 | 23 % | 0,44 / 7,21 | nein (0/4) |
+| ChartArt MACD + Stochastik (1d) | 0,04 | **0,15** | 0,63 | 9 % | 0,17 / 14,22 | nein (0/4) |
 
-*Tabelle Stand 26.11.2026: Zufallstest mit 10.000 Durchläufen (vorher 1.000), NR7-Vergleich wieder enthalten.*
+*Tabelle Stand 29.11.2026: neu SR Trend (pmk07), BB Breakout (TradeChartist), CVR3 VIX, Last Stochastic samt Vergleichen.*
 
 **Ergebnis (Stand 13.10.2026):**
 1. **Alle Profit-Faktoren sinken** gegenüber der kleinen Liste (z. B. Squeeze 1w 2,54 → 1,97,
