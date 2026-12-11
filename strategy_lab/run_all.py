@@ -13,7 +13,8 @@ from dataclasses import asdict
 import pandas as pd
 
 from .engine import DEFAULT_COST, make_trade, summarize
-from .strategies import (bb_breakout_tc, cvr3_vix, last_stochastic, sr_trend,
+from .strategies import (keltner_wt, delta_rsi, macd_zero_swing, faber_sectors,
+                         bb_breakout_tc, cvr3_vix, last_stochastic, sr_trend,
                          ha_psar, nr7, pre_holiday, tradedots_breakout,
                          chartart_stoch_rsi, macd_reloaded, six_month_macd, slope_performance,
                          day_trader_skill, bollinger_pb_mfi, chartart_macd_stoch, fractal_breakout, fw_pullback,
@@ -171,6 +172,18 @@ VIDEOS = {
     "ChartSchool Last Stochastic (1d, nur Long)": ("StockCharts ChartSchool", "https://chartschool.stockcharts.com/table-of-contents/trading-strategies-and-models/trading-strategies/the-last-stochastic-technique", "Tageskerzen seit 2005"),
     "Vergleich: Stochastik(39) kreuzt 50 (1d)": ("–", "", "Tageskerzen seit 2005"),
     "Vergleich: Stochastik(39) kreuzt 50 (1d, nur Long)": ("–", "", "Tageskerzen seit 2005"),
+    "WunderTrading Keltner + DMI (1d)": ("TradingView: WunderTrading", "https://www.tradingview.com/script/ezSBm5MS-Keltner-Channel-Trend-Based-Strategy/", "Tageskerzen seit 2005"),
+    "Vergleich: nur Keltner-Ausbruch (1d)": ("–", "", "Tageskerzen seit 2005"),
+    "tbiktag Delta-RSI (1d)": ("TradingView: tbiktag", "https://www.tradingview.com/script/oIHW2xG2/", "Tageskerzen seit 2005"),
+    "Vergleich: lineare RSI-Steigung (1d)": ("–", "", "Tageskerzen seit 2005"),
+    "ChartSchool MACD-Nullkreuz + Swing (1d)": ("StockCharts ChartSchool", "https://chartschool.stockcharts.com/table-of-contents/trading-strategies-and-models/trading-strategies/macd-zero-line-crosses-with-swing-points", "Tageskerzen seit 2005"),
+    "Vergleich: reines MACD-Nullkreuz (1d)": ("–", "", "Tageskerzen seit 2005"),
+    "tbiktag Delta-RSI (1d, nur Long)": ("TradingView: tbiktag", "https://www.tradingview.com/script/oIHW2xG2/", "Tageskerzen seit 2005"),
+    "Vergleich: lineare RSI-Steigung (1d, nur Long)": ("–", "", "Tageskerzen seit 2005"),
+    "ChartSchool MACD-Nullkreuz + Swing (1d, nur Long)": ("StockCharts ChartSchool", "https://chartschool.stockcharts.com/table-of-contents/trading-strategies-and-models/trading-strategies/macd-zero-line-crosses-with-swing-points", "Tageskerzen seit 2005"),
+    "Vergleich: reines MACD-Nullkreuz (1d, nur Long)": ("–", "", "Tageskerzen seit 2005"),
+    "Faber Sektor-Rotation Top 3 (1M)": ("StockCharts ChartSchool (Faber)", "https://chartschool.stockcharts.com/table-of-contents/trading-strategies-and-models/trading-strategies/fabers-sector-rotation-trading-strategy", "9 Sektor-ETFs, Monatsschluss seit 2005"),
+    "Vergleich: alle Sektoren mit SPY-Filter (1M)": ("–", "", "9 Sektor-ETFs, Monatsschluss seit 2005"),
 }
 
 
@@ -324,6 +337,18 @@ def main():
         ("LastStoch Long", lambda: last_stochastic.run(SWING, shorts=False)),
         ("Vergleich LastStoch", lambda: last_stochastic.run(SWING, baseline=True)),
         ("Vergleich LastStoch Long", lambda: last_stochastic.run(SWING, baseline=True, shorts=False)),
+        ("WT Keltner", lambda: keltner_wt.run(SWING)),
+        ("Vergleich WT Keltner", lambda: keltner_wt.run(SWING, baseline=True)),
+        ("DRSI", lambda: delta_rsi.run(SWING)),
+        ("DRSI Long", lambda: delta_rsi.run(SWING, shorts=False)),
+        ("Vergleich DRSI", lambda: delta_rsi.run(SWING, baseline=True)),
+        ("Vergleich DRSI Long", lambda: delta_rsi.run(SWING, baseline=True, shorts=False)),
+        ("MACD0 Swing", lambda: macd_zero_swing.run(SWING)),
+        ("MACD0 Swing Long", lambda: macd_zero_swing.run(SWING, shorts=False)),
+        ("Vergleich MACD0", lambda: macd_zero_swing.run(SWING, baseline=True)),
+        ("Vergleich MACD0 Long", lambda: macd_zero_swing.run(SWING, baseline=True, shorts=False)),
+        ("Faber", lambda: faber_sectors.run()),
+        ("Vergleich Faber", lambda: faber_sectors.run(baseline=True)),
         ("DataTrader 30m", lambda: dt_stoch_rsi_macd.run(FOREX_WIDE, "30m", "60d")),
         ("DataTrader 1h", lambda: dt_stoch_rsi_macd.run(FOREX_WIDE, "1h", "730d")),
         ("Vergleich DT 30m", lambda: dt_stoch_rsi_macd.run(FOREX_WIDE, "30m", "60d", baseline=True)),

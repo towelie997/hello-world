@@ -27,7 +27,8 @@ from . import momentum_filter, robustness
 from .engine import summarize
 from .tradestore import read_trades, write_trades
 from .run_all import RESULTS, VIDEOS
-from .strategies import (bb_breakout_tc, cvr3_vix, last_stochastic, sr_trend,
+from .strategies import (keltner_wt, delta_rsi, macd_zero_swing, faber_sectors,
+                         bb_breakout_tc, cvr3_vix, last_stochastic, sr_trend,
                          ha_psar, nr7, pre_holiday, tradedots_breakout,
                          chartart_stoch_rsi, macd_reloaded, six_month_macd, slope_performance,
                          bollinger_pb_mfi, chartart_macd_stoch, fractal_breakout, fw_pullback,
@@ -155,6 +156,16 @@ def jobs_for(U):
         ("LastStoch Long", lambda: last_stochastic.run(U, shorts=False)),
         ("Vergleich LastStoch", lambda: last_stochastic.run(U, baseline=True)),
         ("Vergleich LastStoch Long", lambda: last_stochastic.run(U, baseline=True, shorts=False)),
+        ("WT Keltner", lambda: keltner_wt.run(U)),
+        ("Vergleich WT Keltner", lambda: keltner_wt.run(U, baseline=True)),
+        ("DRSI", lambda: delta_rsi.run(U)),
+        ("DRSI Long", lambda: delta_rsi.run(U, shorts=False)),
+        ("Vergleich DRSI", lambda: delta_rsi.run(U, baseline=True)),
+        ("Vergleich DRSI Long", lambda: delta_rsi.run(U, baseline=True, shorts=False)),
+        ("MACD0 Swing", lambda: macd_zero_swing.run(U)),
+        ("MACD0 Swing Long", lambda: macd_zero_swing.run(U, shorts=False)),
+        ("Vergleich MACD0", lambda: macd_zero_swing.run(U, baseline=True)),
+        ("Vergleich MACD0 Long", lambda: macd_zero_swing.run(U, baseline=True, shorts=False)),
     ]
 
 
