@@ -1,134 +1,146 @@
 strategie,kanal,daten,trades,trefferquote_%,avg_R,summe_R,profit_factor,max_dd_R,avg_pct,video
-ChartSchool Slope Performance Trend (1M),StockCharts ChartSchool,Monatsschlusskurse seit 2005,183,60.1,21.674,3966.3,10.41,-34.9,47.521,https://chartschool.stockcharts.com/table-of-contents/trading-strategies-and-models/trading-strategies/slope-performance-trend
-Vergleich: nur 12-Monats-Steigung des Kurses (1M),–,Monatsschlusskurse seit 2005,243,53.1,15.655,3804.2,6.65,-53.6,36.6,
-"ChartArt MACD + SMA200 (1d, nur Long)",TradingView: ChartArt,Tageskerzen seit 2005,182,53.8,20.433,3718.8,6.53,-85.4,42.081,https://www.tradingview.com/script/yMCa3XZD/
-"ChartArt Bollinger + RSI (1d, nur Long)",TradingView: ChartArt,Tageskerzen seit 2005,147,76.2,5.656,831.5,5.15,-84.8,18.363,https://www.tradingview.com/script/uCV8I4xA/
-TradeDots Kurs + Volumen-Ausbruch (1d),TradingView: TradeDots,Tageskerzen seit 2005,232,49.1,8.618,1999.3,4.59,-50.7,24.668,https://www.tradingview.com/script/jc2hs2qK/
-ChartArt Golden Cross (1d),TradingView: ChartArt,Tageskerzen seit 2005,393,48.6,8.512,3345.0,4.33,-89.5,21.633,https://www.tradingview.com/script/6ZReHYKn/
-Weinstein Stufe 2 (1w),Trade With Trend (Weinstein),Wochenkerzen seit 2005,278,48.2,0.964,268.1,4.25,-9.7,21.667,https://youtu.be/Ux_uuOj-gKs
-Vergleich: Stufe 2 ohne rel. Stärke (1w),–,Wochenkerzen seit 2005,334,44.3,0.861,287.5,3.88,-12.9,18.498,
-"ChartArt Stochastik + RSI (1d, nur Long)",TradingView: ChartArt,Tageskerzen seit 2005,285,76.8,4.323,1232.1,3.83,-153.4,13.454,https://www.tradingview.com/script/IGJPEi7L/
-"ChartArt MACD + Stochastik (1d, nur Long)",TradingView: ChartArt,Tageskerzen seit 2005,87,73.6,6.195,539.0,3.64,-39.4,16.686,https://www.tradingview.com/script/G5ro3y87/
-Vergleich: 60-Tage-Ausbruch ohne Volumen (1d),–,Tageskerzen seit 2005,575,39.1,5.372,3089.0,3.6,-98.6,14.215,
-Sy Harding Six-Month Cycle MACD (1d),StockCharts ChartSchool (Sy Harding),Tageskerzen seit 2005,583,66.2,3.658,2132.4,2.98,-134.1,8.165,https://chartschool.stockcharts.com/table-of-contents/trading-strategies-and-models/trading-strategies/six-month-cycle-macd
-"Moving Momentum (1d, nur Long)",StockCharts ChartSchool (A. Hill),Tageskerzen seit 2005,587,35.1,1.158,679.6,2.94,-29.7,8.962,https://chartschool.stockcharts.com/table-of-contents/trading-strategies-and-models/trading-strategies/moving-momentum
-Vergleich: Saison 16.10.–20.04. ohne MACD (1d),–,Tageskerzen seit 2005,584,66.1,3.495,2040.9,2.87,-125.8,7.363,
-Vergleich: Kurs kreuzt SMA200 (1d),–,Tageskerzen seit 2005,2146,26.3,1.32,2833.2,2.77,-88.7,3.997,
-Vergleich: 6-Wochen-Hoch-Ausbruch (1w),–,Wochenkerzen seit 2005,1157,35.4,0.978,1131.3,2.66,-60.7,5.324,
-ChartArt MACD + SMA200 (1d),TradingView: ChartArt,Tageskerzen seit 2005,354,38.4,7.783,2755.1,2.44,-203.8,12.807,https://www.tradingview.com/script/yMCa3XZD/
-Squeeze + EMA21/34 (1w),BrandonTrades,Wochenkerzen seit 2005,581,33.9,1.114,647.5,2.44,-31.4,5.46,https://youtu.be/OKl208tuiIs
-Vergleich: EMA21/34 ohne Squeeze (1w),–,Wochenkerzen seit 2005,1293,30.2,1.207,1560.3,2.42,-90.0,5.776,
-"Vergleich: RSI kreuzt 30/70 (1d, nur Long)",–,Tageskerzen seit 2005,524,72.7,1.883,986.6,2.31,-171.3,4.928,
+ChartSchool Slope Performance Trend (1M),StockCharts ChartSchool,Monatsschlusskurse seit 2005,184,60.3,21.336,3925.8,10.13,-37.1,46.819,https://chartschool.stockcharts.com/table-of-contents/trading-strategies-and-models/trading-strategies/slope-performance-trend
+Vergleich: nur 12-Monats-Steigung des Kurses (1M),–,Monatsschlusskurse seit 2005,244,53.3,15.412,3760.5,6.5,-59.7,36.119,
+"ChartArt MACD + SMA200 (1d, nur Long)",TradingView: ChartArt,Tageskerzen seit 2005,182,53.3,20.106,3659.3,6.35,-85.4,41.481,https://www.tradingview.com/script/yMCa3XZD/
+"ChartArt Bollinger + RSI (1d, nur Long)",TradingView: ChartArt,Tageskerzen seit 2005,147,76.2,5.626,827.0,5.1,-84.8,18.186,https://www.tradingview.com/script/uCV8I4xA/
+Vergleich: alle Sektoren mit SPY-Filter (1M),–,"9 Sektor-ETFs, Monatsschluss seit 2005",162,54.3,6.164,998.6,4.73,-86.7,9.571,
+TradeDots Kurs + Volumen-Ausbruch (1d),TradingView: TradeDots,Tageskerzen seit 2005,233,49.4,8.559,1994.3,4.56,-50.7,24.505,https://www.tradingview.com/script/jc2hs2qK/
+ChartArt Golden Cross (1d),TradingView: ChartArt,Tageskerzen seit 2005,395,48.1,8.39,3314.2,4.27,-89.5,21.377,https://www.tradingview.com/script/6ZReHYKn/
+Weinstein Stufe 2 (1w),Trade With Trend (Weinstein),Wochenkerzen seit 2005,279,48.0,0.955,266.5,4.21,-9.7,21.492,https://youtu.be/Ux_uuOj-gKs
+Vergleich: Stufe 2 ohne rel. Stärke (1w),–,Wochenkerzen seit 2005,335,44.2,0.852,285.5,3.85,-12.9,18.36,
+"ChartArt Stochastik + RSI (1d, nur Long)",TradingView: ChartArt,Tageskerzen seit 2005,286,75.9,4.238,1212.1,3.73,-153.4,13.157,https://www.tradingview.com/script/IGJPEi7L/
+Vergleich: 60-Tage-Ausbruch ohne Volumen (1d),–,Tageskerzen seit 2005,575,38.8,5.331,3065.5,3.56,-98.6,14.121,
+"ChartArt MACD + Stochastik (1d, nur Long)",TradingView: ChartArt,Tageskerzen seit 2005,87,73.6,6.075,528.5,3.56,-39.4,16.363,https://www.tradingview.com/script/G5ro3y87/
+"Moving Momentum (1d, nur Long)",StockCharts ChartSchool (A. Hill),Tageskerzen seit 2005,589,35.0,1.148,676.0,2.92,-29.7,8.902,https://chartschool.stockcharts.com/table-of-contents/trading-strategies-and-models/trading-strategies/moving-momentum
+Sy Harding Six-Month Cycle MACD (1d),StockCharts ChartSchool (Sy Harding),Tageskerzen seit 2005,584,65.8,3.59,2096.7,2.91,-134.1,7.999,https://chartschool.stockcharts.com/table-of-contents/trading-strategies-and-models/trading-strategies/six-month-cycle-macd
+Vergleich: Saison 16.10.–20.04. ohne MACD (1d),–,Tageskerzen seit 2005,584,65.6,3.431,2003.7,2.8,-125.8,7.224,
+Vergleich: Kurs kreuzt SMA200 (1d),–,Tageskerzen seit 2005,2154,26.2,1.305,2811.0,2.75,-88.7,3.957,
+Vergleich: 6-Wochen-Hoch-Ausbruch (1w),–,Wochenkerzen seit 2005,1158,35.5,0.976,1129.7,2.66,-60.7,5.311,
+Squeeze + EMA21/34 (1w),BrandonTrades,Wochenkerzen seit 2005,581,33.9,1.109,644.2,2.42,-31.4,5.421,https://youtu.be/OKl208tuiIs
+ChartArt MACD + SMA200 (1d),TradingView: ChartArt,Tageskerzen seit 2005,354,38.7,7.629,2700.6,2.41,-203.8,12.551,https://www.tradingview.com/script/yMCa3XZD/
+Vergleich: EMA21/34 ohne Squeeze (1w),–,Wochenkerzen seit 2005,1294,30.1,1.195,1546.2,2.4,-90.0,5.733,
+"Vergleich: RSI kreuzt 30/70 (1d, nur Long)",–,Tageskerzen seit 2005,525,72.0,1.839,965.6,2.26,-171.3,4.786,
 Vergleich: umgekehrte Saison 20.04.–16.10. (1d),–,Tageskerzen seit 2005,560,60.2,2.819,1578.6,2.26,-262.7,8.225,
-"TradeChartist BB Breakout (1d, nur Long)",TradingView: TradeChartist,Tageskerzen seit 2005,1295,42.7,1.733,2243.9,2.16,-166.4,4.436,https://www.tradingview.com/script/GKgxKjlC/
-"TradingLab Bollinger + RSI (1d, nur Long)",TradingLab,Tageskerzen seit 2005,420,72.6,0.784,329.4,2.03,-99.0,2.338,https://youtu.be/pCmJ8wsAS_w
-"QS 3 Swing-Regeln (SPY, 1d)",Quantified Strategies,SPY Tageskerzen seit 2005,531,70.8,0.32,169.9,1.93,-17.0,0.498,https://youtu.be/lKzoUptU2io
-"ChartSchool Last Stochastic (1d, nur Long)",StockCharts ChartSchool,Tageskerzen seit 2005,2268,38.8,0.84,1904.0,1.9,-138.1,2.287,https://chartschool.stockcharts.com/table-of-contents/trading-strategies-and-models/trading-strategies/the-last-stochastic-technique
-"Vergleich: SR-Trendwechsel ohne Ausbruch (1d, nur Long)",–,Tageskerzen seit 2005,2058,41.6,1.078,2219.0,1.89,-161.5,2.944,
+Faber Sektor-Rotation Top 3 (1M),StockCharts ChartSchool (Faber),"9 Sektor-ETFs, Monatsschluss seit 2005",269,55.4,1.405,377.9,2.17,-50.2,2.122,https://chartschool.stockcharts.com/table-of-contents/trading-strategies-and-models/trading-strategies/fabers-sector-rotation-trading-strategy
+"TradeChartist BB Breakout (1d, nur Long)",TradingView: TradeChartist,Tageskerzen seit 2005,1298,42.7,1.719,2231.7,2.15,-166.4,4.398,https://www.tradingview.com/script/GKgxKjlC/
+"TradingLab Bollinger + RSI (1d, nur Long)",TradingLab,Tageskerzen seit 2005,420,73.1,0.787,330.3,2.03,-99.0,2.336,https://youtu.be/pCmJ8wsAS_w
+"QS 3 Swing-Regeln (SPY, 1d)",Quantified Strategies,SPY Tageskerzen seit 2005,532,70.7,0.317,168.4,1.92,-17.0,0.492,https://youtu.be/lKzoUptU2io
 QS/Connors %b 3 Tage (1d),Quantified Strategies (Connors),Tageskerzen seit 2005,1121,73.0,0.319,357.2,1.89,-25.1,0.724,https://youtu.be/gX8FjjKR7ec
-Wochen-Ausbruch + MACD-Ausstieg (1w),Financial Wisdom,Wochenkerzen seit 2005,809,36.6,0.488,395.0,1.88,-31.5,2.672,https://youtu.be/tPjz1esBQVc
-"pmk07 SR Trend (1d, nur Long)",TradingView: pmk07,Tageskerzen seit 2005,1758,44.8,1.163,2044.7,1.88,-152.7,3.153,https://www.tradingview.com/script/hwHKYkE0/
-Vergleich: Moving Momentum ohne Stochastik (1d),–,Tageskerzen seit 2005,1400,25.6,0.57,798.6,1.83,-78.3,3.845,
-"QS 5 Regeln (SPY, 1d)",Quantified Strategies,SPY Tageskerzen seit 2005,630,73.3,0.258,162.4,1.8,-18.0,0.38,https://youtu.be/KuXV0LRfJx8
-Connors RSI(2) (1d),Connors & Alvarez (Buch 2008),Tageskerzen seit 2005,2005,69.6,0.28,561.2,1.76,-45.4,0.57,
-"Trade Pro Ichimoku (1d, nur Long)",Trade Pro,Tageskerzen seit 2005,1086,47.7,0.411,446.8,1.76,-39.8,4.015,https://youtu.be/KE_SAzserLE
-"KivancOzbilgic SuperTrend (1d, nur Long)",TradingView: KivancOzbilgic,Tageskerzen seit 2005,2105,44.0,0.925,1946.9,1.73,-174.1,2.449,https://www.tradingview.com/script/P5Gu6F8k/
-"Vergleich: Kurs kreuzt SMA55 (1d, nur Long)",–,Tageskerzen seit 2005,4691,30.1,0.459,2154.9,1.69,-173.9,1.213,
-Moving Momentum (1d),StockCharts ChartSchool (A. Hill),Tageskerzen seit 2005,1103,27.3,0.442,487.1,1.68,-72.8,3.623,https://chartschool.stockcharts.com/table-of-contents/trading-strategies-and-models/trading-strategies/moving-momentum
-"Turtles tmr0 (1d, nur Long)",TradingView: tmr0,Tageskerzen seit 2005,4763,44.2,0.689,3283.6,1.67,-207.6,1.688,https://www.tradingview.com/script/Q1O23zJP/
-QS/Connors R3 (1d),Quantified Strategies (Connors),Tageskerzen seit 2005,3619,71.3,0.271,979.2,1.64,-73.6,0.575,https://youtu.be/gX8FjjKR7ec
-QS/Connors RSI(5) 30/50 (1d),Quantified Strategies (Connors),Tageskerzen seit 2005,2844,71.5,0.296,842.9,1.61,-95.4,0.596,https://youtu.be/gX8FjjKR7ec
-"Vergleich: Stochastik(39) kreuzt 50 (1d, nur Long)",–,Tageskerzen seit 2005,5348,30.9,0.399,2132.9,1.59,-240.1,1.023,
-"KivancOzbilgic MACD ReLoaded (1d, nur Long)",TradingView: KivancOzbilgic,Tageskerzen seit 2005,2919,40.5,0.614,1790.8,1.56,-169.1,1.669,https://www.tradingview.com/script/VO6DY8s1/
-QS/Connors 4 von 5 Tagen runter (1d),Quantified Strategies (Connors),Tageskerzen seit 2005,4044,69.8,0.209,844.5,1.55,-49.3,0.447,https://youtu.be/gX8FjjKR7ec
-Vergleich: EMA21/34 ohne Squeeze (1d),–,Tageskerzen seit 2005,6429,27.1,0.48,3087.7,1.49,-380.1,0.831,
-Connors Double 7s (1d),StatOasis (Connors),Tageskerzen seit 2005,4748,70.5,0.291,1379.4,1.48,-169.2,0.565,https://youtu.be/2CwM3u_8daY
-QS/Connors 3 Tage tiefere Hochs/Tiefs (1d),Quantified Strategies (Connors),Tageskerzen seit 2005,2648,70.5,0.182,480.9,1.46,-51.3,0.417,https://youtu.be/gX8FjjKR7ec
-"QuantNomad Heikin-Ashi PSAR (1d, nur Long)",TradingView: QuantNomad,Tageskerzen seit 2005,4834,46.7,0.425,2054.4,1.45,-207.9,0.939,https://www.tradingview.com/script/0iKy7lyG/
-"Glow Ribbon Flip (1d, nur Long)",TradingView: blitz_locked,Tageskerzen seit 2005,2442,40.5,0.186,453.2,1.45,-44.2,1.396,https://www.tradingview.com/script/OUOx3rYT/
-"Vergleich: MACD-Histogramm kreuzt 0 (1d, nur Long)",–,Tageskerzen seit 2005,5614,40.0,0.335,1878.2,1.43,-167.6,0.834,
-EMA200 + RSI + Engulfing (1d),TradingLab,Tageskerzen seit 2005,1610,42.4,0.261,420.5,1.43,-24.6,1.256,https://youtu.be/XBcMiYK7qYY
-Squeeze + EMA21/34 (1d),BrandonTrades,Tageskerzen seit 2005,2599,29.6,0.362,941.3,1.4,-139.4,1.004,https://youtu.be/OKl208tuiIs
-"Vergleich: Kurs kreuzt EMA20 (1d, nur Long)",–,Tageskerzen seit 2005,9121,33.5,0.213,1943.4,1.39,-246.9,0.521,
-QS 3 Swing-Regeln (1d),Quantified Strategies,Tageskerzen seit 2005,13589,67.1,0.17,2305.4,1.39,-125.2,0.45,https://youtu.be/lKzoUptU2io
-"Vergleich: PSAR auf normalen Kerzen (1d, nur Long)",–,Tageskerzen seit 2005,5228,45.2,0.343,1795.6,1.37,-248.1,0.801,
-QS/Connors Double 5 (1d),Quantified Strategies (Connors),Tageskerzen seit 2005,7015,69.7,0.186,1305.5,1.37,-144.2,0.384,https://youtu.be/gX8FjjKR7ec
-"Bollinger %B + MFI (1d, nur Long)",StockCharts ChartSchool (Bollinger),Tageskerzen seit 2005,1114,41.8,0.138,154.1,1.35,-25.8,0.861,https://chartschool.stockcharts.com/table-of-contents/trading-strategies-and-models/trading-strategies/percent-b-money-flow
+"ChartSchool Last Stochastic (1d, nur Long)",StockCharts ChartSchool,Tageskerzen seit 2005,2272,38.6,0.834,1894.9,1.89,-138.1,2.273,https://chartschool.stockcharts.com/table-of-contents/trading-strategies-and-models/trading-strategies/the-last-stochastic-technique
+"Vergleich: reines MACD-Nullkreuz (1d, nur Long)",–,Tageskerzen seit 2005,2375,37.9,0.963,2286.1,1.89,-177.4,2.489,
+Wochen-Ausbruch + MACD-Ausstieg (1w),Financial Wisdom,Wochenkerzen seit 2005,810,36.7,0.486,393.4,1.88,-31.5,2.657,https://youtu.be/tPjz1esBQVc
+"Vergleich: SR-Trendwechsel ohne Ausbruch (1d, nur Long)",–,Tageskerzen seit 2005,2064,41.6,1.068,2203.9,1.88,-161.5,2.916,
+"pmk07 SR Trend (1d, nur Long)",TradingView: pmk07,Tageskerzen seit 2005,1760,44.8,1.157,2035.5,1.87,-152.7,3.135,https://www.tradingview.com/script/hwHKYkE0/
+Vergleich: Moving Momentum ohne Stochastik (1d),–,Tageskerzen seit 2005,1406,25.5,0.566,795.3,1.82,-78.3,3.81,
+"QS 5 Regeln (SPY, 1d)",Quantified Strategies,SPY Tageskerzen seit 2005,632,73.3,0.256,161.9,1.79,-18.0,0.377,https://youtu.be/KuXV0LRfJx8
+Connors RSI(2) (1d),Connors & Alvarez (Buch 2008),Tageskerzen seit 2005,2009,69.6,0.281,564.9,1.77,-45.4,0.574,
+"Trade Pro Ichimoku (1d, nur Long)",Trade Pro,Tageskerzen seit 2005,1086,47.4,0.408,443.1,1.75,-39.8,3.972,https://youtu.be/KE_SAzserLE
+"KivancOzbilgic SuperTrend (1d, nur Long)",TradingView: KivancOzbilgic,Tageskerzen seit 2005,2110,44.0,0.918,1937.4,1.73,-174.1,2.431,https://www.tradingview.com/script/P5Gu6F8k/
+"Vergleich: Kurs kreuzt SMA55 (1d, nur Long)",–,Tageskerzen seit 2005,4697,30.0,0.456,2143.7,1.68,-173.9,1.204,
+Moving Momentum (1d),StockCharts ChartSchool (A. Hill),Tageskerzen seit 2005,1109,27.1,0.435,482.6,1.67,-72.8,3.582,https://chartschool.stockcharts.com/table-of-contents/trading-strategies-and-models/trading-strategies/moving-momentum
+"Turtles tmr0 (1d, nur Long)",TradingView: tmr0,Tageskerzen seit 2005,4767,44.1,0.686,3270.8,1.67,-207.6,1.677,https://www.tradingview.com/script/Q1O23zJP/
+QS/Connors R3 (1d),Quantified Strategies (Connors),Tageskerzen seit 2005,3624,71.3,0.27,979.7,1.64,-73.6,0.575,https://youtu.be/gX8FjjKR7ec
+QS/Connors RSI(5) 30/50 (1d),Quantified Strategies (Connors),Tageskerzen seit 2005,2848,71.6,0.296,843.5,1.61,-95.4,0.595,https://youtu.be/gX8FjjKR7ec
+"Vergleich: Stochastik(39) kreuzt 50 (1d, nur Long)",–,Tageskerzen seit 2005,5358,30.8,0.395,2117.1,1.58,-240.1,1.013,
+"KivancOzbilgic MACD ReLoaded (1d, nur Long)",TradingView: KivancOzbilgic,Tageskerzen seit 2005,2926,40.4,0.606,1774.6,1.55,-169.1,1.649,https://www.tradingview.com/script/VO6DY8s1/
+QS/Connors 4 von 5 Tagen runter (1d),Quantified Strategies (Connors),Tageskerzen seit 2005,4049,69.8,0.208,843.3,1.55,-49.3,0.446,https://youtu.be/gX8FjjKR7ec
+"Vergleich: lineare RSI-Steigung (1d, nur Long)",–,Tageskerzen seit 2005,3942,45.7,0.469,1846.8,1.49,-153.3,1.212,
+Vergleich: EMA21/34 ohne Squeeze (1d),–,Tageskerzen seit 2005,6442,27.0,0.474,3052.8,1.49,-380.1,0.822,
+Connors Double 7s (1d),StatOasis (Connors),Tageskerzen seit 2005,4754,70.5,0.289,1375.0,1.48,-169.2,0.563,https://youtu.be/2CwM3u_8daY
+QS/Connors 3 Tage tiefere Hochs/Tiefs (1d),Quantified Strategies (Connors),Tageskerzen seit 2005,2655,70.5,0.182,482.8,1.47,-51.3,0.418,https://youtu.be/gX8FjjKR7ec
+"Glow Ribbon Flip (1d, nur Long)",TradingView: blitz_locked,Tageskerzen seit 2005,2447,40.4,0.184,450.7,1.45,-44.2,1.383,https://www.tradingview.com/script/OUOx3rYT/
+"ChartSchool MACD-Nullkreuz + Swing (1d, nur Long)",StockCharts ChartSchool,Tageskerzen seit 2005,1703,42.1,0.139,236.9,1.45,-35.5,1.071,https://chartschool.stockcharts.com/table-of-contents/trading-strategies-and-models/trading-strategies/macd-zero-line-crosses-with-swing-points
+"QuantNomad Heikin-Ashi PSAR (1d, nur Long)",TradingView: QuantNomad,Tageskerzen seit 2005,4846,46.6,0.419,2031.9,1.44,-207.9,0.921,https://www.tradingview.com/script/0iKy7lyG/
+EMA200 + RSI + Engulfing (1d),TradingLab,Tageskerzen seit 2005,1611,42.3,0.26,418.1,1.43,-24.6,1.252,https://youtu.be/XBcMiYK7qYY
+"Vergleich: MACD-Histogramm kreuzt 0 (1d, nur Long)",–,Tageskerzen seit 2005,5629,39.9,0.33,1854.9,1.42,-167.6,0.816,
+Squeeze + EMA21/34 (1d),BrandonTrades,Tageskerzen seit 2005,2603,29.6,0.36,938.0,1.4,-139.4,1.0,https://youtu.be/OKl208tuiIs
+QS 3 Swing-Regeln (1d),Quantified Strategies,Tageskerzen seit 2005,13620,67.1,0.168,2292.7,1.39,-125.2,0.448,https://youtu.be/lKzoUptU2io
+"Vergleich: Kurs kreuzt EMA20 (1d, nur Long)",–,Tageskerzen seit 2005,9141,33.5,0.211,1926.3,1.38,-246.9,0.513,
+"Vergleich: PSAR auf normalen Kerzen (1d, nur Long)",–,Tageskerzen seit 2005,5243,45.1,0.338,1771.6,1.36,-248.1,0.783,
+QS/Connors Double 5 (1d),Quantified Strategies (Connors),Tageskerzen seit 2005,7027,69.6,0.185,1299.4,1.36,-144.2,0.381,https://youtu.be/gX8FjjKR7ec
+"Bollinger %B + MFI (1d, nur Long)",StockCharts ChartSchool (Bollinger),Tageskerzen seit 2005,1115,41.9,0.138,154.2,1.35,-25.8,0.861,https://chartschool.stockcharts.com/table-of-contents/trading-strategies-and-models/trading-strategies/percent-b-money-flow
 "ChartSchool Stochastic Pop (1d, nur Long)",StockCharts ChartSchool,Tageskerzen seit 2005,623,40.8,0.099,61.9,1.34,-20.3,0.792,https://chartschool.stockcharts.com/table-of-contents/trading-strategies-and-models/trading-strategies/stochastic-pop-and-drop
-QS 5 Regeln (1d),Quantified Strategies,Tageskerzen seit 2005,14703,67.9,0.139,2049.9,1.33,-166.2,0.357,https://youtu.be/KuXV0LRfJx8
-Vergleich: grüne Kerze > EMA200 (1d),–,Tageskerzen seit 2005,4278,40.6,0.209,893.5,1.33,-68.8,1.076,
-Vergleich: 5-Tage-Tief ohne Zeitstopp (1d),–,Tageskerzen seit 2005,12597,66.9,0.136,1719.0,1.31,-157.4,0.347,
-Vergleich: Fraktal-Ausbruch ohne Trendfilter (1d),–,Tageskerzen seit 2005,12138,53.5,0.178,2158.4,1.29,-346.3,0.418,
-Vergleich: Kauf nach rotem Tag (1d),–,Tageskerzen seit 2005,22811,67.5,0.119,2723.1,1.28,-214.1,0.285,
-Vergleich: roter Tag > SMA200 (1d),–,Tageskerzen seit 2005,19537,67.3,0.084,1634.2,1.26,-121.1,0.177,
-Vergleich: Umkehrtag im Aufwärtstrend (1d),–,Tageskerzen seit 2005,5715,24.7,0.184,1051.4,1.22,-129.9,0.357,
-QS 5-Tage-Tief + Zeitstopp (1d),Quantified Strategies,Tageskerzen seit 2005,14630,63.6,0.086,1252.6,1.18,-169.6,0.25,https://youtu.be/UkoTdKV65yk
-TradeChartist BB Breakout (1d),TradingView: TradeChartist,Tageskerzen seit 2005,2605,34.5,0.328,853.2,1.18,-348.0,0.992,https://www.tradingview.com/script/GKgxKjlC/
-Vergleich: SR-Trendwechsel ohne Ausbruch (1d),–,Tageskerzen seit 2005,4124,34.6,0.224,925.4,1.16,-409.1,0.782,
-Vergleich: Donchian 50 ohne MACD (1d),–,Tageskerzen seit 2005,2141,38.1,0.059,126.5,1.14,-69.6,0.371,
-pmk07 SR Trend (1d),TradingView: pmk07,Tageskerzen seit 2005,3492,36.7,0.217,758.1,1.14,-444.1,0.753,https://www.tradingview.com/script/hwHKYkE0/
-Turtles tmr0 (1d),TradingView: tmr0,Tageskerzen seit 2005,8771,38.7,0.157,1381.0,1.14,-634.7,0.396,https://www.tradingview.com/script/Q1O23zJP/
-Donchian 50 + MACD (1d),TradingView: LordRobrecht,Tageskerzen seit 2005,2080,37.3,0.059,122.5,1.14,-66.2,0.358,https://www.tradingview.com/script/bGjB7COd/
-EMA200 + RSI + Engulfing (1h),TradingLab,"1 Std, 2 Jahre",1944,37.7,0.099,191.6,1.14,-41.9,0.206,https://youtu.be/XBcMiYK7qYY
+QS 5 Regeln (1d),Quantified Strategies,Tageskerzen seit 2005,14742,67.9,0.139,2043.5,1.33,-166.2,0.355,https://youtu.be/KuXV0LRfJx8
+Vergleich: grüne Kerze > EMA200 (1d),–,Tageskerzen seit 2005,4283,40.5,0.206,884.3,1.33,-68.8,1.062,
+Vergleich: 5-Tage-Tief ohne Zeitstopp (1d),–,Tageskerzen seit 2005,12634,66.9,0.135,1709.9,1.3,-157.4,0.344,
+"tbiktag Delta-RSI (1d, nur Long)",TradingView: tbiktag,Tageskerzen seit 2005,6644,44.1,0.225,1495.7,1.29,-210.0,0.528,https://www.tradingview.com/script/oIHW2xG2/
+Vergleich: Fraktal-Ausbruch ohne Trendfilter (1d),–,Tageskerzen seit 2005,12157,53.5,0.177,2148.1,1.29,-346.3,0.414,
+Vergleich: Kauf nach rotem Tag (1d),–,Tageskerzen seit 2005,22856,67.4,0.118,2697.4,1.27,-214.1,0.281,
+Vergleich: roter Tag > SMA200 (1d),–,Tageskerzen seit 2005,19568,67.2,0.083,1621.0,1.25,-121.1,0.175,
+Vergleich: Umkehrtag im Aufwärtstrend (1d),–,Tageskerzen seit 2005,5717,24.6,0.182,1043.0,1.22,-129.9,0.354,
+TradeChartist BB Breakout (1d),TradingView: TradeChartist,Tageskerzen seit 2005,2610,34.4,0.33,861.5,1.19,-348.0,0.993,https://www.tradingview.com/script/GKgxKjlC/
+QS 5-Tage-Tief + Zeitstopp (1d),Quantified Strategies,Tageskerzen seit 2005,14669,63.6,0.085,1243.5,1.18,-169.6,0.247,https://youtu.be/UkoTdKV65yk
+WunderTrading Keltner + DMI (1d),TradingView: WunderTrading,Tageskerzen seit 2005,659,34.9,0.164,108.0,1.18,-229.9,1.587,https://www.tradingview.com/script/ezSBm5MS-Keltner-Channel-Trend-Based-Strategy/
+Vergleich: nur Keltner-Ausbruch (1d),–,Tageskerzen seit 2005,1350,36.4,0.127,171.8,1.17,-238.1,1.102,
+Vergleich: reines MACD-Nullkreuz (1d),–,Tageskerzen seit 2005,4762,31.7,0.212,1010.1,1.17,-317.9,0.662,
+Pattern Scalp (Rumers),The Rumers,"5 Min, 60 Tage",715,45.0,0.088,62.8,1.16,-39.2,0.056,https://youtu.be/T0H_jpQXdVI
+Vergleich: SR-Trendwechsel ohne Ausbruch (1d),–,Tageskerzen seit 2005,4134,34.6,0.225,928.3,1.16,-409.1,0.78,
+Vergleich: Donchian 50 ohne MACD (1d),–,Tageskerzen seit 2005,2143,38.0,0.059,126.0,1.14,-69.6,0.367,
+Turtles tmr0 (1d),TradingView: tmr0,Tageskerzen seit 2005,8776,38.7,0.159,1397.2,1.14,-634.7,0.398,https://www.tradingview.com/script/Q1O23zJP/
+pmk07 SR Trend (1d),TradingView: pmk07,Tageskerzen seit 2005,3496,36.7,0.218,763.1,1.14,-444.1,0.754,https://www.tradingview.com/script/hwHKYkE0/
 "ChartSchool Pre-Holiday (2 Tage vorher, 1d)",StockCharts ChartSchool,Tageskerzen seit 2005,5138,54.7,0.037,191.2,1.14,-109.7,0.089,https://chartschool.stockcharts.com/table-of-contents/trading-strategies-and-models/trading-strategies/the-pre-holiday-effect
-EMA50 Pullback (1d),Data Trader,Tageskerzen seit 2005,1663,36.6,0.085,141.3,1.13,-49.3,0.31,https://youtu.be/7Ds9djcEKB4
-Trade Pro Ichimoku (1d),Trade Pro,Tageskerzen seit 2005,1475,36.9,0.085,124.8,1.13,-44.8,0.458,https://youtu.be/KE_SAzserLE
-Vergleich: grüne Kerze > EMA200 (1h),–,"1 Std, 2 Jahre",3191,38.5,0.085,272.3,1.12,-93.9,0.221,
-Vergleich: Kurs kreuzt SMA55 (1d),–,Tageskerzen seit 2005,9392,26.7,0.079,745.6,1.11,-344.7,0.273,
-ChartArt Fractal Breakout (1d),TradingView: ChartArt,Tageskerzen seit 2005,5946,53.5,0.048,286.6,1.1,-128.0,0.118,https://www.tradingview.com/script/EjLwVtgp/
-Vergleich: Stochastik-Kreuz ohne ADX/Volumen (1d),–,Tageskerzen seit 2005,4842,36.6,0.028,134.7,1.09,-63.9,0.132,
-Vergleich: Stochastik(39) kreuzt 50 (1d),–,Tageskerzen seit 2005,10704,28.1,0.065,696.6,1.09,-305.3,0.2,
+Donchian 50 + MACD (1d),TradingView: LordRobrecht,Tageskerzen seit 2005,2082,37.2,0.059,121.9,1.14,-66.2,0.354,https://www.tradingview.com/script/bGjB7COd/
+EMA50 Pullback (1d),Data Trader,Tageskerzen seit 2005,1667,36.5,0.085,141.1,1.13,-49.3,0.31,https://youtu.be/7Ds9djcEKB4
+EMA200 + RSI + Engulfing (1h),TradingLab,"1 Std, 2 Jahre",1947,37.5,0.096,187.4,1.13,-52.1,0.192,https://youtu.be/XBcMiYK7qYY
+Trade Pro Ichimoku (1d),Trade Pro,Tageskerzen seit 2005,1478,36.8,0.083,122.4,1.13,-44.8,0.431,https://youtu.be/KE_SAzserLE
+Vergleich: grüne Kerze > EMA200 (1h),–,"1 Std, 2 Jahre",3218,38.2,0.082,263.9,1.11,-107.0,0.193,
+Vergleich: Kurs kreuzt SMA55 (1d),–,Tageskerzen seit 2005,9407,26.6,0.08,755.2,1.11,-344.7,0.274,
+ChartArt Fractal Breakout (1d),TradingView: ChartArt,Tageskerzen seit 2005,5951,53.5,0.048,288.1,1.1,-128.0,0.119,https://www.tradingview.com/script/EjLwVtgp/
 "Connors CVR3 VIX (VIX-Stop, 1d, nur Long)",StockCharts ChartSchool (Connors/Landry),Tageskerzen seit 2005,3233,62.8,0.055,176.6,1.09,-389.2,0.097,https://chartschool.stockcharts.com/table-of-contents/trading-strategies-and-models/trading-strategies/cvr3-vix-market-timing
-Glow Ribbon Flip (1d),TradingView: blitz_locked,Tageskerzen seit 2005,4603,34.7,0.032,147.0,1.07,-79.5,0.191,https://www.tradingview.com/script/OUOx3rYT/
-"Crabel NR7 (erster Gewinn-Schluss, 1d)",StockCharts ChartSchool (Crabel),Tageskerzen seit 2005,18875,62.3,0.028,523.6,1.07,-141.6,0.076,https://chartschool.stockcharts.com/table-of-contents/trading-strategies-and-models/trading-strategies/narrow-range-day-nr7
-"Crabel NR7 (Schluss Einstiegstag, 1d)",StockCharts ChartSchool (Crabel),Tageskerzen seit 2005,21464,48.8,0.021,455.1,1.07,-126.8,0.06,https://chartschool.stockcharts.com/table-of-contents/trading-strategies-and-models/trading-strategies/narrow-range-day-nr7
-"Vergleich: nur %B 0,8/0,2 + SAR (1d)",–,Tageskerzen seit 2005,8398,38.1,0.023,195.0,1.06,-107.6,0.112,
-KivancOzbilgic SuperTrend (1d),TradingView: KivancOzbilgic,Tageskerzen seit 2005,4222,37.2,0.088,371.8,1.06,-315.1,0.394,https://www.tradingview.com/script/P5Gu6F8k/
-Pattern Scalp (Rumers),The Rumers,"5 Min, 60 Tage",736,45.4,0.029,21.3,1.05,-38.6,0.025,https://youtu.be/T0H_jpQXdVI
-QuantNomad Heikin-Ashi PSAR (1d),TradingView: QuantNomad,Tageskerzen seit 2005,9680,41.1,0.054,520.0,1.05,-322.8,0.07,https://www.tradingview.com/script/0iKy7lyG/
-ChartSchool Last Stochastic (1d),StockCharts ChartSchool,Tageskerzen seit 2005,4546,34.7,0.047,215.4,1.04,-556.9,0.323,https://chartschool.stockcharts.com/table-of-contents/trading-strategies-and-models/trading-strategies/the-last-stochastic-technique
-Vergleich: Kurs kreuzt EMA20 (1d),–,Tageskerzen seit 2005,18251,30.7,0.015,277.3,1.03,-268.7,0.056,
-"Vergleich: EMA21-Kreuz, fester Stop (1d)",–,Tageskerzen seit 2005,17778,30.8,0.009,153.3,1.03,-92.5,0.021,
-Vergleich: normales Wochenende Fr→Mo (1d),–,Tageskerzen seit 2005,25238,51.4,0.002,62.6,1.02,-345.8,0.031,
-"Vergleich: Ausbruch aus jedem Vortag (Schluss Einstiegstag, 1d)",–,Tageskerzen seit 2005,122272,48.8,0.001,181.4,1.01,-347.6,-0.002,
+Vergleich: Stochastik(39) kreuzt 50 (1d),–,Tageskerzen seit 2005,10729,28.0,0.065,695.1,1.09,-305.3,0.199,
+ORB 15 Min + Trend,The Moving Average,"5 Min, 60 Tage",381,48.3,0.036,13.8,1.09,-53.2,0.171,https://youtu.be/jlShztsY3oA
+Vergleich: Stochastik-Kreuz ohne ADX/Volumen (1d),–,Tageskerzen seit 2005,4847,36.6,0.027,132.9,1.09,-63.9,0.128,
+Glow Ribbon Flip (1d),TradingView: blitz_locked,Tageskerzen seit 2005,4616,34.7,0.032,149.9,1.07,-79.5,0.194,https://www.tradingview.com/script/OUOx3rYT/
+Sneaky Pivot,The Rumers,"15 Min, 60 Tage",284,44.0,0.034,9.7,1.07,-34.7,0.049,https://youtu.be/zspMXJVbfAY
+"Crabel NR7 (Schluss Einstiegstag, 1d)",StockCharts ChartSchool (Crabel),Tageskerzen seit 2005,21518,48.8,0.021,451.5,1.07,-126.8,0.06,https://chartschool.stockcharts.com/table-of-contents/trading-strategies-and-models/trading-strategies/narrow-range-day-nr7
+"Crabel NR7 (erster Gewinn-Schluss, 1d)",StockCharts ChartSchool (Crabel),Tageskerzen seit 2005,18919,62.3,0.028,520.9,1.07,-141.6,0.076,https://chartschool.stockcharts.com/table-of-contents/trading-strategies-and-models/trading-strategies/narrow-range-day-nr7
+"Vergleich: nur %B 0,8/0,2 + SAR (1d)",–,Tageskerzen seit 2005,8419,38.1,0.023,192.7,1.06,-107.6,0.108,
+KivancOzbilgic SuperTrend (1d),TradingView: KivancOzbilgic,Tageskerzen seit 2005,4230,37.2,0.091,384.6,1.06,-315.1,0.4,https://www.tradingview.com/script/P5Gu6F8k/
+QuantNomad Heikin-Ashi PSAR (1d),TradingView: QuantNomad,Tageskerzen seit 2005,9701,41.1,0.052,501.9,1.05,-322.8,0.063,https://www.tradingview.com/script/0iKy7lyG/
+ChartSchool Last Stochastic (1d),StockCharts ChartSchool,Tageskerzen seit 2005,4556,34.7,0.05,227.1,1.04,-556.9,0.329,https://chartschool.stockcharts.com/table-of-contents/trading-strategies-and-models/trading-strategies/the-last-stochastic-technique
+Vergleich: Kurs kreuzt EMA20 (1d),–,Tageskerzen seit 2005,18297,30.7,0.015,271.6,1.03,-268.7,0.055,
+"Vergleich: EMA21-Kreuz, fester Stop (1d)",–,Tageskerzen seit 2005,17824,30.8,0.009,152.6,1.03,-92.5,0.019,
+ORB 15 Min,The Moving Average,"5 Min, 60 Tage",811,46.6,0.01,8.3,1.03,-70.1,0.056,https://youtu.be/jlShztsY3oA
+Vergleich: normales Wochenende Fr→Mo (1d),–,Tageskerzen seit 2005,25290,51.4,0.003,64.5,1.02,-345.8,0.03,
+Vergleich: MACD-Histogramm kreuzt 0 (1d),–,Tageskerzen seit 2005,11262,35.3,0.011,128.8,1.01,-491.3,0.062,
 "SerdarYILMAZ AO+Stoch+RSI+ATR (1d, nur Long)",TradingView: SerdarYILMAZ,Tageskerzen seit 2005,361,58.4,0.005,1.8,1.01,-28.5,0.171,https://www.tradingview.com/script/RpYoQCVJ/
-Vergleich: MACD-Histogramm kreuzt 0 (1d),–,Tageskerzen seit 2005,11233,35.3,0.013,150.4,1.01,-491.3,0.071,
-"Vergleich: Ausbruch aus jedem Vortag (erster Gewinn-Schluss, 1d)",–,Tageskerzen seit 2005,71944,69.3,0.003,182.0,1.01,-190.4,-0.007,
-Bollinger %B + MFI (1d),StockCharts ChartSchool (Bollinger),Tageskerzen seit 2005,1833,36.1,-0.002,-3.8,1.0,-61.0,-0.104,https://chartschool.stockcharts.com/table-of-contents/trading-strategies-and-models/trading-strategies/percent-b-money-flow
+"Vergleich: Ausbruch aus jedem Vortag (erster Gewinn-Schluss, 1d)",–,Tageskerzen seit 2005,72083,69.3,0.003,189.4,1.01,-190.4,-0.007,
+Vergleich: lineare RSI-Steigung (1d),–,Tageskerzen seit 2005,7884,39.4,0.017,133.9,1.01,-420.2,0.131,
+"Vergleich: Ausbruch aus jedem Vortag (Schluss Einstiegstag, 1d)",–,Tageskerzen seit 2005,122513,48.8,0.001,168.9,1.01,-347.6,-0.002,
+KivancOzbilgic MACD ReLoaded (1d),TradingView: KivancOzbilgic,Tageskerzen seit 2005,5857,34.1,-0.006,-34.4,1.0,-422.8,0.18,https://www.tradingview.com/script/VO6DY8s1/
 "Connors CVR3 VIX (VIX-Stop, 1d)",StockCharts ChartSchool (Connors/Landry),Tageskerzen seit 2005,5169,59.0,0.001,5.4,1.0,-557.9,-0.008,https://chartschool.stockcharts.com/table-of-contents/trading-strategies-and-models/trading-strategies/cvr3-vix-market-timing
-Vergleich: PSAR auf normalen Kerzen (1d),–,Tageskerzen seit 2005,10466,39.6,-0.003,-34.7,1.0,-575.1,-0.005,
-KivancOzbilgic MACD ReLoaded (1d),TradingView: KivancOzbilgic,Tageskerzen seit 2005,5845,34.1,-0.006,-35.3,1.0,-422.8,0.183,https://www.tradingview.com/script/VO6DY8s1/
-Vergleich: nur Schluss über/unter Wolke (1d),–,Tageskerzen seit 2005,2772,34.0,-0.007,-18.9,0.99,-102.1,-0.143,
-"Vergleich: VIX 10 % über/unter SMA10 (VIX-Stop, 1d)",–,Tageskerzen seit 2005,11279,57.1,-0.007,-74.3,0.99,-787.1,0.019,
+Bollinger %B + MFI (1d),StockCharts ChartSchool (Bollinger),Tageskerzen seit 2005,1834,36.2,-0.001,-2.2,1.0,-61.0,-0.092,https://chartschool.stockcharts.com/table-of-contents/trading-strategies-and-models/trading-strategies/percent-b-money-flow
+Vergleich: nur Schluss über/unter Wolke (1d),–,Tageskerzen seit 2005,2777,33.9,-0.007,-20.3,0.99,-102.1,-0.15,
+"Vergleich: VIX 10 % über/unter SMA10 (VIX-Stop, 1d)",–,Tageskerzen seit 2005,11331,57.2,-0.005,-60.6,0.99,-787.1,0.024,
+Vergleich: PSAR auf normalen Kerzen (1d),–,Tageskerzen seit 2005,10490,39.6,-0.005,-56.8,0.99,-575.1,-0.012,
 "Connors CVR3 VIX (3 Tage, 1d)",StockCharts ChartSchool (Connors/Landry),Tageskerzen seit 2005,5888,51.2,-0.017,-100.6,0.97,-620.7,-0.073,https://chartschool.stockcharts.com/table-of-contents/trading-strategies-and-models/trading-strategies/cvr3-vix-market-timing
-EMA50 Pullback (1h),Data Trader,"Forex + Aktien 1 Std, 2 Jahre",2482,33.9,-0.018,-44.8,0.97,-124.1,-0.101,https://youtu.be/7Ds9djcEKB4
-Sneaky Pivot,The Rumers,"15 Min, 60 Tage",275,42.5,-0.024,-6.6,0.95,-34.7,0.017,https://youtu.be/zspMXJVbfAY
-Vergleich: nur Stochastik 20/80 + ATR (1d),–,Tageskerzen seit 2005,16821,55.5,-0.021,-350.5,0.95,-502.7,-0.017,
-Vergleich: jede MACD-Kreuzung (1d),–,Tageskerzen seit 2005,9593,42.1,-0.05,-475.3,0.95,-893.4,-0.077,
-Vergleich: nur Bollinger 30 (1d),–,Tageskerzen seit 2005,3837,65.3,-0.08,-305.5,0.94,-360.5,-0.217,
+EMA50 Pullback (1h),Data Trader,"Forex + Aktien 1 Std, 2 Jahre",2485,33.8,-0.024,-59.2,0.97,-124.1,-0.109,https://youtu.be/7Ds9djcEKB4
+Vergleich: nur Stochastik 20/80 + ATR (1d),–,Tageskerzen seit 2005,16841,55.5,-0.02,-340.3,0.96,-502.7,-0.014,
+ChartSchool MACD-Nullkreuz + Swing (1d),StockCharts ChartSchool,Tageskerzen seit 2005,3230,35.9,-0.014,-45.1,0.96,-99.7,0.002,https://chartschool.stockcharts.com/table-of-contents/trading-strategies-and-models/trading-strategies/macd-zero-line-crosses-with-swing-points
+Data Trader Stoch+RSI+MACD (30m),Data Trader,"Forex 30 Min, 60 Tage",251,42.6,-0.034,-8.6,0.95,-27.4,-0.004,https://youtu.be/hh3BKTFE1dc
+tbiktag Delta-RSI (1d),TradingView: tbiktag,Tageskerzen seit 2005,13288,39.3,-0.042,-564.6,0.95,-669.8,-0.104,https://www.tradingview.com/script/oIHW2xG2/
+Vergleich: jede MACD-Kreuzung (1d),–,Tageskerzen seit 2005,9609,42.1,-0.051,-485.8,0.95,-893.4,-0.081,
+Vergleich: nur Bollinger 30 (1d),–,Tageskerzen seit 2005,3839,65.3,-0.081,-310.1,0.94,-360.5,-0.219,
 "ChartSchool Pre-Holiday (1 Tag vorher, 1d)",StockCharts ChartSchool,Tageskerzen seit 2005,5138,50.6,-0.01,-50.7,0.94,-115.3,-0.018,https://chartschool.stockcharts.com/table-of-contents/trading-strategies-and-models/trading-strategies/the-pre-holiday-effect
-ORB 15 Min,The Moving Average,"5 Min, 60 Tage",817,44.3,-0.028,-22.9,0.93,-74.4,-0.025,https://youtu.be/jlShztsY3oA
-ORB 15 Min + Trend,The Moving Average,"5 Min, 60 Tage",383,44.1,-0.033,-12.6,0.92,-52.8,0.04,https://youtu.be/jlShztsY3oA
-"Williams %R (1h, filter)",The Transparent Trader,"Forex 1 Std, 2 Jahre",965,61.8,-0.006,-6.0,0.91,-9.1,-0.013,https://youtu.be/GyikfniCLqU
-"Williams %R (1h, base)",The Transparent Trader,"Forex 1 Std, 2 Jahre",1720,61.2,-0.006,-10.1,0.91,-13.2,-0.012,https://youtu.be/GyikfniCLqU
-ChartSchool Stochastic Pop & Drop (1d),StockCharts ChartSchool,Tageskerzen seit 2005,1755,34.6,-0.031,-54.6,0.91,-72.1,-0.238,https://chartschool.stockcharts.com/table-of-contents/trading-strategies-and-models/trading-strategies/stochastic-pop-and-drop
-Vergleich: MACD+RSI ohne Stochastik (30m),–,"Forex 30 Min, 60 Tage",458,41.3,-0.066,-30.2,0.9,-49.5,-0.012,
+Vergleich: MACD+RSI ohne Stochastik (30m),–,"Forex 30 Min, 60 Tage",468,41.9,-0.049,-22.8,0.92,-49.6,-0.008,
+ChartSchool Stochastic Pop & Drop (1d),StockCharts ChartSchool,Tageskerzen seit 2005,1757,34.5,-0.031,-55.2,0.91,-72.1,-0.239,https://chartschool.stockcharts.com/table-of-contents/trading-strategies-and-models/trading-strategies/stochastic-pop-and-drop
+"Williams %R (1h, base)",The Transparent Trader,"Forex 1 Std, 2 Jahre",1710,61.1,-0.007,-12.0,0.89,-13.3,-0.014,https://youtu.be/GyikfniCLqU
 Financial Wisdom Pullback (1d),Financial Wisdom,Tageskerzen seit 2005,219,18.7,-0.094,-20.7,0.89,-50.6,-0.109,https://youtu.be/AKkeB8RJ6jM
-Data Trader Stoch+RSI+MACD (30m),Data Trader,"Forex 30 Min, 60 Tage",242,40.9,-0.083,-20.1,0.87,-35.0,-0.012,https://youtu.be/hh3BKTFE1dc
-"Williams %R (1h, day)",The Transparent Trader,"Forex 1 Std, 2 Jahre",1359,55.4,-0.007,-9.8,0.87,-11.3,-0.015,https://youtu.be/GyikfniCLqU
-Vergleich: MACD+RSI ohne Stochastik (1h),–,"Forex 1 Std, 2 Jahre",3583,40.1,-0.093,-334.5,0.86,-342.5,-0.013,
-Vergleich: Kauf 9:45 ohne Ausbruch (1R),–,"5 Min, 60 Tage",911,48.8,-0.077,-70.6,0.85,-102.8,-0.052,
-SerdarYILMAZ AO+Stoch+RSI+ATR (1d),TradingView: SerdarYILMAZ,Tageskerzen seit 2005,1588,52.3,-0.075,-118.4,0.85,-143.6,-0.096,https://www.tradingview.com/script/RpYoQCVJ/
-Vergleich: Kauf 9:45 ohne Ausbruch (2R),–,"5 Min, 60 Tage",911,35.6,-0.107,-97.4,0.83,-118.9,-0.1,
-Day Trader Skill ORB (2R),GitHub: Jakeschincariol (Claude-Skill),"5 Min, 60 Tage",532,37.2,-0.107,-56.8,0.82,-68.7,-0.183,https://github.com/Jakeschincariol/day-trader-skill
-TradingLab Bollinger + RSI (1d),TradingLab,Tageskerzen seit 2005,1092,61.8,-0.315,-343.7,0.81,-357.8,-0.719,https://youtu.be/pCmJ8wsAS_w
-Data Trader Stoch+RSI+MACD (1h),Data Trader,"Forex 1 Std, 2 Jahre",1588,37.1,-0.177,-281.5,0.75,-284.2,-0.026,https://youtu.be/hh3BKTFE1dc
-Day Trader Skill ORB (1R),GitHub: Jakeschincariol (Claude-Skill),"5 Min, 60 Tage",532,44.7,-0.131,-69.8,0.74,-76.8,-0.157,https://github.com/Jakeschincariol/day-trader-skill
-5-Min Range + FVG (1 Min),Casper Trading,"1 Min, ~7 Tage",105,25.7,-0.295,-31.0,0.62,-32.3,-0.202,https://youtu.be/mzFXoK2pbNE
-Vergleich: RSI kreuzt 30/70 (1d),–,Tageskerzen seit 2005,1042,62.0,-1.857,-1934.6,0.59,-2074.5,-4.82,
-"Williams %R (30m, filter)",The Transparent Trader,"Forex 30 Min, 60 Tage",140,52.9,-0.025,-3.5,0.51,-3.8,-0.05,https://youtu.be/GyikfniCLqU
-ChartArt Stochastik + RSI (1d),TradingView: ChartArt,Tageskerzen seit 2005,567,63.3,-4.592,-2603.8,0.49,-2739.8,-10.369,https://www.tradingview.com/script/IGJPEi7L/
-"Williams %R (30m, base)",The Transparent Trader,"Forex 30 Min, 60 Tage",250,52.0,-0.027,-6.9,0.48,-7.1,-0.057,https://youtu.be/GyikfniCLqU
-Vergleich: nur Bollinger-Kreuz (1d),–,Tageskerzen seit 2005,431,61.0,-6.572,-2832.5,0.39,-2856.5,-15.221,
-ChartArt Bollinger + RSI (1d),TradingView: ChartArt,Tageskerzen seit 2005,306,58.5,-16.021,-4902.3,0.24,-5063.9,-42.049,https://www.tradingview.com/script/uCV8I4xA/
-ChartArt MACD + Stochastik (1d),TradingView: ChartArt,Tageskerzen seit 2005,178,55.1,-154.005,-27412.9,0.04,-27631.3,-361.781,https://www.tradingview.com/script/G5ro3y87/
+"Williams %R (1h, filter)",The Transparent Trader,"Forex 1 Std, 2 Jahre",960,61.6,-0.008,-7.7,0.88,-9.1,-0.017,https://youtu.be/GyikfniCLqU
+5-Min Range + FVG (1 Min),Casper Trading,"1 Min, ~7 Tage",99,33.3,-0.09,-8.9,0.88,-26.2,-0.06,https://youtu.be/mzFXoK2pbNE
+Vergleich: MACD+RSI ohne Stochastik (1h),–,"Forex 1 Std, 2 Jahre",3576,40.5,-0.084,-300.7,0.87,-325.8,-0.012,
+SerdarYILMAZ AO+Stoch+RSI+ATR (1d),TradingView: SerdarYILMAZ,Tageskerzen seit 2005,1589,52.3,-0.075,-118.6,0.85,-143.6,-0.097,https://www.tradingview.com/script/RpYoQCVJ/
+"Williams %R (1h, day)",The Transparent Trader,"Forex 1 Std, 2 Jahre",1357,55.3,-0.008,-11.4,0.85,-12.0,-0.017,https://youtu.be/GyikfniCLqU
+Vergleich: Kauf 9:45 ohne Ausbruch (1R),–,"5 Min, 60 Tage",898,48.2,-0.085,-76.2,0.84,-76.9,-0.071,
+Day Trader Skill ORB (2R),GitHub: Jakeschincariol (Claude-Skill),"5 Min, 60 Tage",511,37.6,-0.099,-50.3,0.83,-65.1,-0.158,https://github.com/Jakeschincariol/day-trader-skill
+Vergleich: Kauf 9:45 ohne Ausbruch (2R),–,"5 Min, 60 Tage",898,34.9,-0.115,-103.6,0.82,-115.0,-0.115,
+TradingLab Bollinger + RSI (1d),TradingLab,Tageskerzen seit 2005,1092,62.0,-0.311,-340.1,0.81,-357.8,-0.716,https://youtu.be/pCmJ8wsAS_w
+Day Trader Skill ORB (1R),GitHub: Jakeschincariol (Claude-Skill),"5 Min, 60 Tage",511,45.2,-0.121,-62.0,0.76,-62.5,-0.124,https://github.com/Jakeschincariol/day-trader-skill
+Data Trader Stoch+RSI+MACD (1h),Data Trader,"Forex 1 Std, 2 Jahre",1583,37.3,-0.171,-270.7,0.76,-274.1,-0.025,https://youtu.be/hh3BKTFE1dc
+Vergleich: RSI kreuzt 30/70 (1d),–,Tageskerzen seit 2005,1043,61.6,-1.863,-1943.1,0.59,-2066.1,-4.859,
+ChartArt Stochastik + RSI (1d),TradingView: ChartArt,Tageskerzen seit 2005,568,62.9,-4.588,-2606.2,0.49,-2722.2,-10.423,https://www.tradingview.com/script/IGJPEi7L/
+"Williams %R (30m, filter)",The Transparent Trader,"Forex 30 Min, 60 Tage",142,51.4,-0.031,-4.5,0.46,-4.6,-0.064,https://youtu.be/GyikfniCLqU
+"Williams %R (30m, base)",The Transparent Trader,"Forex 30 Min, 60 Tage",250,51.2,-0.033,-8.3,0.44,-8.5,-0.069,https://youtu.be/GyikfniCLqU
+Vergleich: nur Bollinger-Kreuz (1d),–,Tageskerzen seit 2005,432,61.3,-6.445,-2784.1,0.39,-2808.0,-15.033,
+ChartArt Bollinger + RSI (1d),TradingView: ChartArt,Tageskerzen seit 2005,306,58.8,-15.874,-4857.5,0.24,-5025.6,-41.834,https://www.tradingview.com/script/uCV8I4xA/
+ChartArt MACD + Stochastik (1d),TradingView: ChartArt,Tageskerzen seit 2005,179,55.3,-136.244,-24387.6,0.05,-24605.9,-323.449,https://www.tradingview.com/script/G5ro3y87/

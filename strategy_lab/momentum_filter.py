@@ -1,7 +1,7 @@
 """Momentum-Filter vor jede Long-Strategie schalten (Aktienauswahl).
 
 Frage: Wird eine Strategie besser, wenn sie nur Aktien mit Momentum kauft?
-Vorgehen: Die vorhandenen Trades aus results/trades.csv werden gefiltert – ein Trade
+Vorgehen: Die vorhandenen Trades aus results/trades.csv.gz werden gefiltert – ein Trade
 bleibt nur, wenn die Aktie am Einstieg das Momentum-Kriterium erfüllt. Gemessen wird
 mit Daten BIS ZUM VORTAG (Wochenstrategien: bis zur Vorwoche), also ohne Blick in die
 Zukunft. Geprüft werden nur reine Long-Strategien auf Tages-/Wochenkerzen mit der
@@ -104,7 +104,7 @@ def random_pf(g: pd.DataFrame, close: pd.DataFrame, allowed: pd.DataFrame, rng,
     return np.where(losses > 0, gains / np.where(losses > 0, losses, 1), np.inf)
 
 
-def main(universe=SWING, src: str = "trades.csv", dst: str = "momentum_filter.csv",
+def main(universe=SWING, src: str = "trades.csv.gz", dst: str = "momentum_filter.csv",
          n_sim: int = N_SIM):
     trades = read_trades(os.path.join(RESULTS, src))
     trades = trades[~trades.entry_time.str.contains(":") | trades.entry_time.str.endswith("00:00:00")]

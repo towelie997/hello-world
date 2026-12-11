@@ -2778,6 +2778,404 @@ ChartSchool Last Stochastic (1d),ZBRA,171.0,36.8,0.209,35.7,1.14,-42.6,0.5
 "ChartSchool Last Stochastic (1d, nur Long)",XYZ,40.0,45.0,1.668,66.7,2.78,-12.0,8.347
 "ChartSchool Last Stochastic (1d, nur Long)",ZAL.DE,46.0,37.0,0.932,42.9,1.97,-10.6,4.315
 "ChartSchool Last Stochastic (1d, nur Long)",ZBRA,85.0,40.0,0.831,70.6,1.82,-14.6,2.48
+ChartSchool MACD-Nullkreuz + Swing (1d),AAPL,121.0,40.5,0.107,13.0,1.3,-8.1,1.056
+ChartSchool MACD-Nullkreuz + Swing (1d),ADBE,123.0,31.7,0.022,2.8,1.06,-9.0,-0.144
+ChartSchool MACD-Nullkreuz + Swing (1d),ADS.DE,140.0,30.7,0.008,1.1,1.02,-10.8,-0.109
+ChartSchool MACD-Nullkreuz + Swing (1d),AEE,142.0,34.5,-0.061,-8.6,0.82,-13.2,-0.42
+ChartSchool MACD-Nullkreuz + Swing (1d),AFL,126.0,34.1,-0.024,-3.0,0.94,-14.5,0.12
+ChartSchool MACD-Nullkreuz + Swing (1d),AIR.DE,141.0,36.9,0.029,4.1,1.09,-11.3,-0.154
+ChartSchool MACD-Nullkreuz + Swing (1d),AKAM,125.0,32.8,-0.213,-26.6,0.48,-26.0,-1.449
+ChartSchool MACD-Nullkreuz + Swing (1d),ALGN,104.0,35.6,0.27,28.0,1.86,-5.6,2.575
+ChartSchool MACD-Nullkreuz + Swing (1d),ALV.DE,141.0,36.9,-0.05,-7.0,0.85,-11.9,-0.341
+ChartSchool MACD-Nullkreuz + Swing (1d),AMD,125.0,40.8,0.161,20.1,1.44,-9.1,1.64
+ChartSchool MACD-Nullkreuz + Swing (1d),AME,124.0,29.8,-0.153,-19.0,0.59,-18.0,-0.946
+ChartSchool MACD-Nullkreuz + Swing (1d),AMGN,136.0,36.0,0.051,7.0,1.14,-18.5,0.034
+ChartSchool MACD-Nullkreuz + Swing (1d),AMP,111.0,35.1,-0.096,-10.6,0.73,-12.4,-0.412
+ChartSchool MACD-Nullkreuz + Swing (1d),ANET,65.0,38.5,0.118,7.7,1.35,-4.4,0.433
+ChartSchool MACD-Nullkreuz + Swing (1d),APO,85.0,48.2,0.093,7.9,1.32,-4.6,0.721
+ChartSchool MACD-Nullkreuz + Swing (1d),ATO,129.0,36.4,-0.058,-7.5,0.84,-16.5,-0.463
+ChartSchool MACD-Nullkreuz + Swing (1d),AVY,133.0,33.8,-0.126,-16.8,0.67,-20.7,-0.467
+ChartSchool MACD-Nullkreuz + Swing (1d),AWK,111.0,32.4,-0.162,-18.0,0.61,-20.5,-0.811
+ChartSchool MACD-Nullkreuz + Swing (1d),AXON,116.0,41.4,0.102,11.9,1.34,-8.4,1.869
+ChartSchool MACD-Nullkreuz + Swing (1d),AZO,120.0,38.3,-0.048,-5.8,0.87,-12.9,-0.241
+ChartSchool MACD-Nullkreuz + Swing (1d),BAC,116.0,39.7,0.108,12.5,1.33,-7.6,1.572
+ChartSchool MACD-Nullkreuz + Swing (1d),BAS.DE,135.0,45.9,0.032,4.3,1.1,-9.9,0.296
+ChartSchool MACD-Nullkreuz + Swing (1d),BAYN.DE,133.0,39.8,-0.007,-0.9,0.98,-10.3,0.226
+ChartSchool MACD-Nullkreuz + Swing (1d),BE,44.0,40.9,0.139,6.1,1.62,-3.7,3.663
+ChartSchool MACD-Nullkreuz + Swing (1d),BEI.DE,129.0,28.7,-0.102,-13.2,0.71,-20.4,-0.962
+ChartSchool MACD-Nullkreuz + Swing (1d),BF-B,138.0,31.2,-0.032,-4.4,0.91,-14.2,-0.361
+ChartSchool MACD-Nullkreuz + Swing (1d),BIIB,130.0,32.3,-0.16,-20.8,0.66,-22.9,-1.734
+ChartSchool MACD-Nullkreuz + Swing (1d),BLK,121.0,45.5,0.096,11.6,1.32,-11.8,0.066
+ChartSchool MACD-Nullkreuz + Swing (1d),BMW.DE,141.0,35.5,-0.06,-8.4,0.83,-14.2,-0.199
+ChartSchool MACD-Nullkreuz + Swing (1d),BNR.DE,95.0,38.9,-0.072,-6.8,0.8,-12.4,-0.567
+ChartSchool MACD-Nullkreuz + Swing (1d),BNY,127.0,35.4,-0.077,-9.8,0.8,-20.8,-0.911
+ChartSchool MACD-Nullkreuz + Swing (1d),BRO,127.0,26.0,-0.181,-22.9,0.54,-27.8,-0.639
+ChartSchool MACD-Nullkreuz + Swing (1d),C,131.0,36.6,0.096,12.5,1.3,-6.5,-0.017
+ChartSchool MACD-Nullkreuz + Swing (1d),CBK.DE,122.0,45.9,0.237,29.0,1.85,-6.5,2.144
+ChartSchool MACD-Nullkreuz + Swing (1d),CCL,143.0,29.4,0.027,3.8,1.07,-13.6,0.251
+ChartSchool MACD-Nullkreuz + Swing (1d),CEG,28.0,42.9,0.05,1.4,1.13,-4.2,1.122
+ChartSchool MACD-Nullkreuz + Swing (1d),CF,114.0,39.5,0.089,10.1,1.3,-7.5,0.173
+ChartSchool MACD-Nullkreuz + Swing (1d),CFG,66.0,39.4,0.115,7.6,1.4,-5.8,1.127
+ChartSchool MACD-Nullkreuz + Swing (1d),CHD,124.0,31.5,-0.06,-7.5,0.83,-18.6,-0.446
+ChartSchool MACD-Nullkreuz + Swing (1d),CINF,120.0,30.0,-0.096,-11.5,0.74,-15.2,-0.33
+ChartSchool MACD-Nullkreuz + Swing (1d),CMI,120.0,34.2,-0.072,-8.6,0.8,-15.4,-1.031
+ChartSchool MACD-Nullkreuz + Swing (1d),CNC,129.0,35.7,-0.011,-1.5,0.97,-13.3,-0.655
+ChartSchool MACD-Nullkreuz + Swing (1d),COF,139.0,28.1,-0.111,-15.5,0.71,-18.4,-0.482
+ChartSchool MACD-Nullkreuz + Swing (1d),CON.DE,136.0,32.4,-0.081,-11.0,0.78,-17.4,-0.272
+ChartSchool MACD-Nullkreuz + Swing (1d),COST,125.0,32.8,-0.038,-4.8,0.9,-13.0,-0.116
+ChartSchool MACD-Nullkreuz + Swing (1d),CPAY,95.0,31.6,-0.05,-4.7,0.86,-14.0,-0.548
+ChartSchool MACD-Nullkreuz + Swing (1d),CSX,122.0,34.4,-0.038,-4.7,0.89,-10.7,-0.437
+ChartSchool MACD-Nullkreuz + Swing (1d),CTSH,119.0,39.5,0.065,7.8,1.22,-8.2,0.084
+ChartSchool MACD-Nullkreuz + Swing (1d),CVS,133.0,33.8,-0.047,-6.3,0.88,-16.5,-0.384
+ChartSchool MACD-Nullkreuz + Swing (1d),DASH,31.0,45.2,-0.122,-3.8,0.66,-6.4,-2.025
+ChartSchool MACD-Nullkreuz + Swing (1d),DB1.DE,130.0,33.1,-0.03,-4.0,0.91,-16.4,-0.271
+ChartSchool MACD-Nullkreuz + Swing (1d),DBK.DE,140.0,35.7,-0.0,-0.1,1.0,-14.7,0.251
+ChartSchool MACD-Nullkreuz + Swing (1d),DD,136.0,32.4,-0.084,-11.4,0.8,-15.7,-0.003
+ChartSchool MACD-Nullkreuz + Swing (1d),DDOG,38.0,47.4,0.372,14.1,2.46,-2.9,3.574
+ChartSchool MACD-Nullkreuz + Swing (1d),DELL,49.0,40.8,0.007,0.4,1.03,-6.2,0.208
+ChartSchool MACD-Nullkreuz + Swing (1d),DGX,134.0,34.3,-0.122,-16.3,0.67,-16.8,-0.653
+ChartSchool MACD-Nullkreuz + Swing (1d),DHL.DE,130.0,40.8,0.079,10.2,1.25,-6.9,0.537
+ChartSchool MACD-Nullkreuz + Swing (1d),DHR,131.0,34.4,-0.076,-9.9,0.8,-11.4,-0.578
+ChartSchool MACD-Nullkreuz + Swing (1d),DLTR,112.0,32.1,0.149,16.7,1.43,-6.6,0.209
+ChartSchool MACD-Nullkreuz + Swing (1d),DPZ,112.0,41.1,0.073,8.2,1.24,-7.9,1.047
+ChartSchool MACD-Nullkreuz + Swing (1d),DTE.DE,153.0,32.0,-0.068,-10.4,0.83,-16.5,-0.734
+ChartSchool MACD-Nullkreuz + Swing (1d),DTG.DE,31.0,38.7,0.14,4.3,1.45,-3.3,0.799
+ChartSchool MACD-Nullkreuz + Swing (1d),DVA,132.0,34.8,-0.064,-8.5,0.83,-11.4,-0.683
+ChartSchool MACD-Nullkreuz + Swing (1d),DVN,131.0,34.4,-0.035,-4.6,0.91,-12.0,-0.21
+ChartSchool MACD-Nullkreuz + Swing (1d),ED,138.0,33.3,0.009,1.2,1.03,-9.8,-0.119
+ChartSchool MACD-Nullkreuz + Swing (1d),EL,122.0,36.9,-0.146,-17.8,0.57,-18.1,-0.629
+ChartSchool MACD-Nullkreuz + Swing (1d),ELV,136.0,42.6,0.024,3.2,1.07,-13.1,0.245
+ChartSchool MACD-Nullkreuz + Swing (1d),EMR,132.0,34.8,0.038,5.0,1.12,-6.7,-0.048
+ChartSchool MACD-Nullkreuz + Swing (1d),ENR.DE,28.0,46.4,0.049,1.4,1.16,-2.9,1.532
+ChartSchool MACD-Nullkreuz + Swing (1d),EOAN.DE,120.0,35.8,0.043,5.2,1.13,-13.9,-0.086
+ChartSchool MACD-Nullkreuz + Swing (1d),EQIX,125.0,32.8,-0.145,-18.2,0.63,-19.4,-1.306
+ChartSchool MACD-Nullkreuz + Swing (1d),EQT,136.0,30.1,-0.108,-14.8,0.72,-20.7,-1.913
+ChartSchool MACD-Nullkreuz + Swing (1d),EW,131.0,28.2,-0.181,-23.7,0.55,-25.2,-0.998
+ChartSchool MACD-Nullkreuz + Swing (1d),EXC,123.0,36.6,0.003,0.4,1.01,-9.5,-0.203
+ChartSchool MACD-Nullkreuz + Swing (1d),FICO,118.0,42.4,0.064,7.6,1.21,-8.8,1.453
+ChartSchool MACD-Nullkreuz + Swing (1d),FISV,132.0,28.0,-0.17,-22.5,0.56,-30.6,-0.835
+ChartSchool MACD-Nullkreuz + Swing (1d),FITB,124.0,44.4,0.092,11.4,1.29,-13.2,0.791
+ChartSchool MACD-Nullkreuz + Swing (1d),FIX,119.0,38.7,0.017,2.1,1.05,-10.4,0.124
+ChartSchool MACD-Nullkreuz + Swing (1d),FME.DE,133.0,34.6,-0.046,-6.1,0.88,-16.4,-0.752
+ChartSchool MACD-Nullkreuz + Swing (1d),FOXA,43.0,32.6,-0.046,-2.0,0.87,-6.2,0.325
+ChartSchool MACD-Nullkreuz + Swing (1d),FRE.DE,136.0,33.1,-0.072,-9.7,0.79,-19.3,-0.212
+ChartSchool MACD-Nullkreuz + Swing (1d),FTV,59.0,35.6,-0.09,-5.3,0.74,-11.4,-0.547
+ChartSchool MACD-Nullkreuz + Swing (1d),G1A.DE,118.0,46.6,0.102,12.0,1.3,-10.9,0.516
+ChartSchool MACD-Nullkreuz + Swing (1d),G24.DE,63.0,39.7,0.069,4.4,1.18,-6.7,0.075
+ChartSchool MACD-Nullkreuz + Swing (1d),GD,124.0,34.7,-0.127,-15.7,0.68,-20.3,-0.466
+ChartSchool MACD-Nullkreuz + Swing (1d),GL,114.0,33.3,-0.116,-13.2,0.7,-16.5,-0.402
+ChartSchool MACD-Nullkreuz + Swing (1d),GOOG,121.0,35.5,0.005,0.6,1.01,-13.3,0.001
+ChartSchool MACD-Nullkreuz + Swing (1d),GOOGL,122.0,34.4,0.008,1.0,1.02,-18.3,-0.029
+ChartSchool MACD-Nullkreuz + Swing (1d),HEI.DE,127.0,39.4,0.148,18.8,1.45,-6.6,0.492
+ChartSchool MACD-Nullkreuz + Swing (1d),HEN3.DE,132.0,43.9,0.086,11.4,1.26,-8.1,0.195
+ChartSchool MACD-Nullkreuz + Swing (1d),HNR1.DE,127.0,31.5,-0.134,-17.0,0.63,-17.8,-0.735
+ChartSchool MACD-Nullkreuz + Swing (1d),HPE,67.0,37.3,-0.005,-0.3,0.99,-5.5,-0.049
+ChartSchool MACD-Nullkreuz + Swing (1d),IBKR,104.0,34.6,-0.01,-1.1,0.97,-9.1,-0.705
+ChartSchool MACD-Nullkreuz + Swing (1d),IBM,137.0,29.9,-0.063,-8.7,0.84,-16.0,-0.527
+ChartSchool MACD-Nullkreuz + Swing (1d),ICE,126.0,34.1,-0.027,-3.4,0.92,-15.7,-0.441
+ChartSchool MACD-Nullkreuz + Swing (1d),IEX,125.0,32.8,-0.024,-3.0,0.93,-11.6,-0.216
+ChartSchool MACD-Nullkreuz + Swing (1d),IFF,123.0,31.7,-0.033,-4.0,0.91,-12.0,-0.437
+ChartSchool MACD-Nullkreuz + Swing (1d),IFX.DE,137.0,38.7,0.133,18.3,1.43,-5.0,1.693
+ChartSchool MACD-Nullkreuz + Swing (1d),IR,51.0,37.3,-0.03,-1.5,0.91,-4.2,0.01
+ChartSchool MACD-Nullkreuz + Swing (1d),IRM,121.0,43.0,0.041,4.9,1.15,-9.4,0.566
+ChartSchool MACD-Nullkreuz + Swing (1d),ITW,132.0,37.1,-0.129,-17.1,0.64,-25.0,-0.786
+ChartSchool MACD-Nullkreuz + Swing (1d),JBHT,135.0,32.6,-0.147,-19.9,0.61,-19.0,-0.757
+ChartSchool MACD-Nullkreuz + Swing (1d),JNJ,140.0,38.6,0.003,0.4,1.01,-15.5,-0.186
+ChartSchool MACD-Nullkreuz + Swing (1d),JPM,127.0,40.2,-0.055,-7.0,0.83,-11.5,-0.383
+ChartSchool MACD-Nullkreuz + Swing (1d),KEYS,70.0,42.9,0.034,2.4,1.12,-5.9,0.581
+ChartSchool MACD-Nullkreuz + Swing (1d),KLAC,128.0,35.2,-0.058,-7.4,0.84,-9.9,-0.546
+ChartSchool MACD-Nullkreuz + Swing (1d),KMI,94.0,30.9,-0.07,-6.6,0.8,-10.1,-0.387
+ChartSchool MACD-Nullkreuz + Swing (1d),KO,136.0,30.9,-0.107,-14.5,0.72,-19.5,-0.464
+ChartSchool MACD-Nullkreuz + Swing (1d),LEN,128.0,31.2,-0.122,-15.6,0.67,-16.0,-1.809
+ChartSchool MACD-Nullkreuz + Swing (1d),LIN,133.0,33.1,-0.111,-14.8,0.71,-26.3,-0.867
+ChartSchool MACD-Nullkreuz + Swing (1d),LNT,136.0,35.3,-0.086,-11.7,0.73,-19.8,-0.409
+ChartSchool MACD-Nullkreuz + Swing (1d),LYV,125.0,38.4,0.065,8.1,1.17,-11.9,0.835
+ChartSchool MACD-Nullkreuz + Swing (1d),MAA,129.0,29.5,-0.127,-16.3,0.67,-23.7,-1.04
+ChartSchool MACD-Nullkreuz + Swing (1d),MAR,138.0,39.1,0.155,21.5,1.48,-6.4,0.367
+ChartSchool MACD-Nullkreuz + Swing (1d),MBG.DE,116.0,41.4,0.076,8.8,1.26,-5.5,0.676
+ChartSchool MACD-Nullkreuz + Swing (1d),MCD,125.0,36.8,0.038,4.8,1.1,-12.8,-0.113
+ChartSchool MACD-Nullkreuz + Swing (1d),MDLZ,130.0,29.2,-0.155,-20.2,0.58,-21.7,-0.918
+ChartSchool MACD-Nullkreuz + Swing (1d),MDT,133.0,34.6,0.119,15.8,1.36,-10.9,-0.146
+ChartSchool MACD-Nullkreuz + Swing (1d),MGM,141.0,31.2,-0.043,-6.0,0.89,-16.4,-1.225
+ChartSchool MACD-Nullkreuz + Swing (1d),MMM,118.0,32.2,-0.027,-3.2,0.92,-13.8,-0.258
+ChartSchool MACD-Nullkreuz + Swing (1d),MO,125.0,32.8,-0.038,-4.7,0.9,-9.5,-0.03
+ChartSchool MACD-Nullkreuz + Swing (1d),MOS,133.0,36.8,-0.028,-3.7,0.92,-14.3,0.69
+ChartSchool MACD-Nullkreuz + Swing (1d),MPWR,125.0,44.8,0.117,14.7,1.43,-5.1,0.488
+ChartSchool MACD-Nullkreuz + Swing (1d),MRK.DE,126.0,35.7,-0.015,-1.8,0.95,-12.1,-0.219
+ChartSchool MACD-Nullkreuz + Swing (1d),MRVL,122.0,35.2,-0.122,-14.9,0.66,-18.0,-0.844
+ChartSchool MACD-Nullkreuz + Swing (1d),MSCI,107.0,32.7,-0.026,-2.8,0.93,-11.7,-0.761
+ChartSchool MACD-Nullkreuz + Swing (1d),MTB,143.0,30.8,-0.086,-12.3,0.78,-15.7,-0.262
+ChartSchool MACD-Nullkreuz + Swing (1d),MTD,108.0,43.5,0.342,37.0,2.49,-5.1,1.953
+ChartSchool MACD-Nullkreuz + Swing (1d),MTX.DE,127.0,37.0,-0.022,-2.8,0.93,-10.4,-0.389
+ChartSchool MACD-Nullkreuz + Swing (1d),MUV2.DE,140.0,32.1,-0.079,-11.0,0.77,-13.3,-0.548
+ChartSchool MACD-Nullkreuz + Swing (1d),NKE,129.0,35.7,-0.074,-9.6,0.81,-12.2,-0.4
+ChartSchool MACD-Nullkreuz + Swing (1d),NUE,139.0,37.4,0.03,4.2,1.09,-13.8,-0.214
+ChartSchool MACD-Nullkreuz + Swing (1d),NVDA,122.0,38.5,0.196,23.9,1.51,-17.1,2.039
+ChartSchool MACD-Nullkreuz + Swing (1d),NWS,81.0,38.3,0.007,0.6,1.02,-7.5,-0.074
+ChartSchool MACD-Nullkreuz + Swing (1d),NWSA,85.0,28.2,-0.334,-28.4,0.22,-27.9,-1.436
+ChartSchool MACD-Nullkreuz + Swing (1d),O,131.0,38.2,-0.024,-3.1,0.92,-10.9,-0.16
+ChartSchool MACD-Nullkreuz + Swing (1d),OXY,139.0,32.4,-0.066,-9.1,0.83,-14.9,-0.202
+ChartSchool MACD-Nullkreuz + Swing (1d),P,61.0,42.6,-0.03,-1.8,0.89,-5.8,0.429
+ChartSchool MACD-Nullkreuz + Swing (1d),PAH3.DE,115.0,27.0,-0.096,-11.0,0.74,-19.3,-1.151
+ChartSchool MACD-Nullkreuz + Swing (1d),PCAR,138.0,34.1,-0.075,-10.4,0.79,-14.4,-0.653
+ChartSchool MACD-Nullkreuz + Swing (1d),PCG,134.0,38.8,-0.095,-12.7,0.73,-19.3,-0.232
+ChartSchool MACD-Nullkreuz + Swing (1d),PFE,134.0,35.8,0.069,9.2,1.19,-11.8,-0.117
+ChartSchool MACD-Nullkreuz + Swing (1d),PH,121.0,37.2,-0.006,-0.7,0.98,-8.2,-0.033
+ChartSchool MACD-Nullkreuz + Swing (1d),PLD,129.0,36.4,0.075,9.7,1.21,-11.7,-0.004
+ChartSchool MACD-Nullkreuz + Swing (1d),PODD,109.0,42.2,-0.036,-3.9,0.9,-13.6,0.785
+ChartSchool MACD-Nullkreuz + Swing (1d),PPG,125.0,38.4,0.01,1.3,1.03,-12.7,0.256
+ChartSchool MACD-Nullkreuz + Swing (1d),PSA,138.0,27.5,-0.128,-17.7,0.64,-24.3,-0.796
+ChartSchool MACD-Nullkreuz + Swing (1d),PSX,80.0,37.5,0.228,18.2,1.7,-8.7,0.846
+ChartSchool MACD-Nullkreuz + Swing (1d),Q,4.0,0.0,-0.217,-0.9,0.0,-0.7,-2.184
+ChartSchool MACD-Nullkreuz + Swing (1d),QCOM,131.0,32.8,-0.043,-5.7,0.88,-25.8,-0.671
+ChartSchool MACD-Nullkreuz + Swing (1d),QIA.DE,140.0,30.0,-0.096,-13.4,0.75,-20.1,-0.532
+ChartSchool MACD-Nullkreuz + Swing (1d),REG,127.0,37.0,-0.051,-6.4,0.84,-12.9,-0.111
+ChartSchool MACD-Nullkreuz + Swing (1d),REGN,121.0,39.7,0.016,2.0,1.04,-12.0,0.373
+ChartSchool MACD-Nullkreuz + Swing (1d),RHM.DE,122.0,40.2,0.459,56.0,2.33,-7.9,1.537
+ChartSchool MACD-Nullkreuz + Swing (1d),RL,127.0,33.9,0.016,2.0,1.05,-11.8,0.247
+ChartSchool MACD-Nullkreuz + Swing (1d),ROL,134.0,30.6,-0.004,-0.6,0.99,-21.4,-1.04
+ChartSchool MACD-Nullkreuz + Swing (1d),ROST,113.0,36.3,-0.03,-3.4,0.91,-12.3,-0.276
+ChartSchool MACD-Nullkreuz + Swing (1d),RWE.DE,126.0,40.5,-0.021,-2.6,0.94,-6.4,-0.393
+ChartSchool MACD-Nullkreuz + Swing (1d),SAP.DE,125.0,37.6,0.002,0.3,1.01,-8.1,0.242
+ChartSchool MACD-Nullkreuz + Swing (1d),SBAC,122.0,27.9,-0.165,-20.1,0.56,-20.0,-1.596
+ChartSchool MACD-Nullkreuz + Swing (1d),SHL.DE,57.0,36.8,0.076,4.3,1.2,-6.1,0.208
+ChartSchool MACD-Nullkreuz + Swing (1d),SHW,120.0,32.5,-0.005,-0.6,0.99,-10.9,-0.303
+ChartSchool MACD-Nullkreuz + Swing (1d),SIE.DE,136.0,33.8,-0.074,-10.0,0.8,-11.7,-0.728
+ChartSchool MACD-Nullkreuz + Swing (1d),SLB,132.0,38.6,0.018,2.4,1.06,-8.7,0.25
+ChartSchool MACD-Nullkreuz + Swing (1d),SNA,127.0,31.5,-0.112,-14.2,0.72,-17.6,-0.46
+ChartSchool MACD-Nullkreuz + Swing (1d),SO,129.0,38.8,-0.022,-2.8,0.93,-15.3,-0.193
+ChartSchool MACD-Nullkreuz + Swing (1d),STE,134.0,32.1,-0.097,-13.1,0.73,-16.9,-1.218
+ChartSchool MACD-Nullkreuz + Swing (1d),SY1.DE,114.0,30.7,-0.17,-19.4,0.55,-19.2,-1.163
+ChartSchool MACD-Nullkreuz + Swing (1d),SYK,136.0,35.3,-0.064,-8.7,0.83,-22.1,-0.375
+ChartSchool MACD-Nullkreuz + Swing (1d),T,127.0,34.6,-0.156,-19.8,0.57,-22.7,-0.722
+ChartSchool MACD-Nullkreuz + Swing (1d),TEL,116.0,31.9,-0.033,-3.8,0.91,-13.1,-0.416
+ChartSchool MACD-Nullkreuz + Swing (1d),TER,127.0,37.0,0.012,1.6,1.04,-12.0,-0.524
+ChartSchool MACD-Nullkreuz + Swing (1d),TFC,140.0,28.6,-0.092,-12.9,0.76,-21.6,-0.959
+ChartSchool MACD-Nullkreuz + Swing (1d),TGT,126.0,35.7,-0.073,-9.2,0.8,-14.3,-0.552
+ChartSchool MACD-Nullkreuz + Swing (1d),TJX,123.0,28.5,-0.144,-17.7,0.64,-20.0,-0.918
+ChartSchool MACD-Nullkreuz + Swing (1d),TPR,121.0,38.8,0.011,1.4,1.03,-10.3,0.279
+ChartSchool MACD-Nullkreuz + Swing (1d),TRMB,121.0,39.7,0.129,15.6,1.41,-7.2,0.033
+ChartSchool MACD-Nullkreuz + Swing (1d),TRV,136.0,35.3,0.045,6.1,1.13,-10.3,-0.342
+ChartSchool MACD-Nullkreuz + Swing (1d),TSCO,122.0,34.4,-0.059,-7.1,0.85,-13.9,-0.618
+ChartSchool MACD-Nullkreuz + Swing (1d),TSLA,91.0,37.4,0.2,18.2,1.61,-5.5,2.666
+ChartSchool MACD-Nullkreuz + Swing (1d),TSN,129.0,34.1,-0.003,-0.4,0.99,-7.2,0.207
+ChartSchool MACD-Nullkreuz + Swing (1d),TWLO,53.0,43.4,0.03,1.6,1.1,-5.9,0.727
+ChartSchool MACD-Nullkreuz + Swing (1d),TXT,137.0,32.1,-0.114,-15.7,0.69,-17.6,-0.105
+ChartSchool MACD-Nullkreuz + Swing (1d),UAL,145.0,30.3,-0.138,-20.0,0.68,-26.5,-1.479
+ChartSchool MACD-Nullkreuz + Swing (1d),UBER,47.0,34.0,0.048,2.3,1.14,-6.3,0.142
+ChartSchool MACD-Nullkreuz + Swing (1d),UHS,117.0,40.2,0.173,20.2,1.55,-7.6,0.233
+ChartSchool MACD-Nullkreuz + Swing (1d),UNP,133.0,39.1,-0.13,-17.2,0.65,-20.1,-0.667
+ChartSchool MACD-Nullkreuz + Swing (1d),URI,118.0,43.2,-0.007,-0.9,0.98,-8.2,1.296
+ChartSchool MACD-Nullkreuz + Swing (1d),V,102.0,34.3,-0.111,-11.4,0.72,-15.0,-0.936
+ChartSchool MACD-Nullkreuz + Swing (1d),VNA.DE,77.0,39.0,0.045,3.5,1.14,-9.0,0.352
+ChartSchool MACD-Nullkreuz + Swing (1d),VOW3.DE,130.0,31.5,-0.063,-8.2,0.81,-14.2,-0.668
+ChartSchool MACD-Nullkreuz + Swing (1d),VRSK,93.0,32.3,-0.145,-13.5,0.65,-14.9,-0.497
+ChartSchool MACD-Nullkreuz + Swing (1d),VRT,36.0,36.1,1.187,42.7,4.25,-3.3,1.871
+ChartSchool MACD-Nullkreuz + Swing (1d),VST,67.0,28.4,-0.072,-4.8,0.82,-13.6,-1.306
+ChartSchool MACD-Nullkreuz + Swing (1d),WY,141.0,34.0,-0.074,-10.4,0.8,-13.3,0.137
+ChartSchool MACD-Nullkreuz + Swing (1d),XOM,129.0,30.2,-0.014,-1.8,0.96,-15.4,-0.57
+ChartSchool MACD-Nullkreuz + Swing (1d),XYZ,61.0,39.3,0.165,10.0,1.52,-6.8,1.227
+ChartSchool MACD-Nullkreuz + Swing (1d),ZAL.DE,68.0,50.0,0.018,1.2,1.05,-5.4,0.535
+ChartSchool MACD-Nullkreuz + Swing (1d),ZBRA,119.0,33.6,-0.099,-11.7,0.73,-13.1,-0.648
+"ChartSchool MACD-Nullkreuz + Swing (1d, nur Long)",AAPL,63.0,57.1,0.494,31.1,3.78,-1.6,3.235
+"ChartSchool MACD-Nullkreuz + Swing (1d, nur Long)",ADBE,65.0,44.6,0.311,20.2,2.05,-4.3,1.426
+"ChartSchool MACD-Nullkreuz + Swing (1d, nur Long)",ADS.DE,73.0,38.4,0.047,3.4,1.14,-7.4,0.316
+"ChartSchool MACD-Nullkreuz + Swing (1d, nur Long)",AEE,78.0,43.6,0.024,1.9,1.07,-3.8,0.004
+"ChartSchool MACD-Nullkreuz + Swing (1d, nur Long)",AFL,66.0,39.4,-0.004,-0.3,0.99,-6.5,0.455
+"ChartSchool MACD-Nullkreuz + Swing (1d, nur Long)",AIR.DE,79.0,44.3,0.067,5.3,1.23,-9.6,0.619
+"ChartSchool MACD-Nullkreuz + Swing (1d, nur Long)",AKAM,67.0,32.8,-0.259,-17.3,0.41,-17.4,-1.404
+"ChartSchool MACD-Nullkreuz + Swing (1d, nur Long)",ALGN,58.0,34.5,0.495,28.7,2.75,-2.3,3.704
+"ChartSchool MACD-Nullkreuz + Swing (1d, nur Long)",ALV.DE,74.0,45.9,0.156,11.5,1.7,-3.7,0.612
+"ChartSchool MACD-Nullkreuz + Swing (1d, nur Long)",AMD,62.0,48.4,0.358,22.2,2.03,-6.9,4.709
+"ChartSchool MACD-Nullkreuz + Swing (1d, nur Long)",AME,66.0,39.4,0.046,3.0,1.17,-4.8,0.177
+"ChartSchool MACD-Nullkreuz + Swing (1d, nur Long)",AMGN,73.0,38.4,0.162,11.8,1.52,-7.9,0.814
+"ChartSchool MACD-Nullkreuz + Swing (1d, nur Long)",AMP,60.0,40.0,0.05,3.0,1.17,-3.1,0.402
+"ChartSchool MACD-Nullkreuz + Swing (1d, nur Long)",ANET,37.0,43.2,0.226,8.3,1.62,-3.3,2.28
+"ChartSchool MACD-Nullkreuz + Swing (1d, nur Long)",APO,47.0,53.2,0.116,5.5,1.44,-4.3,1.138
+"ChartSchool MACD-Nullkreuz + Swing (1d, nur Long)",ATO,71.0,45.1,0.056,4.0,1.17,-4.7,0.184
+"ChartSchool MACD-Nullkreuz + Swing (1d, nur Long)",AVY,70.0,35.7,-0.074,-5.2,0.79,-9.2,-0.1
+"ChartSchool MACD-Nullkreuz + Swing (1d, nur Long)",AWK,59.0,39.0,-0.003,-0.2,0.99,-8.9,0.142
+"ChartSchool MACD-Nullkreuz + Swing (1d, nur Long)",AXON,56.0,51.8,0.38,21.3,2.81,-2.3,4.703
+"ChartSchool MACD-Nullkreuz + Swing (1d, nur Long)",AZO,64.0,46.9,0.136,8.7,1.41,-5.4,1.265
+"ChartSchool MACD-Nullkreuz + Swing (1d, nur Long)",BAC,62.0,48.4,0.178,11.1,1.66,-2.8,2.001
+"ChartSchool MACD-Nullkreuz + Swing (1d, nur Long)",BAS.DE,73.0,54.8,0.17,12.4,1.61,-4.6,1.21
+"ChartSchool MACD-Nullkreuz + Swing (1d, nur Long)",BAYN.DE,70.0,50.0,0.168,11.8,1.79,-5.7,1.251
+"ChartSchool MACD-Nullkreuz + Swing (1d, nur Long)",BE,24.0,37.5,0.113,2.7,1.46,-2.5,5.617
+"ChartSchool MACD-Nullkreuz + Swing (1d, nur Long)",BEI.DE,68.0,27.9,-0.091,-6.2,0.74,-11.3,-0.849
+"ChartSchool MACD-Nullkreuz + Swing (1d, nur Long)",BF-B,71.0,31.0,-0.013,-0.9,0.96,-9.6,-0.766
+"ChartSchool MACD-Nullkreuz + Swing (1d, nur Long)",BIIB,71.0,31.0,-0.2,-14.2,0.63,-14.0,-1.783
+"ChartSchool MACD-Nullkreuz + Swing (1d, nur Long)",BLK,64.0,56.2,0.288,18.5,2.15,-5.3,1.393
+"ChartSchool MACD-Nullkreuz + Swing (1d, nur Long)",BMW.DE,72.0,34.7,-0.103,-7.4,0.72,-8.8,-0.61
+"ChartSchool MACD-Nullkreuz + Swing (1d, nur Long)",BNR.DE,49.0,36.7,-0.049,-2.4,0.86,-8.1,-0.668
+"ChartSchool MACD-Nullkreuz + Swing (1d, nur Long)",BNY,70.0,40.0,0.014,1.0,1.04,-10.7,-0.308
+"ChartSchool MACD-Nullkreuz + Swing (1d, nur Long)",BRO,72.0,31.9,-0.116,-8.4,0.7,-17.2,-0.221
+"ChartSchool MACD-Nullkreuz + Swing (1d, nur Long)",C,72.0,40.3,0.129,9.3,1.42,-5.1,0.463
+"ChartSchool MACD-Nullkreuz + Swing (1d, nur Long)",CBK.DE,61.0,50.8,0.448,27.4,2.77,-3.4,3.548
+"ChartSchool MACD-Nullkreuz + Swing (1d, nur Long)",CCL,74.0,25.7,-0.035,-2.6,0.92,-9.1,-0.05
+"ChartSchool MACD-Nullkreuz + Swing (1d, nur Long)",CEG,13.0,53.8,0.415,5.4,2.06,-2.7,4.501
+"ChartSchool MACD-Nullkreuz + Swing (1d, nur Long)",CF,60.0,50.0,0.363,21.8,2.67,-3.0,3.044
+"ChartSchool MACD-Nullkreuz + Swing (1d, nur Long)",CFG,34.0,50.0,0.206,7.0,2.01,-4.0,1.448
+"ChartSchool MACD-Nullkreuz + Swing (1d, nur Long)",CHD,66.0,43.9,0.113,7.4,1.39,-4.1,0.559
+"ChartSchool MACD-Nullkreuz + Swing (1d, nur Long)",CINF,65.0,36.9,0.001,0.0,1.0,-8.3,0.014
+"ChartSchool MACD-Nullkreuz + Swing (1d, nur Long)",CMI,64.0,39.1,0.045,2.9,1.14,-5.5,0.243
+"ChartSchool MACD-Nullkreuz + Swing (1d, nur Long)",CNC,67.0,41.8,0.076,5.1,1.25,-8.1,0.404
+"ChartSchool MACD-Nullkreuz + Swing (1d, nur Long)",COF,79.0,29.1,-0.098,-7.7,0.74,-11.7,-0.713
+"ChartSchool MACD-Nullkreuz + Swing (1d, nur Long)",CON.DE,72.0,38.9,0.038,2.8,1.13,-6.6,0.834
+"ChartSchool MACD-Nullkreuz + Swing (1d, nur Long)",COST,67.0,43.3,0.216,14.4,1.76,-5.9,1.037
+"ChartSchool MACD-Nullkreuz + Swing (1d, nur Long)",CPAY,56.0,35.7,0.112,6.3,1.34,-9.5,0.465
+"ChartSchool MACD-Nullkreuz + Swing (1d, nur Long)",CSX,72.0,33.3,-0.049,-3.5,0.87,-8.5,-0.586
+"ChartSchool MACD-Nullkreuz + Swing (1d, nur Long)",CTSH,60.0,48.3,0.149,8.9,1.67,-3.0,0.998
+"ChartSchool MACD-Nullkreuz + Swing (1d, nur Long)",CVS,69.0,40.6,0.145,10.0,1.44,-7.7,0.609
+"ChartSchool MACD-Nullkreuz + Swing (1d, nur Long)",DASH,18.0,44.4,-0.23,-4.1,0.49,-5.5,-4.39
+"ChartSchool MACD-Nullkreuz + Swing (1d, nur Long)",DB1.DE,68.0,41.2,0.169,11.5,1.55,-6.3,0.871
+"ChartSchool MACD-Nullkreuz + Swing (1d, nur Long)",DBK.DE,72.0,34.7,-0.015,-1.1,0.96,-9.7,0.414
+"ChartSchool MACD-Nullkreuz + Swing (1d, nur Long)",DD,72.0,34.7,0.06,4.3,1.15,-5.5,1.083
+"ChartSchool MACD-Nullkreuz + Swing (1d, nur Long)",DDOG,17.0,58.8,0.912,15.5,6.45,-2.4,10.981
+"ChartSchool MACD-Nullkreuz + Swing (1d, nur Long)",DELL,26.0,50.0,0.212,5.5,2.01,-1.4,2.485
+"ChartSchool MACD-Nullkreuz + Swing (1d, nur Long)",DGX,72.0,41.7,-0.005,-0.3,0.99,-7.0,-0.256
+"ChartSchool MACD-Nullkreuz + Swing (1d, nur Long)",DHL.DE,77.0,37.7,0.042,3.3,1.13,-8.3,0.26
+"ChartSchool MACD-Nullkreuz + Swing (1d, nur Long)",DHR,69.0,40.6,0.026,1.8,1.08,-9.8,-0.253
+"ChartSchool MACD-Nullkreuz + Swing (1d, nur Long)",DLTR,60.0,38.3,0.328,19.7,1.93,-4.6,1.46
+"ChartSchool MACD-Nullkreuz + Swing (1d, nur Long)",DPZ,59.0,47.5,0.211,12.4,1.89,-2.5,1.584
+"ChartSchool MACD-Nullkreuz + Swing (1d, nur Long)",DTE.DE,74.0,29.7,0.05,3.7,1.13,-8.0,-0.153
+"ChartSchool MACD-Nullkreuz + Swing (1d, nur Long)",DTG.DE,19.0,42.1,0.318,6.0,2.16,-1.9,2.057
+"ChartSchool MACD-Nullkreuz + Swing (1d, nur Long)",DVA,72.0,38.9,-0.006,-0.4,0.98,-7.7,-0.13
+"ChartSchool MACD-Nullkreuz + Swing (1d, nur Long)",DVN,65.0,36.9,0.013,0.8,1.03,-7.2,0.483
+"ChartSchool MACD-Nullkreuz + Swing (1d, nur Long)",ED,70.0,40.0,0.136,9.6,1.5,-4.8,0.349
+"ChartSchool MACD-Nullkreuz + Swing (1d, nur Long)",EL,71.0,40.8,-0.141,-10.0,0.55,-10.3,-0.67
+"ChartSchool MACD-Nullkreuz + Swing (1d, nur Long)",ELV,82.0,46.3,0.027,2.2,1.08,-6.4,-0.149
+"ChartSchool MACD-Nullkreuz + Swing (1d, nur Long)",EMR,66.0,39.4,0.04,2.6,1.15,-3.8,0.153
+"ChartSchool MACD-Nullkreuz + Swing (1d, nur Long)",ENR.DE,13.0,53.8,0.235,3.1,1.92,-1.5,5.672
+"ChartSchool MACD-Nullkreuz + Swing (1d, nur Long)",EOAN.DE,66.0,39.4,0.107,7.0,1.3,-7.7,0.087
+"ChartSchool MACD-Nullkreuz + Swing (1d, nur Long)",EQIX,69.0,36.2,-0.031,-2.1,0.92,-6.3,-0.486
+"ChartSchool MACD-Nullkreuz + Swing (1d, nur Long)",EQT,73.0,38.4,-0.025,-1.8,0.94,-12.7,-1.422
+"ChartSchool MACD-Nullkreuz + Swing (1d, nur Long)",EW,73.0,38.4,0.011,0.8,1.03,-7.7,0.285
+"ChartSchool MACD-Nullkreuz + Swing (1d, nur Long)",EXC,68.0,42.6,0.045,3.1,1.18,-6.5,0.078
+"ChartSchool MACD-Nullkreuz + Swing (1d, nur Long)",FICO,67.0,47.8,0.107,7.2,1.35,-5.0,2.018
+"ChartSchool MACD-Nullkreuz + Swing (1d, nur Long)",FISV,71.0,38.0,-0.095,-6.8,0.72,-12.3,-0.38
+"ChartSchool MACD-Nullkreuz + Swing (1d, nur Long)",FITB,64.0,50.0,0.174,11.2,1.54,-5.9,1.537
+"ChartSchool MACD-Nullkreuz + Swing (1d, nur Long)",FIX,66.0,42.4,0.161,10.6,1.49,-5.1,0.861
+"ChartSchool MACD-Nullkreuz + Swing (1d, nur Long)",FME.DE,67.0,44.8,0.089,6.0,1.24,-6.9,-0.068
+"ChartSchool MACD-Nullkreuz + Swing (1d, nur Long)",FOXA,25.0,28.0,0.021,0.5,1.07,-3.0,0.762
+"ChartSchool MACD-Nullkreuz + Swing (1d, nur Long)",FRE.DE,77.0,39.0,-0.013,-1.0,0.96,-9.4,0.144
+"ChartSchool MACD-Nullkreuz + Swing (1d, nur Long)",FTV,35.0,40.0,0.013,0.5,1.04,-5.8,-0.31
+"ChartSchool MACD-Nullkreuz + Swing (1d, nur Long)",G1A.DE,68.0,52.9,0.237,16.1,1.73,-6.8,1.282
+"ChartSchool MACD-Nullkreuz + Swing (1d, nur Long)",G24.DE,35.0,42.9,0.077,2.7,1.24,-6.0,0.317
+"ChartSchool MACD-Nullkreuz + Swing (1d, nur Long)",GD,73.0,39.7,-0.046,-3.4,0.87,-7.4,-0.22
+"ChartSchool MACD-Nullkreuz + Swing (1d, nur Long)",GL,62.0,41.9,-0.026,-1.6,0.92,-5.5,-0.383
+"ChartSchool MACD-Nullkreuz + Swing (1d, nur Long)",GOOG,63.0,46.0,0.205,12.9,1.75,-3.3,1.265
+"ChartSchool MACD-Nullkreuz + Swing (1d, nur Long)",GOOGL,67.0,41.8,0.153,10.3,1.46,-8.5,1.005
+"ChartSchool MACD-Nullkreuz + Swing (1d, nur Long)",HEI.DE,68.0,44.1,0.298,20.3,1.96,-4.9,1.985
+"ChartSchool MACD-Nullkreuz + Swing (1d, nur Long)",HEN3.DE,75.0,40.0,0.047,3.6,1.14,-11.2,-0.044
+"ChartSchool MACD-Nullkreuz + Swing (1d, nur Long)",HNR1.DE,70.0,37.1,-0.004,-0.3,0.99,-5.4,-0.018
+"ChartSchool MACD-Nullkreuz + Swing (1d, nur Long)",HPE,33.0,42.4,0.144,4.8,1.45,-3.1,0.792
+"ChartSchool MACD-Nullkreuz + Swing (1d, nur Long)",IBKR,56.0,39.3,0.166,9.3,1.52,-5.0,0.575
+"ChartSchool MACD-Nullkreuz + Swing (1d, nur Long)",IBM,71.0,38.0,0.043,3.0,1.12,-7.7,0.193
+"ChartSchool MACD-Nullkreuz + Swing (1d, nur Long)",ICE,67.0,46.3,0.112,7.5,1.44,-3.0,0.772
+"ChartSchool MACD-Nullkreuz + Swing (1d, nur Long)",IEX,74.0,33.8,-0.065,-4.8,0.83,-12.9,-0.378
+"ChartSchool MACD-Nullkreuz + Swing (1d, nur Long)",IFF,67.0,35.8,0.039,2.6,1.11,-8.7,0.36
+"ChartSchool MACD-Nullkreuz + Swing (1d, nur Long)",IFX.DE,75.0,44.0,0.23,17.2,1.73,-2.7,2.938
+"ChartSchool MACD-Nullkreuz + Swing (1d, nur Long)",IR,28.0,39.3,0.017,0.5,1.05,-4.5,0.405
+"ChartSchool MACD-Nullkreuz + Swing (1d, nur Long)",IRM,63.0,49.2,0.137,8.6,1.58,-5.0,1.593
+"ChartSchool MACD-Nullkreuz + Swing (1d, nur Long)",ITW,76.0,36.8,-0.07,-5.3,0.81,-11.3,-0.432
+"ChartSchool MACD-Nullkreuz + Swing (1d, nur Long)",JBHT,73.0,43.8,-0.02,-1.5,0.94,-7.2,0.05
+"ChartSchool MACD-Nullkreuz + Swing (1d, nur Long)",JNJ,66.0,51.5,0.146,9.6,1.52,-2.9,0.641
+"ChartSchool MACD-Nullkreuz + Swing (1d, nur Long)",JPM,68.0,45.6,0.044,3.0,1.16,-4.1,0.199
+"ChartSchool MACD-Nullkreuz + Swing (1d, nur Long)",KEYS,43.0,46.5,0.089,3.8,1.34,-5.5,1.042
+"ChartSchool MACD-Nullkreuz + Swing (1d, nur Long)",KLAC,64.0,50.0,0.152,9.7,1.51,-6.0,1.015
+"ChartSchool MACD-Nullkreuz + Swing (1d, nur Long)",KMI,53.0,32.1,-0.186,-9.9,0.45,-10.7,-0.826
+"ChartSchool MACD-Nullkreuz + Swing (1d, nur Long)",KO,72.0,37.5,0.002,0.1,1.0,-6.2,0.064
+"ChartSchool MACD-Nullkreuz + Swing (1d, nur Long)",LEN,71.0,29.6,-0.206,-14.6,0.52,-15.1,-2.366
+"ChartSchool MACD-Nullkreuz + Swing (1d, nur Long)",LIN,72.0,45.8,0.146,10.5,1.52,-7.2,0.443
+"ChartSchool MACD-Nullkreuz + Swing (1d, nur Long)",LNT,75.0,42.7,0.038,2.8,1.15,-7.7,0.03
+"ChartSchool MACD-Nullkreuz + Swing (1d, nur Long)",LYV,73.0,45.2,0.239,17.5,1.68,-7.5,1.466
+"ChartSchool MACD-Nullkreuz + Swing (1d, nur Long)",MAA,66.0,30.3,-0.022,-1.4,0.94,-7.1,-0.667
+"ChartSchool MACD-Nullkreuz + Swing (1d, nur Long)",MAR,68.0,47.1,0.491,33.4,3.03,-5.3,1.675
+"ChartSchool MACD-Nullkreuz + Swing (1d, nur Long)",MBG.DE,59.0,47.5,0.095,5.6,1.3,-4.6,1.39
+"ChartSchool MACD-Nullkreuz + Swing (1d, nur Long)",MCD,65.0,46.2,0.179,11.7,1.55,-7.0,0.665
+"ChartSchool MACD-Nullkreuz + Swing (1d, nur Long)",MDLZ,66.0,36.4,-0.086,-5.7,0.75,-10.6,-0.433
+"ChartSchool MACD-Nullkreuz + Swing (1d, nur Long)",MDT,70.0,41.4,0.123,8.6,1.49,-2.9,0.555
+"ChartSchool MACD-Nullkreuz + Swing (1d, nur Long)",MGM,73.0,37.0,-0.003,-0.2,0.99,-7.4,-0.8
+"ChartSchool MACD-Nullkreuz + Swing (1d, nur Long)",MMM,59.0,40.7,0.12,7.1,1.39,-4.2,0.372
+"ChartSchool MACD-Nullkreuz + Swing (1d, nur Long)",MO,67.0,41.8,0.12,8.0,1.36,-5.5,0.486
+"ChartSchool MACD-Nullkreuz + Swing (1d, nur Long)",MOS,73.0,32.9,-0.158,-11.5,0.61,-15.8,0.048
+"ChartSchool MACD-Nullkreuz + Swing (1d, nur Long)",MPWR,71.0,54.9,0.327,23.2,2.43,-3.3,2.561
+"ChartSchool MACD-Nullkreuz + Swing (1d, nur Long)",MRK.DE,70.0,37.1,0.008,0.5,1.02,-5.2,0.015
+"ChartSchool MACD-Nullkreuz + Swing (1d, nur Long)",MRVL,63.0,41.3,-0.105,-6.6,0.71,-9.3,-0.54
+"ChartSchool MACD-Nullkreuz + Swing (1d, nur Long)",MSCI,59.0,45.8,0.226,13.3,1.7,-5.5,0.69
+"ChartSchool MACD-Nullkreuz + Swing (1d, nur Long)",MTB,78.0,32.1,-0.05,-3.9,0.87,-10.6,-0.216
+"ChartSchool MACD-Nullkreuz + Swing (1d, nur Long)",MTD,61.0,47.5,0.496,30.3,3.46,-2.5,3.089
+"ChartSchool MACD-Nullkreuz + Swing (1d, nur Long)",MTX.DE,67.0,44.8,0.137,9.2,1.53,-4.7,0.429
+"ChartSchool MACD-Nullkreuz + Swing (1d, nur Long)",MUV2.DE,78.0,42.3,0.092,7.2,1.33,-4.0,0.259
+"ChartSchool MACD-Nullkreuz + Swing (1d, nur Long)",NKE,68.0,35.3,-0.033,-2.2,0.91,-9.6,-0.214
+"ChartSchool MACD-Nullkreuz + Swing (1d, nur Long)",NUE,74.0,41.9,0.02,1.4,1.06,-10.0,0.389
+"ChartSchool MACD-Nullkreuz + Swing (1d, nur Long)",NVDA,69.0,42.0,0.339,23.4,1.86,-10.6,4.113
+"ChartSchool MACD-Nullkreuz + Swing (1d, nur Long)",NWS,43.0,44.2,0.054,2.3,1.17,-5.5,0.16
+"ChartSchool MACD-Nullkreuz + Swing (1d, nur Long)",NWSA,44.0,25.0,-0.333,-14.7,0.23,-14.5,-1.422
+"ChartSchool MACD-Nullkreuz + Swing (1d, nur Long)",O,66.0,39.4,-0.046,-3.0,0.84,-4.7,-0.246
+"ChartSchool MACD-Nullkreuz + Swing (1d, nur Long)",OXY,70.0,31.4,-0.054,-3.8,0.87,-9.8,0.113
+"ChartSchool MACD-Nullkreuz + Swing (1d, nur Long)",P,32.0,43.8,0.057,1.8,1.19,-4.4,1.526
+"ChartSchool MACD-Nullkreuz + Swing (1d, nur Long)",PAH3.DE,62.0,25.8,-0.15,-9.3,0.62,-13.8,-1.122
+"ChartSchool MACD-Nullkreuz + Swing (1d, nur Long)",PCAR,67.0,41.8,0.032,2.1,1.1,-2.9,0.11
+"ChartSchool MACD-Nullkreuz + Swing (1d, nur Long)",PCG,76.0,40.8,-0.048,-3.7,0.86,-7.9,-0.349
+"ChartSchool MACD-Nullkreuz + Swing (1d, nur Long)",PFE,64.0,40.6,0.167,10.7,1.48,-6.7,0.427
+"ChartSchool MACD-Nullkreuz + Swing (1d, nur Long)",PH,67.0,44.8,0.138,9.2,1.54,-3.0,0.71
+"ChartSchool MACD-Nullkreuz + Swing (1d, nur Long)",PLD,70.0,42.9,0.254,17.8,1.73,-8.0,0.106
+"ChartSchool MACD-Nullkreuz + Swing (1d, nur Long)",PODD,60.0,51.7,0.081,4.9,1.28,-6.4,1.619
+"ChartSchool MACD-Nullkreuz + Swing (1d, nur Long)",PPG,66.0,43.9,0.073,4.8,1.24,-5.4,0.778
+"ChartSchool MACD-Nullkreuz + Swing (1d, nur Long)",PSA,72.0,34.7,0.04,2.9,1.13,-5.6,0.127
+"ChartSchool MACD-Nullkreuz + Swing (1d, nur Long)",PSX,42.0,45.2,0.195,8.2,1.61,-5.7,1.499
+"ChartSchool MACD-Nullkreuz + Swing (1d, nur Long)",Q,1.0,0.0,-0.13,-0.1,0.0,0.0,-1.432
+"ChartSchool MACD-Nullkreuz + Swing (1d, nur Long)",QCOM,74.0,29.7,0.01,0.8,1.03,-15.4,-0.377
+"ChartSchool MACD-Nullkreuz + Swing (1d, nur Long)",QIA.DE,73.0,38.4,0.138,10.1,1.45,-5.7,0.805
+"ChartSchool MACD-Nullkreuz + Swing (1d, nur Long)",REG,62.0,40.3,0.041,2.5,1.15,-3.9,0.009
+"ChartSchool MACD-Nullkreuz + Swing (1d, nur Long)",REGN,59.0,44.1,0.317,18.7,2.06,-5.1,2.935
+"ChartSchool MACD-Nullkreuz + Swing (1d, nur Long)",RHM.DE,71.0,42.3,0.785,55.7,3.31,-4.8,1.994
+"ChartSchool MACD-Nullkreuz + Swing (1d, nur Long)",RL,72.0,40.3,0.186,13.4,1.56,-6.9,1.384
+"ChartSchool MACD-Nullkreuz + Swing (1d, nur Long)",ROL,73.0,34.2,0.195,14.2,1.56,-7.8,0.135
+"ChartSchool MACD-Nullkreuz + Swing (1d, nur Long)",ROST,66.0,37.9,0.012,0.8,1.04,-7.1,-0.157
+"ChartSchool MACD-Nullkreuz + Swing (1d, nur Long)",RWE.DE,62.0,50.0,0.168,10.4,1.58,-4.2,0.559
+"ChartSchool MACD-Nullkreuz + Swing (1d, nur Long)",SAP.DE,69.0,43.5,0.122,8.4,1.4,-3.4,1.2
+"ChartSchool MACD-Nullkreuz + Swing (1d, nur Long)",SBAC,66.0,34.8,-0.044,-2.9,0.87,-5.5,-0.59
+"ChartSchool MACD-Nullkreuz + Swing (1d, nur Long)",SHL.DE,31.0,35.5,0.135,4.2,1.33,-7.4,1.248
+"ChartSchool MACD-Nullkreuz + Swing (1d, nur Long)",SHW,62.0,37.1,0.234,14.5,1.7,-3.8,0.609
+"ChartSchool MACD-Nullkreuz + Swing (1d, nur Long)",SIE.DE,76.0,34.2,-0.078,-5.9,0.77,-9.9,-0.586
+"ChartSchool MACD-Nullkreuz + Swing (1d, nur Long)",SLB,66.0,42.4,0.068,4.5,1.23,-4.7,0.715
+"ChartSchool MACD-Nullkreuz + Swing (1d, nur Long)",SNA,66.0,36.4,0.117,7.7,1.4,-3.7,0.392
+"ChartSchool MACD-Nullkreuz + Swing (1d, nur Long)",SO,70.0,45.7,0.055,3.9,1.21,-6.1,0.308
+"ChartSchool MACD-Nullkreuz + Swing (1d, nur Long)",STE,74.0,41.9,0.06,4.4,1.21,-5.4,0.031
+"ChartSchool MACD-Nullkreuz + Swing (1d, nur Long)",SY1.DE,61.0,34.4,-0.153,-9.4,0.56,-10.8,-0.972
+"ChartSchool MACD-Nullkreuz + Swing (1d, nur Long)",SYK,76.0,43.4,0.048,3.6,1.16,-8.0,-0.123
+"ChartSchool MACD-Nullkreuz + Swing (1d, nur Long)",T,67.0,35.8,-0.179,-12.0,0.49,-14.7,-0.634
+"ChartSchool MACD-Nullkreuz + Swing (1d, nur Long)",TEL,62.0,35.5,0.055,3.4,1.16,-6.4,0.22
+"ChartSchool MACD-Nullkreuz + Swing (1d, nur Long)",TER,69.0,43.5,0.077,5.3,1.25,-4.9,0.495
+"ChartSchool MACD-Nullkreuz + Swing (1d, nur Long)",TFC,76.0,28.9,-0.083,-6.3,0.77,-11.6,-0.712
+"ChartSchool MACD-Nullkreuz + Swing (1d, nur Long)",TGT,62.0,45.2,-0.038,-2.4,0.88,-5.4,-0.13
+"ChartSchool MACD-Nullkreuz + Swing (1d, nur Long)",TJX,69.0,36.2,0.029,2.0,1.09,-7.8,0.117
+"ChartSchool MACD-Nullkreuz + Swing (1d, nur Long)",TPR,63.0,38.1,-0.059,-3.7,0.86,-10.2,-0.172
+"ChartSchool MACD-Nullkreuz + Swing (1d, nur Long)",TRMB,65.0,44.6,0.235,15.3,1.79,-5.1,0.928
+"ChartSchool MACD-Nullkreuz + Swing (1d, nur Long)",TRV,75.0,42.7,0.186,14.0,1.63,-5.9,0.506
+"ChartSchool MACD-Nullkreuz + Swing (1d, nur Long)",TSCO,70.0,41.4,0.1,7.0,1.29,-8.0,0.846
+"ChartSchool MACD-Nullkreuz + Swing (1d, nur Long)",TSLA,52.0,34.6,0.378,19.6,2.09,-4.2,5.316
+"ChartSchool MACD-Nullkreuz + Swing (1d, nur Long)",TSN,68.0,38.2,0.049,3.3,1.14,-4.8,0.784
+"ChartSchool MACD-Nullkreuz + Swing (1d, nur Long)",TWLO,28.0,42.9,-0.098,-2.8,0.77,-5.7,-0.157
+"ChartSchool MACD-Nullkreuz + Swing (1d, nur Long)",TXT,80.0,33.8,-0.051,-4.1,0.85,-6.5,-0.073
+"ChartSchool MACD-Nullkreuz + Swing (1d, nur Long)",UAL,78.0,33.3,-0.022,-1.7,0.95,-10.7,-0.601
+"ChartSchool MACD-Nullkreuz + Swing (1d, nur Long)",UBER,23.0,34.8,0.108,2.5,1.31,-3.7,1.249
+"ChartSchool MACD-Nullkreuz + Swing (1d, nur Long)",UHS,61.0,41.0,0.334,20.4,2.25,-5.5,1.003
+"ChartSchool MACD-Nullkreuz + Swing (1d, nur Long)",UNP,72.0,48.6,0.076,5.5,1.31,-6.1,0.398
+"ChartSchool MACD-Nullkreuz + Swing (1d, nur Long)",URI,65.0,40.0,0.008,0.5,1.03,-5.1,1.368
+"ChartSchool MACD-Nullkreuz + Swing (1d, nur Long)",V,59.0,45.8,0.095,5.6,1.32,-3.8,-0.093
+"ChartSchool MACD-Nullkreuz + Swing (1d, nur Long)",VNA.DE,34.0,50.0,0.299,10.2,2.34,-2.2,1.868
+"ChartSchool MACD-Nullkreuz + Swing (1d, nur Long)",VOW3.DE,70.0,31.4,-0.045,-3.2,0.88,-9.4,0.059
+"ChartSchool MACD-Nullkreuz + Swing (1d, nur Long)",VRSK,52.0,34.6,0.013,0.7,1.04,-6.0,0.029
+"ChartSchool MACD-Nullkreuz + Swing (1d, nur Long)",VRT,21.0,47.6,2.236,47.0,8.31,-2.1,6.319
+"ChartSchool MACD-Nullkreuz + Swing (1d, nur Long)",VST,35.0,34.3,-0.058,-2.0,0.84,-4.8,-0.804
+"ChartSchool MACD-Nullkreuz + Swing (1d, nur Long)",WY,73.0,31.5,-0.158,-11.5,0.62,-10.5,-0.56
+"ChartSchool MACD-Nullkreuz + Swing (1d, nur Long)",XOM,61.0,44.3,0.272,16.6,2.11,-3.9,0.656
+"ChartSchool MACD-Nullkreuz + Swing (1d, nur Long)",XYZ,33.0,42.4,0.327,10.8,2.23,-6.0,1.727
+"ChartSchool MACD-Nullkreuz + Swing (1d, nur Long)",ZAL.DE,35.0,51.4,0.105,3.7,1.33,-2.4,1.664
+"ChartSchool MACD-Nullkreuz + Swing (1d, nur Long)",ZBRA,67.0,38.8,-0.124,-8.3,0.65,-8.4,-0.87
 "ChartSchool Pre-Holiday (1 Tag vorher, 1d)",AAPL,201.0,53.7,-0.057,-11.4,0.74,-17.0,-0.077
 "ChartSchool Pre-Holiday (1 Tag vorher, 1d)",ADBE,201.0,41.8,-0.072,-14.6,0.58,-14.7,-0.249
 "ChartSchool Pre-Holiday (1 Tag vorher, 1d)",ADS.DE,153.0,57.5,0.08,12.3,1.39,-8.4,0.107
@@ -19305,6 +19703,404 @@ Vergleich: jede MACD-Kreuzung (1d),XOM,378.0,39.9,0.001,0.4,1.0,-49.9,-0.188
 Vergleich: jede MACD-Kreuzung (1d),XYZ,185.0,43.2,0.127,23.5,1.13,-29.5,0.313
 Vergleich: jede MACD-Kreuzung (1d),ZAL.DE,201.0,38.3,-0.187,-37.6,0.85,-74.4,-0.521
 Vergleich: jede MACD-Kreuzung (1d),ZBRA,391.0,45.5,-0.076,-29.8,0.93,-45.3,-0.315
+Vergleich: lineare RSI-Steigung (1d),AAPL,290.0,42.8,0.261,75.8,1.2,-41.5,0.622
+Vergleich: lineare RSI-Steigung (1d),ADBE,314.0,41.1,-0.101,-31.8,0.92,-82.0,-0.29
+Vergleich: lineare RSI-Steigung (1d),ADS.DE,306.0,40.2,-0.01,-3.1,0.99,-52.2,-0.052
+Vergleich: lineare RSI-Steigung (1d),AEE,313.0,39.0,0.119,37.1,1.12,-34.8,0.086
+Vergleich: lineare RSI-Steigung (1d),AFL,335.0,34.9,-0.207,-69.4,0.82,-112.5,0.109
+Vergleich: lineare RSI-Steigung (1d),AIR.DE,326.0,37.4,-0.168,-54.9,0.86,-76.5,-0.381
+Vergleich: lineare RSI-Steigung (1d),AKAM,318.0,35.8,-0.376,-119.5,0.74,-131.3,-1.122
+Vergleich: lineare RSI-Steigung (1d),ALGN,304.0,38.2,0.074,22.6,1.06,-60.1,0.738
+Vergleich: lineare RSI-Steigung (1d),ALV.DE,308.0,43.5,0.119,36.6,1.12,-26.0,0.18
+Vergleich: lineare RSI-Steigung (1d),AMD,300.0,41.7,0.242,72.5,1.2,-54.1,1.236
+Vergleich: lineare RSI-Steigung (1d),AME,316.0,40.8,-0.021,-6.5,0.98,-48.2,-0.02
+Vergleich: lineare RSI-Steigung (1d),AMGN,317.0,36.6,0.214,67.7,1.2,-57.6,0.279
+Vergleich: lineare RSI-Steigung (1d),AMP,301.0,42.5,-0.026,-8.0,0.98,-32.5,-0.093
+Vergleich: lineare RSI-Steigung (1d),ANET,192.0,34.4,-0.29,-55.7,0.79,-76.4,-1.334
+Vergleich: lineare RSI-Steigung (1d),APO,210.0,42.9,0.196,41.2,1.18,-27.1,0.863
+Vergleich: lineare RSI-Steigung (1d),ATO,293.0,42.7,0.098,28.6,1.1,-37.2,0.047
+Vergleich: lineare RSI-Steigung (1d),AVY,298.0,37.2,-0.04,-12.0,0.97,-41.7,0.016
+Vergleich: lineare RSI-Steigung (1d),AWK,269.0,37.9,0.05,13.5,1.05,-45.4,-0.01
+Vergleich: lineare RSI-Steigung (1d),AXON,292.0,40.4,0.047,13.7,1.04,-64.8,0.373
+Vergleich: lineare RSI-Steigung (1d),AZO,315.0,41.3,0.036,11.5,1.03,-37.7,-0.029
+Vergleich: lineare RSI-Steigung (1d),BAC,299.0,40.8,0.075,22.5,1.06,-32.0,-0.127
+Vergleich: lineare RSI-Steigung (1d),BAS.DE,323.0,38.7,-0.074,-23.9,0.93,-58.1,-0.122
+Vergleich: lineare RSI-Steigung (1d),BAYN.DE,328.0,41.8,-0.183,-60.0,0.85,-81.8,-0.404
+Vergleich: lineare RSI-Steigung (1d),BE,125.0,37.6,0.185,23.2,1.16,-23.8,-0.291
+Vergleich: lineare RSI-Steigung (1d),BEI.DE,323.0,40.2,-0.167,-54.1,0.84,-99.1,-0.358
+Vergleich: lineare RSI-Steigung (1d),BF-B,296.0,41.9,0.197,58.3,1.22,-32.4,0.47
+Vergleich: lineare RSI-Steigung (1d),BIIB,320.0,36.6,-0.486,-155.6,0.65,-156.9,-1.55
+Vergleich: lineare RSI-Steigung (1d),BLK,286.0,44.4,0.147,42.0,1.13,-42.2,0.153
+Vergleich: lineare RSI-Steigung (1d),BMW.DE,304.0,41.4,-0.012,-3.6,0.99,-49.8,-0.112
+Vergleich: lineare RSI-Steigung (1d),BNR.DE,226.0,41.6,0.097,22.0,1.09,-37.1,0.326
+Vergleich: lineare RSI-Steigung (1d),BNY,301.0,42.2,0.036,10.9,1.03,-40.8,-0.233
+Vergleich: lineare RSI-Steigung (1d),BRO,314.0,36.6,-0.068,-21.5,0.94,-104.2,-0.131
+Vergleich: lineare RSI-Steigung (1d),C,315.0,39.0,-0.051,-15.9,0.96,-51.6,-0.094
+Vergleich: lineare RSI-Steigung (1d),CBK.DE,302.0,43.7,0.248,75.0,1.23,-58.6,0.722
+Vergleich: lineare RSI-Steigung (1d),CCL,287.0,43.6,0.007,2.1,1.01,-97.6,0.612
+Vergleich: lineare RSI-Steigung (1d),CEG,63.0,38.1,0.049,3.1,1.04,-21.1,0.377
+Vergleich: lineare RSI-Steigung (1d),CF,299.0,39.5,-0.016,-4.8,0.99,-73.0,0.239
+Vergleich: lineare RSI-Steigung (1d),CFG,171.0,40.4,0.232,39.7,1.21,-43.0,0.188
+Vergleich: lineare RSI-Steigung (1d),CHD,311.0,38.9,0.031,9.6,1.03,-55.3,0.049
+Vergleich: lineare RSI-Steigung (1d),CINF,328.0,38.4,0.039,12.8,1.04,-42.6,0.236
+Vergleich: lineare RSI-Steigung (1d),CMI,324.0,39.8,-0.068,-22.0,0.94,-61.3,-0.295
+Vergleich: lineare RSI-Steigung (1d),CNC,288.0,41.3,0.005,1.6,1.0,-66.1,0.258
+Vergleich: lineare RSI-Steigung (1d),COF,313.0,39.6,0.036,11.3,1.03,-81.0,0.255
+Vergleich: lineare RSI-Steigung (1d),CON.DE,317.0,39.1,-0.05,-15.9,0.96,-89.9,-0.049
+Vergleich: lineare RSI-Steigung (1d),COST,306.0,42.2,0.147,44.9,1.14,-60.4,0.277
+Vergleich: lineare RSI-Steigung (1d),CPAY,222.0,41.0,-0.158,-35.1,0.87,-49.2,-0.267
+Vergleich: lineare RSI-Steigung (1d),CSX,311.0,43.4,0.04,12.4,1.04,-73.8,-0.059
+Vergleich: lineare RSI-Steigung (1d),CTSH,296.0,43.6,0.337,99.8,1.35,-19.4,0.779
+Vergleich: lineare RSI-Steigung (1d),CVS,296.0,40.5,0.039,11.7,1.04,-39.6,0.137
+Vergleich: lineare RSI-Steigung (1d),DASH,89.0,44.9,0.158,14.0,1.16,-21.8,0.492
+Vergleich: lineare RSI-Steigung (1d),DB1.DE,300.0,37.7,-0.314,-94.2,0.76,-128.9,-0.698
+Vergleich: lineare RSI-Steigung (1d),DBK.DE,304.0,41.4,0.15,45.7,1.13,-34.5,0.385
+Vergleich: lineare RSI-Steigung (1d),DD,310.0,40.6,0.148,46.0,1.15,-52.1,1.019
+Vergleich: lineare RSI-Steigung (1d),DDOG,95.0,46.3,0.186,17.7,1.16,-25.6,1.765
+Vergleich: lineare RSI-Steigung (1d),DELL,138.0,36.2,-0.523,-72.2,0.68,-108.9,-1.206
+Vergleich: lineare RSI-Steigung (1d),DGX,278.0,45.0,0.328,91.3,1.34,-22.8,0.548
+Vergleich: lineare RSI-Steigung (1d),DHL.DE,299.0,41.1,-0.087,-26.1,0.93,-50.7,0.148
+Vergleich: lineare RSI-Steigung (1d),DHR,300.0,36.7,-0.007,-2.0,0.99,-67.5,-0.014
+Vergleich: lineare RSI-Steigung (1d),DLTR,315.0,39.0,-0.098,-30.9,0.92,-59.3,-0.373
+Vergleich: lineare RSI-Steigung (1d),DPZ,321.0,35.5,-0.11,-35.2,0.91,-81.2,0.144
+Vergleich: lineare RSI-Steigung (1d),DTE.DE,317.0,37.2,-0.103,-32.5,0.91,-60.3,-0.208
+Vergleich: lineare RSI-Steigung (1d),DTG.DE,63.0,44.4,0.916,57.7,2.16,-11.1,1.901
+Vergleich: lineare RSI-Steigung (1d),DVA,310.0,32.9,-0.163,-50.7,0.87,-85.2,-0.326
+Vergleich: lineare RSI-Steigung (1d),DVN,317.0,36.9,-0.181,-57.5,0.85,-88.7,-0.697
+Vergleich: lineare RSI-Steigung (1d),ED,297.0,45.5,0.384,114.1,1.48,-22.4,0.524
+Vergleich: lineare RSI-Steigung (1d),EL,311.0,35.4,-0.214,-66.6,0.83,-116.1,-0.114
+Vergleich: lineare RSI-Steigung (1d),ELV,316.0,36.7,-0.056,-17.7,0.95,-51.6,0.254
+Vergleich: lineare RSI-Steigung (1d),EMR,327.0,38.5,-0.084,-27.6,0.92,-63.3,-0.15
+Vergleich: lineare RSI-Steigung (1d),ENR.DE,77.0,48.1,0.395,30.4,1.34,-21.5,1.332
+Vergleich: lineare RSI-Steigung (1d),EOAN.DE,322.0,42.2,0.252,81.1,1.27,-23.4,0.405
+Vergleich: lineare RSI-Steigung (1d),EQIX,311.0,38.6,-0.107,-33.4,0.9,-54.1,-0.509
+Vergleich: lineare RSI-Steigung (1d),EQT,304.0,39.1,-0.193,-58.8,0.83,-77.9,-0.586
+Vergleich: lineare RSI-Steigung (1d),EW,326.0,34.7,-0.457,-148.9,0.66,-159.8,-0.955
+Vergleich: lineare RSI-Steigung (1d),EXC,311.0,37.3,-0.112,-34.9,0.9,-102.2,-0.458
+Vergleich: lineare RSI-Steigung (1d),FICO,303.0,38.9,0.007,2.3,1.01,-49.4,0.23
+Vergleich: lineare RSI-Steigung (1d),FISV,307.0,41.0,-0.218,-67.0,0.82,-87.6,-0.155
+Vergleich: lineare RSI-Steigung (1d),FITB,313.0,42.8,0.233,72.8,1.25,-36.2,0.977
+Vergleich: lineare RSI-Steigung (1d),FIX,299.0,39.8,-0.096,-28.7,0.92,-83.2,-0.168
+Vergleich: lineare RSI-Steigung (1d),FME.DE,317.0,40.1,-0.034,-10.8,0.97,-79.6,0.133
+Vergleich: lineare RSI-Steigung (1d),FOXA,111.0,36.9,-0.095,-10.5,0.92,-46.0,-0.111
+Vergleich: lineare RSI-Steigung (1d),FRE.DE,308.0,39.0,-0.113,-34.9,0.9,-69.4,-0.086
+Vergleich: lineare RSI-Steigung (1d),FTV,144.0,38.9,-0.146,-21.1,0.88,-61.8,-0.177
+Vergleich: lineare RSI-Steigung (1d),G1A.DE,318.0,42.1,0.032,10.2,1.03,-38.7,0.226
+Vergleich: lineare RSI-Steigung (1d),G24.DE,158.0,37.3,-0.063,-9.9,0.94,-25.1,-0.186
+Vergleich: lineare RSI-Steigung (1d),GD,325.0,36.6,-0.103,-33.5,0.9,-74.3,-0.009
+Vergleich: lineare RSI-Steigung (1d),GL,337.0,37.4,0.026,8.8,1.03,-47.2,-0.205
+Vergleich: lineare RSI-Steigung (1d),GOOG,314.0,36.9,-0.154,-48.3,0.89,-108.0,-0.352
+Vergleich: lineare RSI-Steigung (1d),GOOGL,314.0,37.3,-0.118,-36.9,0.91,-95.5,-0.334
+Vergleich: lineare RSI-Steigung (1d),HEI.DE,315.0,35.6,-0.038,-12.0,0.97,-73.1,0.144
+Vergleich: lineare RSI-Steigung (1d),HEN3.DE,286.0,43.7,0.239,68.4,1.23,-21.1,0.441
+Vergleich: lineare RSI-Steigung (1d),HNR1.DE,321.0,35.5,-0.298,-95.6,0.75,-125.9,-0.717
+Vergleich: lineare RSI-Steigung (1d),HPE,153.0,42.5,0.382,58.4,1.38,-21.3,1.216
+Vergleich: lineare RSI-Steigung (1d),IBKR,286.0,38.5,-0.0,-0.1,1.0,-49.7,-0.203
+Vergleich: lineare RSI-Steigung (1d),IBM,295.0,42.4,0.275,81.3,1.26,-41.8,0.132
+Vergleich: lineare RSI-Steigung (1d),ICE,297.0,42.8,0.138,40.9,1.14,-48.9,-0.26
+Vergleich: lineare RSI-Steigung (1d),IEX,326.0,39.0,-0.053,-17.3,0.95,-42.3,-0.097
+Vergleich: lineare RSI-Steigung (1d),IFF,310.0,39.4,-0.167,-51.9,0.86,-82.6,-0.308
+Vergleich: lineare RSI-Steigung (1d),IFX.DE,317.0,37.5,0.025,7.9,1.02,-65.2,0.731
+Vergleich: lineare RSI-Steigung (1d),IR,141.0,34.8,-0.297,-41.8,0.77,-48.2,-0.531
+Vergleich: lineare RSI-Steigung (1d),IRM,317.0,40.4,-0.174,-55.1,0.86,-68.1,-0.518
+Vergleich: lineare RSI-Steigung (1d),ITW,290.0,38.6,0.017,5.0,1.02,-62.2,0.124
+Vergleich: lineare RSI-Steigung (1d),JBHT,306.0,39.9,-0.075,-22.9,0.93,-66.5,-0.385
+Vergleich: lineare RSI-Steigung (1d),JNJ,295.0,39.3,0.207,61.0,1.2,-44.1,0.368
+Vergleich: lineare RSI-Steigung (1d),JPM,319.0,39.2,-0.08,-25.7,0.93,-67.0,-0.462
+Vergleich: lineare RSI-Steigung (1d),KEYS,170.0,41.8,-0.034,-5.9,0.97,-65.5,-0.107
+Vergleich: lineare RSI-Steigung (1d),KLAC,307.0,38.8,0.017,5.2,1.02,-67.0,-0.046
+Vergleich: lineare RSI-Steigung (1d),KMI,218.0,39.4,-0.101,-21.9,0.91,-55.4,-0.038
+Vergleich: lineare RSI-Steigung (1d),KO,313.0,37.7,-0.083,-26.1,0.92,-81.2,-0.154
+Vergleich: lineare RSI-Steigung (1d),LEN,331.0,36.6,-0.253,-83.8,0.78,-95.0,-1.572
+Vergleich: lineare RSI-Steigung (1d),LIN,310.0,36.8,-0.185,-57.3,0.83,-84.1,-0.243
+Vergleich: lineare RSI-Steigung (1d),LNT,313.0,44.4,0.29,90.9,1.35,-29.6,0.463
+Vergleich: lineare RSI-Steigung (1d),LYV,299.0,41.5,-0.141,-42.3,0.89,-78.4,0.169
+Vergleich: lineare RSI-Steigung (1d),MAA,322.0,42.2,-0.019,-6.2,0.98,-53.5,0.107
+Vergleich: lineare RSI-Steigung (1d),MAR,299.0,40.8,-0.098,-29.2,0.92,-41.8,-0.095
+Vergleich: lineare RSI-Steigung (1d),MBG.DE,311.0,38.6,-0.117,-36.5,0.9,-72.4,-0.245
+Vergleich: lineare RSI-Steigung (1d),MCD,292.0,40.4,0.136,39.6,1.13,-28.6,0.285
+Vergleich: lineare RSI-Steigung (1d),MDLZ,311.0,43.7,0.134,41.6,1.15,-47.7,0.172
+Vergleich: lineare RSI-Steigung (1d),MDT,313.0,42.2,0.04,12.7,1.04,-48.2,0.154
+Vergleich: lineare RSI-Steigung (1d),MGM,295.0,43.4,0.056,16.6,1.05,-60.6,1.027
+Vergleich: lineare RSI-Steigung (1d),MMM,316.0,37.3,-0.129,-40.6,0.89,-101.0,-0.112
+Vergleich: lineare RSI-Steigung (1d),MO,307.0,40.1,0.083,25.5,1.07,-48.2,-0.006
+Vergleich: lineare RSI-Steigung (1d),MOS,302.0,39.4,-0.049,-14.9,0.96,-82.5,-0.022
+Vergleich: lineare RSI-Steigung (1d),MPWR,299.0,37.1,0.14,41.9,1.14,-36.1,0.352
+Vergleich: lineare RSI-Steigung (1d),MRK.DE,328.0,39.0,0.028,9.1,1.03,-63.3,0.018
+Vergleich: lineare RSI-Steigung (1d),MRVL,319.0,37.6,-0.121,-38.5,0.9,-73.6,-0.456
+Vergleich: lineare RSI-Steigung (1d),MSCI,273.0,40.7,0.118,32.3,1.12,-46.6,0.347
+Vergleich: lineare RSI-Steigung (1d),MTB,313.0,39.9,-0.029,-8.9,0.97,-77.1,-0.431
+Vergleich: lineare RSI-Steigung (1d),MTD,284.0,45.4,0.224,63.6,1.21,-34.6,0.56
+Vergleich: lineare RSI-Steigung (1d),MTX.DE,310.0,41.0,0.091,28.2,1.09,-50.4,0.351
+Vergleich: lineare RSI-Steigung (1d),MUV2.DE,302.0,40.7,0.091,27.6,1.08,-54.5,0.136
+Vergleich: lineare RSI-Steigung (1d),NKE,307.0,42.3,-0.03,-9.4,0.97,-59.3,-0.062
+Vergleich: lineare RSI-Steigung (1d),NUE,310.0,37.4,0.087,26.8,1.08,-49.0,0.323
+Vergleich: lineare RSI-Steigung (1d),NVDA,317.0,38.2,0.102,32.4,1.08,-51.2,0.088
+Vergleich: lineare RSI-Steigung (1d),NWS,170.0,40.0,-0.036,-6.2,0.97,-28.2,0.321
+Vergleich: lineare RSI-Steigung (1d),NWSA,178.0,41.0,0.026,4.6,1.02,-22.0,0.36
+Vergleich: lineare RSI-Steigung (1d),O,300.0,42.7,0.184,55.3,1.21,-38.9,0.468
+Vergleich: lineare RSI-Steigung (1d),OXY,317.0,42.0,0.02,6.4,1.02,-56.8,0.002
+Vergleich: lineare RSI-Steigung (1d),P,150.0,40.0,-0.105,-15.8,0.92,-52.2,-0.769
+Vergleich: lineare RSI-Steigung (1d),PAH3.DE,248.0,39.1,-0.015,-3.6,0.99,-46.7,-0.206
+Vergleich: lineare RSI-Steigung (1d),PCAR,313.0,37.1,-0.015,-4.7,0.99,-62.0,-0.064
+Vergleich: lineare RSI-Steigung (1d),PCG,308.0,41.2,0.026,8.0,1.03,-42.4,0.389
+Vergleich: lineare RSI-Steigung (1d),PFE,320.0,39.1,-0.001,-0.2,1.0,-50.2,-0.075
+Vergleich: lineare RSI-Steigung (1d),PH,309.0,38.5,0.059,18.1,1.05,-34.8,0.363
+Vergleich: lineare RSI-Steigung (1d),PLD,331.0,38.4,-0.123,-40.5,0.89,-77.3,-0.08
+Vergleich: lineare RSI-Steigung (1d),PODD,265.0,42.3,0.115,30.5,1.12,-25.1,0.845
+Vergleich: lineare RSI-Steigung (1d),PPG,325.0,39.4,-0.087,-28.2,0.92,-68.8,-0.156
+Vergleich: lineare RSI-Steigung (1d),PSA,296.0,42.6,0.03,8.9,1.03,-39.2,-0.208
+Vergleich: lineare RSI-Steigung (1d),PSX,213.0,40.4,-0.062,-13.2,0.95,-43.5,-0.128
+Vergleich: lineare RSI-Steigung (1d),Q,19.0,21.1,-0.773,-14.7,0.31,-13.6,-3.868
+Vergleich: lineare RSI-Steigung (1d),QCOM,308.0,38.6,-0.026,-8.1,0.98,-74.3,-0.049
+Vergleich: lineare RSI-Steigung (1d),QIA.DE,310.0,42.6,0.143,44.2,1.14,-46.0,0.259
+Vergleich: lineare RSI-Steigung (1d),REG,314.0,40.1,-0.097,-30.3,0.9,-54.9,0.102
+Vergleich: lineare RSI-Steigung (1d),REGN,316.0,38.6,0.004,1.2,1.0,-54.7,-0.182
+Vergleich: lineare RSI-Steigung (1d),RHM.DE,305.0,42.0,0.134,41.0,1.12,-36.9,0.292
+Vergleich: lineare RSI-Steigung (1d),RL,302.0,39.1,0.098,29.5,1.09,-63.0,0.009
+Vergleich: lineare RSI-Steigung (1d),ROL,313.0,35.5,-0.192,-60.1,0.82,-79.8,-0.534
+Vergleich: lineare RSI-Steigung (1d),ROST,315.0,41.0,-0.043,-13.5,0.96,-51.5,-0.001
+Vergleich: lineare RSI-Steigung (1d),RWE.DE,314.0,39.8,0.091,28.7,1.08,-46.5,0.037
+Vergleich: lineare RSI-Steigung (1d),SAP.DE,304.0,36.2,-0.127,-38.7,0.9,-80.5,-0.136
+Vergleich: lineare RSI-Steigung (1d),SBAC,307.0,41.4,-0.019,-6.0,0.98,-39.4,-0.123
+Vergleich: lineare RSI-Steigung (1d),SHL.DE,102.0,41.2,0.179,18.3,1.17,-18.9,0.632
+Vergleich: lineare RSI-Steigung (1d),SHW,312.0,42.3,0.175,54.6,1.16,-71.0,0.506
+Vergleich: lineare RSI-Steigung (1d),SIE.DE,318.0,39.3,0.044,14.0,1.04,-62.6,0.092
+Vergleich: lineare RSI-Steigung (1d),SLB,319.0,37.6,-0.053,-16.8,0.95,-53.6,-0.031
+Vergleich: lineare RSI-Steigung (1d),SNA,317.0,33.1,-0.239,-75.9,0.8,-100.7,-0.332
+Vergleich: lineare RSI-Steigung (1d),SO,293.0,44.7,0.226,66.1,1.23,-25.9,0.425
+Vergleich: lineare RSI-Steigung (1d),STE,306.0,41.8,0.036,11.0,1.03,-54.7,0.027
+Vergleich: lineare RSI-Steigung (1d),SY1.DE,277.0,39.7,0.095,26.4,1.09,-44.6,-0.023
+Vergleich: lineare RSI-Steigung (1d),SYK,323.0,36.8,-0.326,-105.3,0.73,-127.3,-0.608
+Vergleich: lineare RSI-Steigung (1d),T,332.0,35.8,-0.2,-66.5,0.82,-83.9,-0.283
+Vergleich: lineare RSI-Steigung (1d),TEL,277.0,35.0,-0.175,-48.4,0.86,-68.7,-0.085
+Vergleich: lineare RSI-Steigung (1d),TER,295.0,45.1,0.232,68.4,1.2,-44.9,1.077
+Vergleich: lineare RSI-Steigung (1d),TFC,288.0,44.8,0.295,84.9,1.31,-26.6,0.487
+Vergleich: lineare RSI-Steigung (1d),TGT,293.0,42.3,0.126,36.9,1.11,-47.9,0.255
+Vergleich: lineare RSI-Steigung (1d),TJX,336.0,38.4,-0.008,-2.8,0.99,-31.7,-0.043
+Vergleich: lineare RSI-Steigung (1d),TPR,310.0,40.0,-0.033,-10.2,0.97,-85.6,0.017
+Vergleich: lineare RSI-Steigung (1d),TRMB,301.0,42.5,0.244,73.4,1.24,-27.3,0.633
+Vergleich: lineare RSI-Steigung (1d),TRV,312.0,36.9,-0.109,-33.9,0.9,-58.8,-0.135
+Vergleich: lineare RSI-Steigung (1d),TSCO,307.0,38.8,-0.336,-103.2,0.73,-125.3,-0.724
+Vergleich: lineare RSI-Steigung (1d),TSLA,237.0,42.6,0.523,123.9,1.51,-32.2,2.059
+Vergleich: lineare RSI-Steigung (1d),TSN,315.0,40.0,0.174,54.8,1.16,-57.2,0.109
+Vergleich: lineare RSI-Steigung (1d),TWLO,148.0,31.8,-0.308,-45.6,0.8,-57.7,-1.534
+Vergleich: lineare RSI-Steigung (1d),TXT,304.0,36.5,-0.019,-5.7,0.98,-54.8,0.422
+Vergleich: lineare RSI-Steigung (1d),UAL,274.0,42.3,0.087,23.8,1.08,-33.0,0.05
+Vergleich: lineare RSI-Steigung (1d),UBER,111.0,34.2,-0.194,-21.5,0.84,-28.6,-0.788
+Vergleich: lineare RSI-Steigung (1d),UHS,300.0,40.0,-0.093,-27.8,0.93,-115.3,-0.12
+Vergleich: lineare RSI-Steigung (1d),UNP,317.0,34.4,-0.281,-89.1,0.77,-154.0,-0.584
+Vergleich: lineare RSI-Steigung (1d),URI,306.0,39.2,0.067,20.4,1.05,-60.5,0.592
+Vergleich: lineare RSI-Steigung (1d),V,255.0,42.4,-0.011,-2.8,0.99,-37.3,0.118
+Vergleich: lineare RSI-Steigung (1d),VNA.DE,187.0,38.0,-0.014,-2.7,0.99,-38.9,0.295
+Vergleich: lineare RSI-Steigung (1d),VOW3.DE,301.0,42.9,0.504,151.8,1.5,-42.5,1.42
+Vergleich: lineare RSI-Steigung (1d),VRSK,233.0,40.8,-0.179,-41.8,0.85,-77.8,-0.141
+Vergleich: lineare RSI-Steigung (1d),VRT,132.0,34.8,-0.177,-23.4,0.87,-43.2,-0.289
+Vergleich: lineare RSI-Steigung (1d),VST,157.0,38.9,-0.24,-37.7,0.81,-67.0,-0.571
+Vergleich: lineare RSI-Steigung (1d),WY,305.0,42.0,0.174,53.0,1.17,-44.5,0.61
+Vergleich: lineare RSI-Steigung (1d),XOM,303.0,39.6,0.135,40.9,1.13,-61.1,0.243
+Vergleich: lineare RSI-Steigung (1d),XYZ,131.0,46.6,0.586,76.8,1.59,-17.3,3.331
+Vergleich: lineare RSI-Steigung (1d),ZAL.DE,175.0,44.6,0.345,60.4,1.33,-23.5,1.459
+Vergleich: lineare RSI-Steigung (1d),ZBRA,310.0,38.7,0.099,30.7,1.08,-51.6,0.283
+"Vergleich: lineare RSI-Steigung (1d, nur Long)",AAPL,145.0,53.1,1.241,179.9,2.37,-15.6,3.067
+"Vergleich: lineare RSI-Steigung (1d, nur Long)",ADBE,157.0,45.9,0.299,46.9,1.31,-25.4,0.692
+"Vergleich: lineare RSI-Steigung (1d, nur Long)",ADS.DE,153.0,45.1,0.334,51.1,1.37,-18.2,0.794
+"Vergleich: lineare RSI-Steigung (1d, nur Long)",AEE,156.0,44.2,0.309,48.2,1.35,-29.2,0.458
+"Vergleich: lineare RSI-Steigung (1d, nur Long)",AFL,167.0,43.7,0.084,14.0,1.08,-41.7,1.052
+"Vergleich: lineare RSI-Steigung (1d, nur Long)",AIR.DE,163.0,42.3,0.219,35.7,1.23,-18.4,0.673
+"Vergleich: lineare RSI-Steigung (1d, nur Long)",AKAM,159.0,40.3,-0.042,-6.6,0.97,-32.5,0.123
+"Vergleich: lineare RSI-Steigung (1d, nur Long)",ALGN,152.0,44.1,0.596,90.5,1.62,-15.2,2.599
+"Vergleich: lineare RSI-Steigung (1d, nur Long)",ALV.DE,154.0,50.0,0.53,81.6,1.71,-15.5,0.892
+"Vergleich: lineare RSI-Steigung (1d, nur Long)",AMD,150.0,46.7,0.769,115.4,1.71,-24.7,3.701
+"Vergleich: lineare RSI-Steigung (1d, nur Long)",AME,158.0,49.4,0.51,80.6,1.62,-16.8,1.163
+"Vergleich: lineare RSI-Steigung (1d, nur Long)",AMGN,159.0,41.5,0.618,98.2,1.62,-21.7,1.137
+"Vergleich: lineare RSI-Steigung (1d, nur Long)",AMP,150.0,50.0,0.426,63.9,1.5,-16.3,1.157
+"Vergleich: lineare RSI-Steigung (1d, nur Long)",ANET,96.0,41.7,0.455,43.7,1.46,-13.0,1.098
+"Vergleich: lineare RSI-Steigung (1d, nur Long)",APO,105.0,49.5,0.572,60.1,1.57,-23.5,2.246
+"Vergleich: lineare RSI-Steigung (1d, nur Long)",ATO,146.0,50.0,0.512,74.7,1.7,-14.7,0.782
+"Vergleich: lineare RSI-Steigung (1d, nur Long)",AVY,149.0,41.6,0.244,36.3,1.22,-27.1,0.671
+"Vergleich: lineare RSI-Steigung (1d, nur Long)",AWK,135.0,48.9,0.506,68.3,1.69,-15.3,0.875
+"Vergleich: lineare RSI-Steigung (1d, nur Long)",AXON,146.0,41.8,0.675,98.5,1.68,-20.2,2.37
+"Vergleich: lineare RSI-Steigung (1d, nur Long)",AZO,157.0,51.6,0.587,92.2,1.66,-19.5,1.324
+"Vergleich: lineare RSI-Steigung (1d, nur Long)",BAC,149.0,44.3,0.27,40.3,1.24,-30.3,0.611
+"Vergleich: lineare RSI-Steigung (1d, nur Long)",BAS.DE,161.0,42.9,0.029,4.7,1.03,-39.6,0.315
+"Vergleich: lineare RSI-Steigung (1d, nur Long)",BAYN.DE,164.0,47.6,-0.023,-3.7,0.98,-56.4,0.083
+"Vergleich: lineare RSI-Steigung (1d, nur Long)",BE,63.0,41.3,0.721,45.4,1.73,-14.7,4.539
+"Vergleich: lineare RSI-Steigung (1d, nur Long)",BEI.DE,161.0,44.7,0.072,11.7,1.07,-33.4,0.081
+"Vergleich: lineare RSI-Steigung (1d, nur Long)",BF-B,148.0,45.9,0.495,73.3,1.67,-20.8,0.976
+"Vergleich: lineare RSI-Steigung (1d, nur Long)",BIIB,160.0,41.2,-0.152,-24.3,0.88,-66.3,-0.691
+"Vergleich: lineare RSI-Steigung (1d, nur Long)",BLK,143.0,51.0,0.675,96.5,1.8,-21.2,1.345
+"Vergleich: lineare RSI-Steigung (1d, nur Long)",BMW.DE,152.0,43.4,0.158,24.0,1.16,-21.0,0.351
+"Vergleich: lineare RSI-Steigung (1d, nur Long)",BNR.DE,113.0,41.6,0.308,34.8,1.32,-16.6,1.014
+"Vergleich: lineare RSI-Steigung (1d, nur Long)",BNY,150.0,47.3,0.342,51.3,1.37,-26.0,0.469
+"Vergleich: lineare RSI-Steigung (1d, nur Long)",BRO,157.0,42.7,0.398,62.5,1.43,-38.1,0.647
+"Vergleich: lineare RSI-Steigung (1d, nur Long)",C,157.0,42.7,0.044,6.8,1.04,-31.0,-0.066
+"Vergleich: lineare RSI-Steigung (1d, nur Long)",CBK.DE,151.0,46.4,0.444,67.0,1.44,-33.7,1.073
+"Vergleich: lineare RSI-Steigung (1d, nur Long)",CCL,143.0,44.1,0.065,9.4,1.06,-40.3,1.05
+"Vergleich: lineare RSI-Steigung (1d, nur Long)",CEG,31.0,35.5,1.092,33.8,2.3,-9.1,3.294
+"Vergleich: lineare RSI-Steigung (1d, nur Long)",CF,149.0,47.0,0.499,74.4,1.59,-21.8,2.041
+"Vergleich: lineare RSI-Steigung (1d, nur Long)",CFG,85.0,45.9,0.419,35.6,1.42,-27.4,1.134
+"Vergleich: lineare RSI-Steigung (1d, nur Long)",CHD,155.0,47.1,0.584,90.4,1.76,-12.8,1.011
+"Vergleich: lineare RSI-Steigung (1d, nur Long)",CINF,164.0,47.0,0.347,57.0,1.4,-15.6,0.853
+"Vergleich: lineare RSI-Steigung (1d, nur Long)",CMI,162.0,49.4,0.407,66.0,1.45,-19.6,1.048
+"Vergleich: lineare RSI-Steigung (1d, nur Long)",CNC,144.0,46.5,0.386,55.6,1.33,-22.4,1.595
+"Vergleich: lineare RSI-Steigung (1d, nur Long)",COF,156.0,44.9,0.134,20.9,1.14,-34.0,0.984
+"Vergleich: lineare RSI-Steigung (1d, nur Long)",CON.DE,159.0,45.3,0.115,18.3,1.13,-45.9,0.698
+"Vergleich: lineare RSI-Steigung (1d, nur Long)",COST,153.0,51.0,0.837,128.0,2.04,-12.4,1.424
+"Vergleich: lineare RSI-Steigung (1d, nur Long)",CPAY,111.0,50.5,0.409,45.4,1.48,-17.9,1.201
+"Vergleich: lineare RSI-Steigung (1d, nur Long)",CSX,155.0,51.0,0.565,87.6,1.71,-16.3,1.203
+"Vergleich: lineare RSI-Steigung (1d, nur Long)",CTSH,148.0,49.3,0.632,93.6,1.87,-11.8,1.711
+"Vergleich: lineare RSI-Steigung (1d, nur Long)",CVS,148.0,48.0,0.361,53.4,1.41,-21.3,0.765
+"Vergleich: lineare RSI-Steigung (1d, nur Long)",DASH,45.0,57.8,0.496,22.3,1.6,-15.5,1.618
+"Vergleich: lineare RSI-Steigung (1d, nur Long)",DB1.DE,150.0,40.7,0.183,27.4,1.16,-46.2,0.312
+"Vergleich: lineare RSI-Steigung (1d, nur Long)",DBK.DE,152.0,42.8,0.149,22.6,1.14,-25.7,0.779
+"Vergleich: lineare RSI-Steigung (1d, nur Long)",DD,155.0,42.6,0.267,41.4,1.3,-13.5,1.824
+"Vergleich: lineare RSI-Steigung (1d, nur Long)",DDOG,48.0,50.0,0.822,39.5,1.88,-9.3,4.674
+"Vergleich: lineare RSI-Steigung (1d, nur Long)",DELL,69.0,47.8,0.382,26.4,1.32,-27.1,1.7
+"Vergleich: lineare RSI-Steigung (1d, nur Long)",DGX,139.0,52.5,0.585,81.4,1.77,-11.9,1.35
+"Vergleich: lineare RSI-Steigung (1d, nur Long)",DHL.DE,149.0,47.7,0.217,32.3,1.21,-21.5,0.813
+"Vergleich: lineare RSI-Steigung (1d, nur Long)",DHR,150.0,46.0,0.464,69.7,1.62,-17.7,0.99
+"Vergleich: lineare RSI-Steigung (1d, nur Long)",DLTR,157.0,47.1,0.26,40.8,1.23,-33.8,0.885
+"Vergleich: lineare RSI-Steigung (1d, nur Long)",DPZ,161.0,42.9,0.521,83.8,1.56,-29.7,1.688
+"Vergleich: lineare RSI-Steigung (1d, nur Long)",DTE.DE,159.0,37.7,0.033,5.3,1.03,-37.6,0.101
+"Vergleich: lineare RSI-Steigung (1d, nur Long)",DTG.DE,32.0,50.0,1.418,45.4,2.72,-8.8,3.121
+"Vergleich: lineare RSI-Steigung (1d, nur Long)",DVA,155.0,36.8,0.175,27.1,1.15,-29.2,0.62
+"Vergleich: lineare RSI-Steigung (1d, nur Long)",DVN,159.0,37.7,-0.083,-13.3,0.93,-40.1,0.061
+"Vergleich: lineare RSI-Steigung (1d, nur Long)",ED,148.0,54.1,0.683,101.1,1.97,-10.8,0.963
+"Vergleich: lineare RSI-Steigung (1d, nur Long)",EL,156.0,41.7,0.149,23.3,1.15,-34.4,0.741
+"Vergleich: lineare RSI-Steigung (1d, nur Long)",ELV,158.0,42.4,0.275,43.5,1.31,-19.3,1.107
+"Vergleich: lineare RSI-Steigung (1d, nur Long)",EMR,163.0,44.2,0.112,18.2,1.12,-23.7,0.521
+"Vergleich: lineare RSI-Steigung (1d, nur Long)",ENR.DE,39.0,53.8,0.969,37.8,2.0,-10.3,4.028
+"Vergleich: lineare RSI-Steigung (1d, nur Long)",EOAN.DE,161.0,45.3,0.34,54.8,1.41,-19.1,0.624
+"Vergleich: lineare RSI-Steigung (1d, nur Long)",EQIX,155.0,46.5,0.355,55.0,1.37,-21.8,0.87
+"Vergleich: lineare RSI-Steigung (1d, nur Long)",EQT,152.0,41.4,0.026,4.0,1.02,-43.3,0.293
+"Vergleich: lineare RSI-Steigung (1d, nur Long)",EW,163.0,41.7,0.059,9.6,1.06,-31.3,0.33
+"Vergleich: lineare RSI-Steigung (1d, nur Long)",EXC,155.0,42.6,0.005,0.7,1.0,-59.0,-0.169
+"Vergleich: lineare RSI-Steigung (1d, nur Long)",FICO,151.0,47.0,0.521,78.7,1.58,-20.4,1.665
+"Vergleich: lineare RSI-Steigung (1d, nur Long)",FISV,153.0,51.0,0.272,41.6,1.29,-34.8,0.619
+"Vergleich: lineare RSI-Steigung (1d, nur Long)",FITB,156.0,46.2,0.344,53.7,1.41,-23.7,1.65
+"Vergleich: lineare RSI-Steigung (1d, nur Long)",FIX,150.0,48.0,0.564,84.6,1.64,-24.5,2.038
+"Vergleich: lineare RSI-Steigung (1d, nur Long)",FME.DE,158.0,44.9,0.131,20.6,1.13,-21.0,0.529
+"Vergleich: lineare RSI-Steigung (1d, nur Long)",FOXA,56.0,44.6,0.193,10.8,1.18,-11.9,0.838
+"Vergleich: lineare RSI-Steigung (1d, nur Long)",FRE.DE,154.0,44.8,0.281,43.2,1.27,-44.4,0.718
+"Vergleich: lineare RSI-Steigung (1d, nur Long)",FTV,72.0,45.8,0.137,9.9,1.12,-27.6,0.508
+"Vergleich: lineare RSI-Steigung (1d, nur Long)",G1A.DE,159.0,48.4,0.368,58.6,1.4,-19.7,1.198
+"Vergleich: lineare RSI-Steigung (1d, nur Long)",G24.DE,79.0,41.8,0.225,17.8,1.23,-15.9,0.635
+"Vergleich: lineare RSI-Steigung (1d, nur Long)",GD,163.0,46.6,0.322,52.5,1.42,-15.0,0.778
+"Vergleich: lineare RSI-Steigung (1d, nur Long)",GL,168.0,48.2,0.377,63.3,1.57,-13.6,0.581
+"Vergleich: lineare RSI-Steigung (1d, nur Long)",GOOG,157.0,47.8,0.602,94.5,1.56,-24.2,1.24
+"Vergleich: lineare RSI-Steigung (1d, nur Long)",GOOGL,157.0,47.1,0.639,100.3,1.6,-21.4,1.261
+"Vergleich: lineare RSI-Steigung (1d, nur Long)",HEI.DE,157.0,43.3,0.238,37.4,1.24,-40.4,1.027
+"Vergleich: lineare RSI-Steigung (1d, nur Long)",HEN3.DE,143.0,46.9,0.571,81.6,1.66,-26.9,1.096
+"Vergleich: lineare RSI-Steigung (1d, nur Long)",HNR1.DE,160.0,41.2,0.123,19.6,1.12,-21.8,0.175
+"Vergleich: lineare RSI-Steigung (1d, nur Long)",HPE,77.0,44.2,0.819,63.0,1.89,-11.2,2.955
+"Vergleich: lineare RSI-Steigung (1d, nur Long)",IBKR,143.0,45.5,0.545,77.9,1.67,-20.9,0.98
+"Vergleich: lineare RSI-Steigung (1d, nur Long)",IBM,148.0,46.6,0.501,74.1,1.55,-21.7,0.715
+"Vergleich: lineare RSI-Steigung (1d, nur Long)",ICE,148.0,49.3,0.682,100.9,1.85,-23.4,1.148
+"Vergleich: lineare RSI-Steigung (1d, nur Long)",IEX,163.0,47.9,0.339,55.3,1.38,-28.4,0.77
+"Vergleich: lineare RSI-Steigung (1d, nur Long)",IFF,155.0,43.9,0.036,5.6,1.03,-24.8,0.121
+"Vergleich: lineare RSI-Steigung (1d, nur Long)",IFX.DE,159.0,43.4,0.394,62.7,1.37,-26.9,2.399
+"Vergleich: lineare RSI-Steigung (1d, nur Long)",IR,71.0,39.4,0.134,9.5,1.13,-14.9,0.74
+"Vergleich: lineare RSI-Steigung (1d, nur Long)",IRM,158.0,46.2,0.138,21.8,1.15,-25.0,0.313
+"Vergleich: lineare RSI-Steigung (1d, nur Long)",ITW,145.0,44.1,0.385,55.8,1.4,-18.2,0.931
+"Vergleich: lineare RSI-Steigung (1d, nur Long)",JBHT,153.0,43.1,0.296,45.2,1.32,-21.1,0.627
+"Vergleich: lineare RSI-Steigung (1d, nur Long)",JNJ,147.0,44.9,0.595,87.5,1.64,-12.9,0.952
+"Vergleich: lineare RSI-Steigung (1d, nur Long)",JPM,159.0,45.9,0.335,53.3,1.36,-26.4,0.425
+"Vergleich: lineare RSI-Steigung (1d, nur Long)",KEYS,85.0,48.2,0.52,44.2,1.47,-28.6,1.486
+"Vergleich: lineare RSI-Steigung (1d, nur Long)",KLAC,154.0,43.5,0.496,76.4,1.52,-20.4,1.48
+"Vergleich: lineare RSI-Steigung (1d, nur Long)",KMI,109.0,42.2,-0.042,-4.6,0.96,-42.8,0.273
+"Vergleich: lineare RSI-Steigung (1d, nur Long)",KO,156.0,42.9,0.315,49.1,1.35,-28.4,0.42
+"Vergleich: lineare RSI-Steigung (1d, nur Long)",LEN,165.0,40.6,-0.12,-19.8,0.88,-34.8,-0.737
+"Vergleich: lineare RSI-Steigung (1d, nur Long)",LIN,155.0,47.1,0.253,39.1,1.3,-22.5,0.689
+"Vergleich: lineare RSI-Steigung (1d, nur Long)",LNT,156.0,56.4,0.66,102.9,2.08,-8.8,1.102
+"Vergleich: lineare RSI-Steigung (1d, nur Long)",LYV,150.0,50.0,0.437,65.5,1.45,-26.3,1.685
+"Vergleich: lineare RSI-Steigung (1d, nur Long)",MAA,161.0,45.3,0.214,34.4,1.26,-15.8,0.598
+"Vergleich: lineare RSI-Steigung (1d, nur Long)",MAR,149.0,44.3,0.455,67.8,1.44,-21.8,1.179
+"Vergleich: lineare RSI-Steigung (1d, nur Long)",MBG.DE,155.0,40.0,-0.01,-1.6,0.99,-44.2,0.183
+"Vergleich: lineare RSI-Steigung (1d, nur Long)",MCD,146.0,48.6,0.63,92.0,1.71,-10.7,1.158
+"Vergleich: lineare RSI-Steigung (1d, nur Long)",MDLZ,155.0,48.4,0.299,46.4,1.42,-19.4,0.487
+"Vergleich: lineare RSI-Steigung (1d, nur Long)",MDT,156.0,47.4,0.181,28.3,1.19,-22.0,0.476
+"Vergleich: lineare RSI-Steigung (1d, nur Long)",MGM,147.0,47.6,0.3,44.1,1.29,-25.4,2.02
+"Vergleich: lineare RSI-Steigung (1d, nur Long)",MMM,158.0,41.1,0.138,21.8,1.14,-32.7,0.371
+"Vergleich: lineare RSI-Steigung (1d, nur Long)",MO,153.0,43.8,0.393,60.1,1.38,-31.9,0.378
+"Vergleich: lineare RSI-Steigung (1d, nur Long)",MOS,151.0,41.1,0.027,4.1,1.02,-57.8,0.818
+"Vergleich: lineare RSI-Steigung (1d, nur Long)",MPWR,149.0,47.7,0.753,112.3,1.95,-17.4,2.862
+"Vergleich: lineare RSI-Steigung (1d, nur Long)",MRK.DE,164.0,43.3,0.368,60.3,1.37,-31.9,0.775
+"Vergleich: lineare RSI-Steigung (1d, nur Long)",MRVL,160.0,40.0,0.295,47.2,1.29,-28.6,1.04
+"Vergleich: lineare RSI-Steigung (1d, nur Long)",MSCI,136.0,50.0,0.697,94.8,1.89,-21.0,1.719
+"Vergleich: lineare RSI-Steigung (1d, nur Long)",MTB,156.0,47.4,0.132,20.6,1.15,-35.6,0.062
+"Vergleich: lineare RSI-Steigung (1d, nur Long)",MTD,142.0,52.1,0.911,129.4,2.26,-13.1,2.081
+"Vergleich: lineare RSI-Steigung (1d, nur Long)",MTX.DE,155.0,47.7,0.571,88.4,1.71,-18.0,1.549
+"Vergleich: lineare RSI-Steigung (1d, nur Long)",MUV2.DE,151.0,48.3,0.427,64.4,1.45,-18.2,0.909
+"Vergleich: lineare RSI-Steigung (1d, nur Long)",NKE,153.0,45.1,0.286,43.7,1.3,-27.8,0.536
+"Vergleich: lineare RSI-Steigung (1d, nur Long)",NUE,155.0,40.6,0.389,60.3,1.39,-29.7,1.534
+"Vergleich: lineare RSI-Steigung (1d, nur Long)",NVDA,159.0,49.1,1.008,160.2,2.15,-20.6,3.029
+"Vergleich: lineare RSI-Steigung (1d, nur Long)",NWS,85.0,40.0,0.154,13.1,1.13,-18.5,0.99
+"Vergleich: lineare RSI-Steigung (1d, nur Long)",NWSA,89.0,41.6,0.141,12.6,1.13,-20.0,0.942
+"Vergleich: lineare RSI-Steigung (1d, nur Long)",O,150.0,48.7,0.418,62.7,1.59,-13.9,0.949
+"Vergleich: lineare RSI-Steigung (1d, nur Long)",OXY,158.0,42.4,0.169,26.7,1.16,-33.3,0.787
+"Vergleich: lineare RSI-Steigung (1d, nur Long)",P,75.0,45.3,0.451,33.8,1.41,-14.1,1.453
+"Vergleich: lineare RSI-Steigung (1d, nur Long)",PAH3.DE,124.0,37.9,0.009,1.2,1.01,-41.4,0.08
+"Vergleich: lineare RSI-Steigung (1d, nur Long)",PCAR,157.0,42.7,0.261,41.0,1.3,-22.5,0.688
+"Vergleich: lineare RSI-Steigung (1d, nur Long)",PCG,154.0,44.2,0.05,7.6,1.05,-30.3,0.534
+"Vergleich: lineare RSI-Steigung (1d, nur Long)",PFE,160.0,41.2,0.124,19.9,1.12,-31.9,0.141
+"Vergleich: lineare RSI-Steigung (1d, nur Long)",PH,155.0,49.0,0.54,83.6,1.61,-20.4,1.702
+"Vergleich: lineare RSI-Steigung (1d, nur Long)",PLD,166.0,45.2,0.182,30.3,1.2,-17.7,0.583
+"Vergleich: lineare RSI-Steigung (1d, nur Long)",PODD,132.0,47.0,0.424,56.0,1.49,-14.7,2.382
+"Vergleich: lineare RSI-Steigung (1d, nur Long)",PPG,162.0,43.2,0.06,9.7,1.06,-49.0,0.498
+"Vergleich: lineare RSI-Steigung (1d, nur Long)",PSA,148.0,50.7,0.445,65.8,1.52,-20.6,0.58
+"Vergleich: lineare RSI-Steigung (1d, nur Long)",PSX,107.0,45.8,0.255,27.3,1.25,-21.3,1.185
+"Vergleich: lineare RSI-Steigung (1d, nur Long)",Q,9.0,11.1,-0.605,-5.4,0.48,-9.1,-2.932
+"Vergleich: lineare RSI-Steigung (1d, nur Long)",QCOM,154.0,44.2,0.342,52.7,1.34,-28.9,0.826
+"Vergleich: lineare RSI-Steigung (1d, nur Long)",QIA.DE,155.0,47.1,0.425,65.9,1.43,-33.5,0.974
+"Vergleich: lineare RSI-Steigung (1d, nur Long)",REG,157.0,44.6,0.096,15.0,1.1,-30.0,0.427
+"Vergleich: lineare RSI-Steigung (1d, nur Long)",REGN,158.0,44.9,0.643,101.6,1.69,-26.7,2.028
+"Vergleich: lineare RSI-Steigung (1d, nur Long)",RHM.DE,153.0,47.1,0.665,101.8,1.73,-12.8,1.792
+"Vergleich: lineare RSI-Steigung (1d, nur Long)",RL,151.0,48.3,0.431,65.1,1.45,-27.6,1.226
+"Vergleich: lineare RSI-Steigung (1d, nur Long)",ROL,156.0,40.4,0.352,54.9,1.4,-19.0,0.521
+"Vergleich: lineare RSI-Steigung (1d, nur Long)",ROST,157.0,47.8,0.487,76.5,1.57,-15.5,1.266
+"Vergleich: lineare RSI-Steigung (1d, nur Long)",RWE.DE,157.0,38.9,0.226,35.6,1.2,-33.8,0.445
+"Vergleich: lineare RSI-Steigung (1d, nur Long)",SAP.DE,152.0,40.8,0.217,33.0,1.19,-24.8,0.68
+"Vergleich: lineare RSI-Steigung (1d, nur Long)",SBAC,154.0,50.6,0.481,74.0,1.67,-17.3,1.126
+"Vergleich: lineare RSI-Steigung (1d, nur Long)",SHL.DE,51.0,41.2,0.322,16.4,1.3,-13.3,1.002
+"Vergleich: lineare RSI-Steigung (1d, nur Long)",SHW,156.0,50.6,0.796,124.1,1.96,-22.7,1.759
+"Vergleich: lineare RSI-Steigung (1d, nur Long)",SIE.DE,159.0,44.7,0.31,49.2,1.34,-29.2,0.855
+"Vergleich: lineare RSI-Steigung (1d, nur Long)",SLB,159.0,38.4,0.085,13.5,1.08,-27.3,0.493
+"Vergleich: lineare RSI-Steigung (1d, nur Long)",SNA,158.0,44.9,0.178,28.1,1.2,-21.1,0.646
+"Vergleich: lineare RSI-Steigung (1d, nur Long)",SO,146.0,50.0,0.461,67.3,1.55,-13.0,0.889
+"Vergleich: lineare RSI-Steigung (1d, nur Long)",STE,153.0,49.7,0.522,79.8,1.65,-13.2,0.979
+"Vergleich: lineare RSI-Steigung (1d, nur Long)",SY1.DE,139.0,45.3,0.423,58.8,1.53,-13.8,0.767
+"Vergleich: lineare RSI-Steigung (1d, nur Long)",SYK,161.0,44.1,0.074,11.9,1.08,-23.9,0.122
+"Vergleich: lineare RSI-Steigung (1d, nur Long)",T,166.0,37.3,-0.108,-17.9,0.9,-48.5,-0.102
+"Vergleich: lineare RSI-Steigung (1d, nur Long)",TEL,138.0,42.8,0.212,29.3,1.19,-16.2,0.983
+"Vergleich: lineare RSI-Steigung (1d, nur Long)",TER,148.0,51.4,0.674,99.8,1.73,-23.1,2.716
+"Vergleich: lineare RSI-Steigung (1d, nur Long)",TFC,144.0,48.6,0.388,55.9,1.47,-16.3,0.831
+"Vergleich: lineare RSI-Steigung (1d, nur Long)",TGT,147.0,46.3,0.379,55.8,1.35,-19.3,0.996
+"Vergleich: lineare RSI-Steigung (1d, nur Long)",TJX,168.0,48.2,0.532,89.4,1.82,-10.8,1.028
+"Vergleich: lineare RSI-Steigung (1d, nur Long)",TPR,155.0,42.6,0.217,33.7,1.21,-51.2,1.056
+"Vergleich: lineare RSI-Steigung (1d, nur Long)",TRMB,151.0,49.0,0.54,81.5,1.64,-10.5,1.666
+"Vergleich: lineare RSI-Steigung (1d, nur Long)",TRV,156.0,45.5,0.34,53.0,1.37,-13.3,0.736
+"Vergleich: lineare RSI-Steigung (1d, nur Long)",TSCO,153.0,43.8,0.05,7.7,1.05,-29.9,0.57
+"Vergleich: lineare RSI-Steigung (1d, nur Long)",TSLA,118.0,46.6,1.38,162.8,2.59,-20.0,5.698
+"Vergleich: lineare RSI-Steigung (1d, nur Long)",TSN,157.0,47.8,0.486,76.4,1.45,-18.0,0.832
+"Vergleich: lineare RSI-Steigung (1d, nur Long)",TWLO,74.0,33.8,0.215,15.9,1.16,-25.3,0.515
+"Vergleich: lineare RSI-Steigung (1d, nur Long)",TXT,152.0,39.5,0.253,38.4,1.23,-25.4,1.409
+"Vergleich: lineare RSI-Steigung (1d, nur Long)",UAL,137.0,46.7,0.447,61.2,1.41,-22.5,1.781
+"Vergleich: lineare RSI-Steigung (1d, nur Long)",UBER,55.0,34.5,0.022,1.2,1.02,-14.9,0.185
+"Vergleich: lineare RSI-Steigung (1d, nur Long)",UHS,150.0,42.0,0.256,38.5,1.22,-43.9,0.944
+"Vergleich: lineare RSI-Steigung (1d, nur Long)",UNP,158.0,41.8,0.22,34.8,1.23,-30.3,0.541
+"Vergleich: lineare RSI-Steigung (1d, nur Long)",URI,153.0,47.7,0.606,92.8,1.59,-41.0,2.781
+"Vergleich: lineare RSI-Steigung (1d, nur Long)",V,128.0,56.2,0.69,88.3,2.05,-12.4,1.575
+"Vergleich: lineare RSI-Steigung (1d, nur Long)",VNA.DE,94.0,44.7,0.19,17.9,1.21,-16.4,0.718
+"Vergleich: lineare RSI-Steigung (1d, nur Long)",VOW3.DE,151.0,43.7,0.838,126.6,1.9,-34.3,2.313
+"Vergleich: lineare RSI-Steigung (1d, nur Long)",VRSK,116.0,50.0,0.316,36.7,1.34,-15.0,0.87
+"Vergleich: lineare RSI-Steigung (1d, nur Long)",VRT,66.0,45.5,0.82,54.1,1.73,-22.5,3.188
+"Vergleich: lineare RSI-Steigung (1d, nur Long)",VST,79.0,45.6,0.412,32.5,1.34,-29.1,1.356
+"Vergleich: lineare RSI-Steigung (1d, nur Long)",WY,153.0,43.8,0.169,25.9,1.16,-24.4,0.686
+"Vergleich: lineare RSI-Steigung (1d, nur Long)",XOM,151.0,41.7,0.309,46.7,1.32,-31.4,0.813
+"Vergleich: lineare RSI-Steigung (1d, nur Long)",XYZ,65.0,52.3,1.225,79.6,2.48,-7.2,6.193
+"Vergleich: lineare RSI-Steigung (1d, nur Long)",ZAL.DE,87.0,47.1,0.506,44.0,1.52,-15.3,2.268
+"Vergleich: lineare RSI-Steigung (1d, nur Long)",ZBRA,155.0,43.9,0.434,67.3,1.43,-25.0,1.329
 Vergleich: normales Wochenende Fr→Mo (1d),AAPL,992.0,56.2,0.032,31.4,1.22,-20.9,0.076
 Vergleich: normales Wochenende Fr→Mo (1d),ADBE,992.0,48.1,-0.026,-26.1,0.81,-28.4,-0.069
 Vergleich: normales Wochenende Fr→Mo (1d),ADS.DE,967.0,50.9,-0.001,-0.5,1.0,-16.8,-0.014
@@ -20300,6 +21096,205 @@ Vergleich: nur Bollinger-Kreuz (1d),XOM,19.0,63.2,-1.483,-28.2,0.71,-56.2,-6.833
 Vergleich: nur Bollinger-Kreuz (1d),XYZ,7.0,57.1,-9.477,-66.3,0.27,-10.8,-19.659
 Vergleich: nur Bollinger-Kreuz (1d),ZAL.DE,11.0,72.7,1.974,21.7,1.78,-21.7,13.222
 Vergleich: nur Bollinger-Kreuz (1d),ZBRA,16.0,50.0,-3.429,-54.9,0.47,-63.2,-6.332
+Vergleich: nur Keltner-Ausbruch (1d),AAPL,55.0,43.6,0.843,46.4,2.81,-3.4,3.419
+Vergleich: nur Keltner-Ausbruch (1d),ADBE,72.0,37.5,0.526,37.9,1.97,-7.2,1.692
+Vergleich: nur Keltner-Ausbruch (1d),ADS.DE,53.0,49.1,0.827,43.9,3.26,-2.2,3.38
+Vergleich: nur Keltner-Ausbruch (1d),AEE,51.0,33.3,-0.133,-6.8,0.75,-9.2,-0.325
+Vergleich: nur Keltner-Ausbruch (1d),AFL,52.0,32.7,0.424,22.1,1.73,-8.1,1.499
+Vergleich: nur Keltner-Ausbruch (1d),AIR.DE,75.0,33.3,0.131,9.8,1.2,-13.1,0.621
+Vergleich: nur Keltner-Ausbruch (1d),AKAM,76.0,34.2,-0.147,-11.2,0.86,-38.4,0.552
+Vergleich: nur Keltner-Ausbruch (1d),ALGN,83.0,31.3,0.377,31.3,1.51,-15.0,0.965
+Vergleich: nur Keltner-Ausbruch (1d),ALV.DE,49.0,34.7,0.183,9.0,1.31,-8.3,0.778
+Vergleich: nur Keltner-Ausbruch (1d),AMD,74.0,35.1,0.021,1.6,1.02,-16.1,0.869
+Vergleich: nur Keltner-Ausbruch (1d),AME,70.0,31.4,0.066,4.6,1.1,-11.1,0.419
+Vergleich: nur Keltner-Ausbruch (1d),AMGN,61.0,31.1,0.2,12.2,1.35,-7.0,0.877
+Vergleich: nur Keltner-Ausbruch (1d),AMP,47.0,42.6,0.526,24.7,2.05,-10.2,2.063
+Vergleich: nur Keltner-Ausbruch (1d),ANET,43.0,27.9,-0.033,-1.4,0.96,-7.9,-0.21
+Vergleich: nur Keltner-Ausbruch (1d),APO,65.0,36.9,0.223,14.5,1.35,-8.2,0.656
+Vergleich: nur Keltner-Ausbruch (1d),ATO,52.0,34.6,0.058,3.0,1.11,-9.4,0.183
+Vergleich: nur Keltner-Ausbruch (1d),AVY,58.0,32.8,-0.193,-11.2,0.72,-13.2,-0.798
+Vergleich: nur Keltner-Ausbruch (1d),AWK,38.0,55.3,0.675,25.7,2.69,-4.0,2.574
+Vergleich: nur Keltner-Ausbruch (1d),AXON,76.0,35.5,0.102,7.7,1.12,-17.1,0.947
+Vergleich: nur Keltner-Ausbruch (1d),AZO,64.0,42.2,0.377,24.1,1.72,-9.4,1.525
+Vergleich: nur Keltner-Ausbruch (1d),BAC,57.0,31.6,-0.035,-2.0,0.95,-15.9,-0.357
+Vergleich: nur Keltner-Ausbruch (1d),BAS.DE,61.0,39.3,0.321,19.6,1.6,-10.3,1.246
+Vergleich: nur Keltner-Ausbruch (1d),BAYN.DE,63.0,33.3,-0.011,-0.7,0.98,-10.1,0.07
+Vergleich: nur Keltner-Ausbruch (1d),BE,34.0,55.9,7.189,244.4,10.39,-7.4,3.767
+Vergleich: nur Keltner-Ausbruch (1d),BEI.DE,54.0,37.0,0.322,17.4,1.63,-6.1,1.165
+Vergleich: nur Keltner-Ausbruch (1d),BF-B,59.0,32.2,0.085,5.0,1.14,-15.6,0.398
+Vergleich: nur Keltner-Ausbruch (1d),BIIB,68.0,30.9,0.154,10.5,1.22,-17.5,0.571
+Vergleich: nur Keltner-Ausbruch (1d),BLK,59.0,32.2,0.121,7.1,1.18,-10.8,0.9
+Vergleich: nur Keltner-Ausbruch (1d),BMW.DE,63.0,33.3,-0.0,-0.0,1.0,-9.0,-0.057
+Vergleich: nur Keltner-Ausbruch (1d),BNR.DE,41.0,43.9,0.18,7.4,1.36,-6.6,0.7
+Vergleich: nur Keltner-Ausbruch (1d),BNY,56.0,35.7,0.143,8.0,1.24,-14.5,0.988
+Vergleich: nur Keltner-Ausbruch (1d),BRO,49.0,40.8,0.476,23.3,1.79,-6.4,1.874
+Vergleich: nur Keltner-Ausbruch (1d),C,52.0,30.8,-0.145,-7.5,0.82,-20.3,-0.348
+Vergleich: nur Keltner-Ausbruch (1d),CBK.DE,72.0,31.9,0.43,30.9,1.74,-10.2,0.698
+Vergleich: nur Keltner-Ausbruch (1d),CCL,61.0,34.4,0.22,13.4,1.35,-14.7,0.593
+Vergleich: nur Keltner-Ausbruch (1d),CEG,13.0,61.5,1.735,22.6,5.99,-1.8,3.576
+Vergleich: nur Keltner-Ausbruch (1d),CF,89.0,40.4,0.526,46.8,1.88,-11.3,1.433
+Vergleich: nur Keltner-Ausbruch (1d),CFG,38.0,36.8,-0.11,-4.2,0.86,-16.6,0.409
+Vergleich: nur Keltner-Ausbruch (1d),CHD,61.0,34.4,0.163,10.0,1.31,-8.2,0.648
+Vergleich: nur Keltner-Ausbruch (1d),CINF,62.0,29.0,-0.85,-52.7,0.34,-58.7,-0.417
+Vergleich: nur Keltner-Ausbruch (1d),CMI,72.0,36.1,-1.108,-79.8,0.41,-99.3,0.705
+Vergleich: nur Keltner-Ausbruch (1d),CNC,84.0,28.6,-0.12,-10.1,0.83,-20.1,-0.399
+Vergleich: nur Keltner-Ausbruch (1d),COF,66.0,27.3,-0.027,-1.8,0.96,-9.6,-0.323
+Vergleich: nur Keltner-Ausbruch (1d),CON.DE,72.0,40.3,0.916,66.0,2.57,-8.9,1.408
+Vergleich: nur Keltner-Ausbruch (1d),COST,52.0,48.1,0.562,29.2,2.19,-5.0,2.419
+Vergleich: nur Keltner-Ausbruch (1d),CPAY,52.0,28.8,-0.0,-0.0,1.0,-13.3,0.021
+Vergleich: nur Keltner-Ausbruch (1d),CSX,66.0,33.3,0.271,17.9,1.47,-7.9,1.257
+Vergleich: nur Keltner-Ausbruch (1d),CTSH,70.0,34.3,0.02,1.4,1.03,-18.9,0.561
+Vergleich: nur Keltner-Ausbruch (1d),CVS,52.0,40.4,0.318,16.5,1.59,-7.8,1.116
+Vergleich: nur Keltner-Ausbruch (1d),DASH,23.0,52.2,0.914,21.0,2.89,-4.3,3.77
+Vergleich: nur Keltner-Ausbruch (1d),DB1.DE,58.0,36.2,0.042,2.4,1.05,-27.8,0.525
+Vergleich: nur Keltner-Ausbruch (1d),DBK.DE,55.0,36.4,0.572,31.5,2.1,-4.1,2.378
+Vergleich: nur Keltner-Ausbruch (1d),DD,56.0,37.5,0.356,19.9,1.65,-7.6,1.707
+Vergleich: nur Keltner-Ausbruch (1d),DDOG,18.0,33.3,-0.843,-15.2,0.46,-7.7,-0.552
+Vergleich: nur Keltner-Ausbruch (1d),DELL,34.0,44.1,0.618,21.0,1.93,-6.4,3.071
+Vergleich: nur Keltner-Ausbruch (1d),DGX,64.0,40.6,-0.062,-4.0,0.89,-8.2,-0.225
+Vergleich: nur Keltner-Ausbruch (1d),DHL.DE,62.0,30.6,0.132,8.2,1.18,-12.0,0.505
+Vergleich: nur Keltner-Ausbruch (1d),DHR,57.0,42.1,0.473,27.0,1.96,-8.8,2.0
+Vergleich: nur Keltner-Ausbruch (1d),DLTR,60.0,46.7,0.634,38.0,2.1,-6.7,1.954
+Vergleich: nur Keltner-Ausbruch (1d),DPZ,77.0,42.9,0.575,44.3,2.1,-7.1,2.275
+Vergleich: nur Keltner-Ausbruch (1d),DTE.DE,42.0,33.3,-0.014,-0.6,0.97,-9.0,0.044
+Vergleich: nur Keltner-Ausbruch (1d),DTG.DE,14.0,28.6,0.439,6.1,1.77,-5.4,0.693
+Vergleich: nur Keltner-Ausbruch (1d),DVA,64.0,29.7,-0.092,-5.9,0.88,-26.0,-0.117
+Vergleich: nur Keltner-Ausbruch (1d),DVN,78.0,25.6,-0.025,-1.9,0.97,-13.4,0.239
+Vergleich: nur Keltner-Ausbruch (1d),ED,43.0,34.9,0.096,4.1,1.22,-8.4,0.197
+Vergleich: nur Keltner-Ausbruch (1d),EL,55.0,34.5,0.087,4.8,1.13,-12.2,0.04
+Vergleich: nur Keltner-Ausbruch (1d),ELV,76.0,27.6,-0.07,-5.3,0.9,-14.2,-0.317
+Vergleich: nur Keltner-Ausbruch (1d),EMR,54.0,31.5,0.075,4.1,1.13,-10.2,0.103
+Vergleich: nur Keltner-Ausbruch (1d),ENR.DE,17.0,35.3,1.444,24.5,3.52,-2.5,3.369
+Vergleich: nur Keltner-Ausbruch (1d),EOAN.DE,56.0,28.6,0.067,3.7,1.12,-15.5,0.208
+Vergleich: nur Keltner-Ausbruch (1d),EQIX,71.0,40.8,0.237,16.8,1.43,-7.4,1.016
+Vergleich: nur Keltner-Ausbruch (1d),EQT,73.0,34.2,0.056,4.1,1.09,-14.7,0.416
+Vergleich: nur Keltner-Ausbruch (1d),EW,80.0,25.0,-0.067,-5.4,0.91,-18.7,-0.325
+Vergleich: nur Keltner-Ausbruch (1d),EXC,51.0,47.1,0.297,15.1,1.66,-10.0,0.977
+Vergleich: nur Keltner-Ausbruch (1d),FICO,77.0,36.4,0.093,7.2,1.13,-12.4,0.509
+Vergleich: nur Keltner-Ausbruch (1d),FISV,55.0,43.6,0.553,30.4,2.37,-6.7,2.132
+Vergleich: nur Keltner-Ausbruch (1d),FITB,54.0,35.2,0.294,15.9,1.54,-10.3,0.149
+Vergleich: nur Keltner-Ausbruch (1d),FIX,89.0,34.8,0.314,27.9,1.55,-24.0,1.46
+Vergleich: nur Keltner-Ausbruch (1d),FME.DE,56.0,28.6,0.059,3.3,1.09,-11.0,0.391
+Vergleich: nur Keltner-Ausbruch (1d),FOXA,25.0,20.0,-0.601,-15.0,0.25,-14.9,-2.515
+Vergleich: nur Keltner-Ausbruch (1d),FRE.DE,65.0,35.4,0.185,12.0,1.37,-11.1,0.703
+Vergleich: nur Keltner-Ausbruch (1d),FTV,29.0,31.0,-0.148,-4.3,0.77,-9.9,-0.39
+Vergleich: nur Keltner-Ausbruch (1d),G1A.DE,72.0,37.5,0.321,23.1,1.67,-9.0,1.303
+Vergleich: nur Keltner-Ausbruch (1d),G24.DE,44.0,29.5,-0.13,-5.7,0.8,-14.4,-0.466
+Vergleich: nur Keltner-Ausbruch (1d),GD,59.0,32.2,0.289,17.1,1.52,-10.2,0.485
+Vergleich: nur Keltner-Ausbruch (1d),GL,60.0,40.0,0.198,11.9,1.36,-10.3,0.55
+Vergleich: nur Keltner-Ausbruch (1d),GOOG,64.0,37.5,0.709,45.4,2.24,-4.0,2.781
+Vergleich: nur Keltner-Ausbruch (1d),GOOGL,59.0,39.0,0.673,39.7,2.21,-5.2,2.786
+Vergleich: nur Keltner-Ausbruch (1d),HEI.DE,71.0,36.6,0.452,32.1,1.84,-5.9,1.948
+Vergleich: nur Keltner-Ausbruch (1d),HEN3.DE,60.0,38.3,-0.039,-2.3,0.93,-23.3,0.031
+Vergleich: nur Keltner-Ausbruch (1d),HNR1.DE,79.0,29.1,-0.067,-5.3,0.87,-11.1,-0.327
+Vergleich: nur Keltner-Ausbruch (1d),HPE,35.0,37.1,0.145,5.1,1.24,-10.6,0.569
+Vergleich: nur Keltner-Ausbruch (1d),IBKR,62.0,32.3,-0.033,-2.1,0.95,-9.7,-0.102
+Vergleich: nur Keltner-Ausbruch (1d),IBM,56.0,30.4,-0.066,-3.7,0.9,-16.1,-0.147
+Vergleich: nur Keltner-Ausbruch (1d),ICE,67.0,29.9,-0.193,-12.9,0.73,-20.6,-0.569
+Vergleich: nur Keltner-Ausbruch (1d),IEX,61.0,37.7,0.103,6.3,1.19,-13.9,0.463
+Vergleich: nur Keltner-Ausbruch (1d),IFF,52.0,32.7,0.188,9.8,1.34,-8.1,0.739
+Vergleich: nur Keltner-Ausbruch (1d),IFX.DE,81.0,30.9,0.078,6.3,1.12,-10.6,0.145
+Vergleich: nur Keltner-Ausbruch (1d),IR,28.0,17.9,-0.337,-9.4,0.6,-17.1,-1.459
+Vergleich: nur Keltner-Ausbruch (1d),IRM,64.0,34.4,0.405,25.9,1.65,-19.3,1.523
+Vergleich: nur Keltner-Ausbruch (1d),ITW,53.0,41.5,0.189,10.0,1.33,-8.8,0.878
+Vergleich: nur Keltner-Ausbruch (1d),JBHT,82.0,31.7,0.095,7.8,1.17,-8.5,0.384
+Vergleich: nur Keltner-Ausbruch (1d),JNJ,41.0,43.9,0.157,6.4,1.37,-8.6,0.377
+Vergleich: nur Keltner-Ausbruch (1d),JPM,53.0,32.1,0.369,19.5,1.53,-11.9,1.23
+Vergleich: nur Keltner-Ausbruch (1d),KEYS,44.0,22.7,-0.245,-10.8,0.69,-19.4,-0.99
+Vergleich: nur Keltner-Ausbruch (1d),KLAC,74.0,33.8,0.256,19.0,1.4,-7.6,0.662
+Vergleich: nur Keltner-Ausbruch (1d),KMI,31.0,38.7,0.236,7.3,1.53,-4.3,0.992
+Vergleich: nur Keltner-Ausbruch (1d),KO,43.0,39.5,0.174,7.5,1.33,-12.0,0.702
+Vergleich: nur Keltner-Ausbruch (1d),LEN,77.0,37.7,0.094,7.2,1.15,-10.8,0.592
+Vergleich: nur Keltner-Ausbruch (1d),LIN,60.0,38.3,0.081,4.8,1.15,-6.7,0.357
+Vergleich: nur Keltner-Ausbruch (1d),LNT,53.0,37.7,0.119,6.3,1.25,-6.5,0.694
+Vergleich: nur Keltner-Ausbruch (1d),LYV,77.0,37.7,0.441,34.0,1.81,-5.6,1.522
+Vergleich: nur Keltner-Ausbruch (1d),MAA,63.0,31.7,-0.572,-36.1,0.52,-46.9,0.163
+Vergleich: nur Keltner-Ausbruch (1d),MAR,71.0,36.6,0.178,12.7,1.28,-9.3,0.962
+Vergleich: nur Keltner-Ausbruch (1d),MBG.DE,65.0,40.0,0.27,17.6,1.49,-7.5,1.037
+Vergleich: nur Keltner-Ausbruch (1d),MCD,53.0,41.5,0.277,14.7,1.56,-7.5,0.857
+Vergleich: nur Keltner-Ausbruch (1d),MDLZ,53.0,34.0,-0.254,-13.5,0.62,-13.8,-1.083
+Vergleich: nur Keltner-Ausbruch (1d),MDT,55.0,38.2,-0.012,-0.7,0.97,-12.0,-0.243
+Vergleich: nur Keltner-Ausbruch (1d),MGM,63.0,28.6,-0.092,-5.8,0.88,-18.0,-0.292
+Vergleich: nur Keltner-Ausbruch (1d),MMM,48.0,33.3,0.118,5.7,1.19,-17.5,0.637
+Vergleich: nur Keltner-Ausbruch (1d),MO,54.0,37.0,0.259,14.0,1.6,-4.9,0.947
+Vergleich: nur Keltner-Ausbruch (1d),MOS,67.0,37.3,0.079,5.3,1.13,-13.4,0.465
+Vergleich: nur Keltner-Ausbruch (1d),MPWR,95.0,36.8,0.198,18.8,1.35,-8.4,0.977
+Vergleich: nur Keltner-Ausbruch (1d),MRK.DE,56.0,46.4,0.478,26.8,2.0,-8.2,1.83
+Vergleich: nur Keltner-Ausbruch (1d),MRVL,80.0,37.5,0.713,57.0,2.21,-8.6,1.963
+Vergleich: nur Keltner-Ausbruch (1d),MSCI,65.0,36.9,0.047,3.0,1.07,-10.8,0.513
+Vergleich: nur Keltner-Ausbruch (1d),MTB,67.0,28.4,-0.156,-10.5,0.72,-12.7,-0.858
+Vergleich: nur Keltner-Ausbruch (1d),MTD,54.0,38.9,0.564,30.4,2.01,-7.3,2.276
+Vergleich: nur Keltner-Ausbruch (1d),MTX.DE,73.0,38.4,0.42,30.7,1.74,-10.6,0.967
+Vergleich: nur Keltner-Ausbruch (1d),MUV2.DE,62.0,45.2,0.218,13.5,1.45,-6.1,0.721
+Vergleich: nur Keltner-Ausbruch (1d),NKE,49.0,40.8,0.41,20.1,1.8,-7.0,1.823
+Vergleich: nur Keltner-Ausbruch (1d),NUE,63.0,34.9,0.035,2.2,1.05,-19.8,-0.029
+Vergleich: nur Keltner-Ausbruch (1d),NVDA,80.0,35.0,0.292,23.4,1.51,-10.4,0.497
+Vergleich: nur Keltner-Ausbruch (1d),NWS,32.0,21.9,-0.227,-7.3,0.59,-6.5,-0.897
+Vergleich: nur Keltner-Ausbruch (1d),NWSA,38.0,28.9,-0.119,-4.5,0.84,-10.8,-0.592
+Vergleich: nur Keltner-Ausbruch (1d),O,56.0,25.0,-0.014,-0.8,0.98,-13.2,-0.025
+Vergleich: nur Keltner-Ausbruch (1d),OXY,60.0,30.0,0.286,17.2,1.39,-14.8,0.527
+Vergleich: nur Keltner-Ausbruch (1d),P,40.0,30.0,-0.282,-11.3,0.69,-15.4,-0.254
+Vergleich: nur Keltner-Ausbruch (1d),PAH3.DE,49.0,22.4,-0.187,-9.2,0.72,-10.4,-0.786
+Vergleich: nur Keltner-Ausbruch (1d),PCAR,71.0,32.4,0.013,0.9,1.02,-12.4,0.123
+Vergleich: nur Keltner-Ausbruch (1d),PCG,53.0,34.0,-0.234,-12.4,0.68,-16.7,-0.943
+Vergleich: nur Keltner-Ausbruch (1d),PFE,42.0,40.5,0.205,8.6,1.39,-5.4,0.853
+Vergleich: nur Keltner-Ausbruch (1d),PH,63.0,27.0,0.238,15.0,1.41,-5.9,0.765
+Vergleich: nur Keltner-Ausbruch (1d),PLD,61.0,41.0,0.314,19.2,1.58,-10.0,1.118
+Vergleich: nur Keltner-Ausbruch (1d),PODD,83.0,33.7,0.16,13.3,1.23,-21.8,0.278
+Vergleich: nur Keltner-Ausbruch (1d),PPG,59.0,33.9,0.175,10.3,1.3,-8.6,0.5
+Vergleich: nur Keltner-Ausbruch (1d),PSA,67.0,38.8,0.057,3.8,1.1,-11.0,0.222
+Vergleich: nur Keltner-Ausbruch (1d),PSX,47.0,36.2,0.32,15.0,1.5,-7.4,1.102
+Vergleich: nur Keltner-Ausbruch (1d),Q,2.0,50.0,1.79,3.6,7.57,-0.5,6.961
+Vergleich: nur Keltner-Ausbruch (1d),QCOM,52.0,30.8,-0.008,-0.4,0.99,-8.0,0.564
+Vergleich: nur Keltner-Ausbruch (1d),QIA.DE,51.0,29.4,-0.019,-1.0,0.97,-13.7,-0.181
+Vergleich: nur Keltner-Ausbruch (1d),REG,47.0,42.6,0.246,11.5,1.53,-5.7,1.122
+Vergleich: nur Keltner-Ausbruch (1d),REGN,84.0,46.4,0.672,56.4,2.36,-7.0,2.818
+Vergleich: nur Keltner-Ausbruch (1d),RHM.DE,80.0,38.8,0.233,18.7,1.38,-12.9,1.09
+Vergleich: nur Keltner-Ausbruch (1d),RL,91.0,29.7,-0.027,-2.5,0.96,-24.4,0.04
+Vergleich: nur Keltner-Ausbruch (1d),ROL,72.0,31.9,-0.0,-0.0,1.0,-16.6,-0.2
+Vergleich: nur Keltner-Ausbruch (1d),ROST,69.0,39.1,0.368,25.4,1.68,-8.3,1.638
+Vergleich: nur Keltner-Ausbruch (1d),RWE.DE,60.0,40.0,0.646,38.8,2.49,-6.6,1.602
+Vergleich: nur Keltner-Ausbruch (1d),SAP.DE,53.0,45.3,0.525,27.8,2.09,-10.2,2.134
+Vergleich: nur Keltner-Ausbruch (1d),SBAC,62.0,38.7,0.502,31.1,1.88,-13.2,1.747
+Vergleich: nur Keltner-Ausbruch (1d),SHL.DE,25.0,36.0,0.109,2.7,1.16,-6.8,0.338
+Vergleich: nur Keltner-Ausbruch (1d),SHW,59.0,37.3,0.239,14.1,1.42,-6.4,1.038
+Vergleich: nur Keltner-Ausbruch (1d),SIE.DE,67.0,26.9,0.064,4.3,1.1,-10.8,0.364
+Vergleich: nur Keltner-Ausbruch (1d),SLB,55.0,38.2,0.308,16.9,1.57,-13.7,0.892
+Vergleich: nur Keltner-Ausbruch (1d),SNA,69.0,31.9,0.109,7.5,1.19,-9.7,0.217
+Vergleich: nur Keltner-Ausbruch (1d),SO,54.0,33.3,-0.108,-5.8,0.78,-7.0,-0.46
+Vergleich: nur Keltner-Ausbruch (1d),STE,75.0,25.3,-0.237,-17.8,0.65,-18.6,-1.058
+Vergleich: nur Keltner-Ausbruch (1d),SY1.DE,58.0,37.9,0.061,3.5,1.12,-6.4,0.15
+Vergleich: nur Keltner-Ausbruch (1d),SYK,66.0,27.3,0.08,5.3,1.12,-10.9,0.312
+Vergleich: nur Keltner-Ausbruch (1d),T,47.0,29.8,0.134,6.3,1.23,-10.1,0.513
+Vergleich: nur Keltner-Ausbruch (1d),TEL,57.0,33.3,0.481,27.4,1.93,-6.5,1.304
+Vergleich: nur Keltner-Ausbruch (1d),TER,79.0,31.6,0.126,10.0,1.19,-14.3,0.859
+Vergleich: nur Keltner-Ausbruch (1d),TFC,64.0,32.8,0.065,4.2,1.12,-9.2,0.091
+Vergleich: nur Keltner-Ausbruch (1d),TGT,59.0,35.6,0.234,13.8,1.36,-10.1,0.621
+Vergleich: nur Keltner-Ausbruch (1d),TJX,74.0,36.5,0.982,72.7,2.79,-10.9,0.758
+Vergleich: nur Keltner-Ausbruch (1d),TPR,61.0,42.6,0.48,29.3,1.8,-10.4,1.683
+Vergleich: nur Keltner-Ausbruch (1d),TRMB,64.0,35.9,0.451,28.9,1.68,-7.5,1.839
+Vergleich: nur Keltner-Ausbruch (1d),TRV,54.0,44.4,0.103,5.6,1.19,-5.7,0.36
+Vergleich: nur Keltner-Ausbruch (1d),TSCO,63.0,36.5,0.314,19.8,1.62,-4.5,1.506
+Vergleich: nur Keltner-Ausbruch (1d),TSLA,64.0,29.7,0.556,35.6,1.77,-16.5,-0.111
+Vergleich: nur Keltner-Ausbruch (1d),TSN,52.0,42.3,0.41,21.3,1.82,-7.3,1.999
+Vergleich: nur Keltner-Ausbruch (1d),TWLO,42.0,28.6,-0.571,-24.0,0.51,-17.4,-1.42
+Vergleich: nur Keltner-Ausbruch (1d),TXT,64.0,39.1,0.115,7.4,1.18,-10.3,0.689
+Vergleich: nur Keltner-Ausbruch (1d),UAL,72.0,29.2,-0.049,-3.5,0.93,-22.2,-0.002
+Vergleich: nur Keltner-Ausbruch (1d),UBER,23.0,26.1,-0.226,-5.2,0.66,-9.7,-0.401
+Vergleich: nur Keltner-Ausbruch (1d),UHS,64.0,34.4,0.228,14.6,1.41,-8.8,0.593
+Vergleich: nur Keltner-Ausbruch (1d),UNP,73.0,38.4,0.209,15.2,1.39,-7.7,0.712
+Vergleich: nur Keltner-Ausbruch (1d),URI,85.0,38.8,0.224,19.1,1.33,-11.9,0.83
+Vergleich: nur Keltner-Ausbruch (1d),V,55.0,41.8,0.434,23.8,1.85,-8.4,1.65
+Vergleich: nur Keltner-Ausbruch (1d),VNA.DE,31.0,35.5,0.238,7.4,1.5,-7.0,0.817
+Vergleich: nur Keltner-Ausbruch (1d),VOW3.DE,64.0,40.6,0.518,33.1,1.95,-5.4,1.692
+Vergleich: nur Keltner-Ausbruch (1d),VRSK,57.0,33.3,0.035,2.0,1.06,-9.2,0.093
+Vergleich: nur Keltner-Ausbruch (1d),VRT,34.0,44.1,1.025,34.9,2.75,-5.3,3.626
+Vergleich: nur Keltner-Ausbruch (1d),VST,33.0,36.4,-0.149,-4.9,0.81,-13.6,0.168
+Vergleich: nur Keltner-Ausbruch (1d),WY,58.0,29.3,-0.109,-6.3,0.83,-15.0,-0.286
+Vergleich: nur Keltner-Ausbruch (1d),XOM,49.0,28.6,-0.023,-1.1,0.96,-9.7,0.125
+Vergleich: nur Keltner-Ausbruch (1d),XYZ,45.0,33.3,0.113,5.1,1.15,-7.8,0.561
+Vergleich: nur Keltner-Ausbruch (1d),ZAL.DE,31.0,41.9,0.413,12.8,1.69,-8.6,1.621
+Vergleich: nur Keltner-Ausbruch (1d),ZBRA,65.0,35.4,0.165,10.7,1.23,-12.2,1.058
 Vergleich: nur Schluss über/unter Wolke (1d),AAPL,105.0,40.0,0.185,19.4,1.3,-8.1,0.604
 Vergleich: nur Schluss über/unter Wolke (1d),ADBE,94.0,45.7,0.382,35.9,1.7,-10.2,1.621
 Vergleich: nur Schluss über/unter Wolke (1d),ADS.DE,108.0,38.9,0.161,17.4,1.26,-12.2,0.008
@@ -20699,6 +21694,404 @@ Vergleich: nur Stochastik 20/80 + ATR (1d),XOM,677.0,56.3,-0.029,-19.6,0.93,-40.
 Vergleich: nur Stochastik 20/80 + ATR (1d),XYZ,327.0,53.2,-0.079,-25.9,0.84,-46.8,-0.214
 Vergleich: nur Stochastik 20/80 + ATR (1d),ZAL.DE,360.0,52.2,-0.075,-27.1,0.85,-39.2,-0.42
 Vergleich: nur Stochastik 20/80 + ATR (1d),ZBRA,629.0,55.6,-0.044,-27.5,0.91,-46.4,-0.122
+Vergleich: reines MACD-Nullkreuz (1d),AAPL,174.0,31.0,0.597,103.8,1.43,-34.8,1.822
+Vergleich: reines MACD-Nullkreuz (1d),ADBE,185.0,27.6,-0.001,-0.2,1.0,-46.2,-0.228
+Vergleich: reines MACD-Nullkreuz (1d),ADS.DE,206.0,29.1,-0.132,-27.3,0.89,-45.3,-0.578
+Vergleich: reines MACD-Nullkreuz (1d),AEE,208.0,27.9,-0.372,-77.3,0.68,-84.1,-0.781
+Vergleich: reines MACD-Nullkreuz (1d),AFL,179.0,30.2,-0.202,-36.1,0.85,-54.7,0.021
+Vergleich: reines MACD-Nullkreuz (1d),AIR.DE,211.0,26.5,-0.216,-45.6,0.83,-73.7,-1.103
+Vergleich: reines MACD-Nullkreuz (1d),AKAM,181.0,29.8,-0.04,-7.3,0.97,-65.1,-0.514
+Vergleich: reines MACD-Nullkreuz (1d),ALGN,148.0,31.8,0.825,122.1,1.58,-48.7,3.263
+Vergleich: reines MACD-Nullkreuz (1d),ALV.DE,212.0,26.9,-0.418,-88.6,0.68,-104.8,-0.774
+Vergleich: reines MACD-Nullkreuz (1d),AMD,181.0,34.3,0.808,146.3,1.69,-21.6,3.26
+Vergleich: reines MACD-Nullkreuz (1d),AME,187.0,28.3,-0.157,-29.3,0.87,-42.4,-0.37
+Vergleich: reines MACD-Nullkreuz (1d),AMGN,196.0,33.7,-0.043,-8.4,0.96,-56.2,-0.393
+Vergleich: reines MACD-Nullkreuz (1d),AMP,157.0,36.3,0.367,57.7,1.3,-36.8,1.347
+Vergleich: reines MACD-Nullkreuz (1d),ANET,106.0,28.3,-0.204,-21.6,0.86,-45.1,-1.215
+Vergleich: reines MACD-Nullkreuz (1d),APO,146.0,36.3,0.176,25.8,1.16,-15.0,0.504
+Vergleich: reines MACD-Nullkreuz (1d),ATO,219.0,26.0,-0.39,-85.5,0.68,-112.5,-0.778
+Vergleich: reines MACD-Nullkreuz (1d),AVY,206.0,26.2,-0.196,-40.3,0.85,-65.0,-0.417
+Vergleich: reines MACD-Nullkreuz (1d),AWK,175.0,26.9,-0.179,-31.4,0.84,-35.6,-0.571
+Vergleich: reines MACD-Nullkreuz (1d),AXON,180.0,31.1,0.322,58.0,1.22,-37.1,1.108
+Vergleich: reines MACD-Nullkreuz (1d),AZO,187.0,27.8,0.007,1.2,1.0,-47.9,-0.114
+Vergleich: reines MACD-Nullkreuz (1d),BAC,179.0,29.6,-0.031,-5.5,0.98,-48.6,0.365
+Vergleich: reines MACD-Nullkreuz (1d),BAS.DE,195.0,31.3,0.015,3.0,1.01,-46.1,-0.255
+Vergleich: reines MACD-Nullkreuz (1d),BAYN.DE,200.0,32.5,-0.125,-25.1,0.9,-58.1,-0.216
+Vergleich: reines MACD-Nullkreuz (1d),BE,66.0,40.9,1.332,87.9,2.24,-24.1,7.928
+Vergleich: reines MACD-Nullkreuz (1d),BEI.DE,205.0,28.3,-0.367,-75.2,0.72,-91.9,-0.924
+Vergleich: reines MACD-Nullkreuz (1d),BF-B,199.0,25.6,-0.336,-66.8,0.74,-83.9,-0.858
+Vergleich: reines MACD-Nullkreuz (1d),BIIB,196.0,29.6,-0.158,-30.9,0.9,-104.1,-1.131
+Vergleich: reines MACD-Nullkreuz (1d),BLK,187.0,29.9,0.357,66.8,1.32,-32.1,0.989
+Vergleich: reines MACD-Nullkreuz (1d),BMW.DE,213.0,31.0,-0.076,-16.3,0.93,-32.5,-0.282
+Vergleich: reines MACD-Nullkreuz (1d),BNR.DE,139.0,30.2,0.006,0.8,1.0,-53.3,0.13
+Vergleich: reines MACD-Nullkreuz (1d),BNY,189.0,28.6,-0.217,-41.1,0.83,-93.2,-0.955
+Vergleich: reines MACD-Nullkreuz (1d),BRO,186.0,28.5,0.177,32.8,1.15,-72.7,0.006
+Vergleich: reines MACD-Nullkreuz (1d),C,185.0,33.5,0.189,34.9,1.16,-63.0,0.661
+Vergleich: reines MACD-Nullkreuz (1d),CBK.DE,171.0,33.9,0.503,86.0,1.43,-33.7,1.992
+Vergleich: reines MACD-Nullkreuz (1d),CCL,212.0,26.9,-0.201,-42.6,0.84,-103.9,-0.594
+Vergleich: reines MACD-Nullkreuz (1d),CEG,41.0,29.3,0.641,26.3,1.48,-19.2,0.512
+Vergleich: reines MACD-Nullkreuz (1d),CF,180.0,28.9,0.217,39.0,1.18,-74.3,0.781
+Vergleich: reines MACD-Nullkreuz (1d),CFG,107.0,27.1,0.386,41.3,1.35,-29.9,0.596
+Vergleich: reines MACD-Nullkreuz (1d),CHD,210.0,27.1,-0.27,-56.7,0.79,-70.8,-0.421
+Vergleich: reines MACD-Nullkreuz (1d),CINF,174.0,29.3,-0.133,-23.2,0.89,-33.5,-0.179
+Vergleich: reines MACD-Nullkreuz (1d),CMI,181.0,29.8,0.274,49.6,1.22,-48.7,0.394
+Vergleich: reines MACD-Nullkreuz (1d),CNC,185.0,28.1,-0.036,-6.6,0.97,-47.0,-0.433
+Vergleich: reines MACD-Nullkreuz (1d),COF,209.0,27.3,-0.333,-69.6,0.76,-100.9,-0.696
+Vergleich: reines MACD-Nullkreuz (1d),CON.DE,210.0,30.0,0.077,16.3,1.07,-63.7,0.129
+Vergleich: reines MACD-Nullkreuz (1d),COST,192.0,30.2,0.076,14.6,1.07,-38.1,0.013
+Vergleich: reines MACD-Nullkreuz (1d),CPAY,141.0,26.2,-0.069,-9.7,0.95,-92.3,-0.384
+Vergleich: reines MACD-Nullkreuz (1d),CSX,191.0,25.1,-0.197,-37.7,0.86,-52.3,-0.493
+Vergleich: reines MACD-Nullkreuz (1d),CTSH,162.0,35.2,0.107,17.3,1.08,-32.7,0.15
+Vergleich: reines MACD-Nullkreuz (1d),CVS,214.0,30.8,-0.173,-37.0,0.87,-78.0,-0.548
+Vergleich: reines MACD-Nullkreuz (1d),DASH,42.0,35.7,0.472,19.8,1.39,-14.4,2.672
+Vergleich: reines MACD-Nullkreuz (1d),DB1.DE,202.0,27.2,-0.261,-52.7,0.81,-117.3,-0.266
+Vergleich: reines MACD-Nullkreuz (1d),DBK.DE,197.0,28.9,-0.047,-9.3,0.96,-77.0,-0.229
+Vergleich: reines MACD-Nullkreuz (1d),DD,198.0,31.3,-0.077,-15.3,0.94,-68.1,0.328
+Vergleich: reines MACD-Nullkreuz (1d),DDOG,60.0,26.7,0.436,26.2,1.37,-23.7,1.42
+Vergleich: reines MACD-Nullkreuz (1d),DELL,67.0,34.3,1.334,89.4,1.82,-37.7,4.835
+Vergleich: reines MACD-Nullkreuz (1d),DGX,188.0,35.1,0.054,10.2,1.05,-40.5,-0.049
+Vergleich: reines MACD-Nullkreuz (1d),DHL.DE,184.0,31.5,0.181,33.3,1.15,-37.9,0.367
+Vergleich: reines MACD-Nullkreuz (1d),DHR,184.0,27.2,-0.217,-39.9,0.83,-52.8,-0.354
+Vergleich: reines MACD-Nullkreuz (1d),DLTR,166.0,33.1,0.358,59.4,1.29,-28.1,0.621
+Vergleich: reines MACD-Nullkreuz (1d),DPZ,159.0,35.2,0.985,156.6,1.93,-26.3,2.39
+Vergleich: reines MACD-Nullkreuz (1d),DTE.DE,208.0,30.3,-0.354,-73.7,0.75,-89.0,-0.89
+Vergleich: reines MACD-Nullkreuz (1d),DTG.DE,43.0,37.2,0.139,6.0,1.12,-21.7,0.161
+Vergleich: reines MACD-Nullkreuz (1d),DVA,195.0,30.3,-0.241,-46.9,0.83,-60.5,-0.497
+Vergleich: reines MACD-Nullkreuz (1d),DVN,193.0,29.5,0.158,30.4,1.13,-69.6,0.441
+Vergleich: reines MACD-Nullkreuz (1d),ED,181.0,34.3,-0.061,-11.0,0.94,-45.8,-0.314
+Vergleich: reines MACD-Nullkreuz (1d),EL,182.0,33.5,-0.128,-23.3,0.91,-49.8,-0.185
+Vergleich: reines MACD-Nullkreuz (1d),ELV,207.0,27.1,-0.287,-59.5,0.78,-82.2,-0.632
+Vergleich: reines MACD-Nullkreuz (1d),EMR,199.0,32.2,-0.324,-64.5,0.75,-70.1,-0.497
+Vergleich: reines MACD-Nullkreuz (1d),ENR.DE,37.0,37.8,2.277,84.2,3.14,-12.2,8.938
+Vergleich: reines MACD-Nullkreuz (1d),EOAN.DE,174.0,33.9,0.359,62.5,1.35,-32.2,0.687
+Vergleich: reines MACD-Nullkreuz (1d),EQIX,191.0,28.8,-0.031,-5.8,0.97,-45.0,0.164
+Vergleich: reines MACD-Nullkreuz (1d),EQT,203.0,26.6,-0.144,-29.3,0.88,-42.1,-0.355
+Vergleich: reines MACD-Nullkreuz (1d),EW,176.0,26.7,-0.067,-11.7,0.96,-39.5,-0.392
+Vergleich: reines MACD-Nullkreuz (1d),EXC,202.0,28.2,-0.206,-41.7,0.82,-56.6,-0.553
+Vergleich: reines MACD-Nullkreuz (1d),FICO,167.0,33.5,0.58,96.8,1.48,-31.6,1.998
+Vergleich: reines MACD-Nullkreuz (1d),FISV,219.0,25.6,0.019,4.2,1.02,-63.9,-0.137
+Vergleich: reines MACD-Nullkreuz (1d),FITB,194.0,33.5,0.327,63.4,1.32,-28.9,1.596
+Vergleich: reines MACD-Nullkreuz (1d),FIX,175.0,30.9,0.557,97.4,1.47,-56.0,2.317
+Vergleich: reines MACD-Nullkreuz (1d),FME.DE,204.0,29.9,-0.272,-55.6,0.78,-104.1,-0.473
+Vergleich: reines MACD-Nullkreuz (1d),FOXA,63.0,30.2,0.407,25.6,1.37,-20.3,0.345
+Vergleich: reines MACD-Nullkreuz (1d),FRE.DE,199.0,31.7,0.087,17.2,1.07,-63.4,0.303
+Vergleich: reines MACD-Nullkreuz (1d),FTV,97.0,27.8,-0.178,-17.2,0.87,-43.0,-0.752
+Vergleich: reines MACD-Nullkreuz (1d),G1A.DE,191.0,36.6,0.152,29.0,1.13,-40.7,0.157
+Vergleich: reines MACD-Nullkreuz (1d),G24.DE,96.0,35.4,0.138,13.3,1.14,-33.0,0.402
+Vergleich: reines MACD-Nullkreuz (1d),GD,199.0,29.1,-0.08,-15.9,0.93,-46.3,0.125
+Vergleich: reines MACD-Nullkreuz (1d),GL,171.0,29.2,0.211,36.1,1.2,-45.2,0.549
+Vergleich: reines MACD-Nullkreuz (1d),GOOG,165.0,35.2,0.826,136.3,1.7,-34.8,1.648
+Vergleich: reines MACD-Nullkreuz (1d),GOOGL,169.0,35.5,0.77,130.1,1.66,-36.5,1.584
+Vergleich: reines MACD-Nullkreuz (1d),HEI.DE,186.0,32.3,0.563,104.6,1.48,-38.0,1.329
+Vergleich: reines MACD-Nullkreuz (1d),HEN3.DE,204.0,32.4,-0.032,-6.5,0.97,-51.1,0.106
+Vergleich: reines MACD-Nullkreuz (1d),HNR1.DE,192.0,32.3,-0.11,-21.1,0.9,-46.4,-0.446
+Vergleich: reines MACD-Nullkreuz (1d),HPE,84.0,33.3,0.597,50.1,1.51,-21.9,2.771
+Vergleich: reines MACD-Nullkreuz (1d),IBKR,172.0,25.0,0.164,28.2,1.13,-66.7,-0.072
+Vergleich: reines MACD-Nullkreuz (1d),IBM,190.0,29.5,-0.217,-41.3,0.85,-103.5,-0.658
+Vergleich: reines MACD-Nullkreuz (1d),ICE,190.0,28.4,-0.046,-8.7,0.96,-82.3,-0.05
+Vergleich: reines MACD-Nullkreuz (1d),IEX,203.0,28.6,-0.154,-31.2,0.88,-51.1,-0.496
+Vergleich: reines MACD-Nullkreuz (1d),IFF,189.0,29.6,-0.158,-29.8,0.88,-80.7,-0.704
+Vergleich: reines MACD-Nullkreuz (1d),IFX.DE,214.0,30.4,0.24,51.4,1.22,-47.6,2.213
+Vergleich: reines MACD-Nullkreuz (1d),IR,80.0,31.2,0.056,4.4,1.04,-28.1,0.164
+Vergleich: reines MACD-Nullkreuz (1d),IRM,182.0,35.7,0.251,45.7,1.2,-30.9,0.576
+Vergleich: reines MACD-Nullkreuz (1d),ITW,199.0,31.7,-0.185,-36.8,0.84,-57.5,-0.03
+Vergleich: reines MACD-Nullkreuz (1d),JBHT,198.0,29.8,-0.25,-49.6,0.79,-75.0,-0.579
+Vergleich: reines MACD-Nullkreuz (1d),JNJ,217.0,27.2,-0.146,-31.6,0.87,-78.5,-0.151
+Vergleich: reines MACD-Nullkreuz (1d),JPM,193.0,28.5,-0.131,-25.3,0.9,-43.1,-0.402
+Vergleich: reines MACD-Nullkreuz (1d),KEYS,105.0,30.5,-0.023,-2.4,0.99,-45.9,-0.148
+Vergleich: reines MACD-Nullkreuz (1d),KLAC,173.0,34.7,0.275,47.6,1.24,-35.9,0.998
+Vergleich: reines MACD-Nullkreuz (1d),KMI,151.0,26.5,-0.139,-21.0,0.88,-43.5,-0.423
+Vergleich: reines MACD-Nullkreuz (1d),KO,212.0,28.8,-0.414,-87.7,0.68,-110.9,-0.659
+Vergleich: reines MACD-Nullkreuz (1d),LEN,185.0,30.8,-0.016,-3.0,0.99,-33.5,-0.413
+Vergleich: reines MACD-Nullkreuz (1d),LIN,198.0,28.8,-0.363,-71.9,0.71,-89.1,-0.604
+Vergleich: reines MACD-Nullkreuz (1d),LNT,204.0,31.9,-0.21,-42.9,0.81,-90.5,-0.607
+Vergleich: reines MACD-Nullkreuz (1d),LYV,186.0,26.9,0.038,7.1,1.03,-77.3,0.17
+Vergleich: reines MACD-Nullkreuz (1d),MAA,189.0,29.6,-0.031,-5.8,0.97,-46.3,-0.194
+Vergleich: reines MACD-Nullkreuz (1d),MAR,210.0,27.1,0.017,3.5,1.01,-61.8,-0.448
+Vergleich: reines MACD-Nullkreuz (1d),MBG.DE,181.0,39.8,0.684,123.7,1.69,-18.5,1.541
+Vergleich: reines MACD-Nullkreuz (1d),MCD,184.0,30.4,0.036,6.7,1.03,-27.1,0.02
+Vergleich: reines MACD-Nullkreuz (1d),MDLZ,194.0,28.9,-0.419,-81.3,0.65,-97.2,-0.799
+Vergleich: reines MACD-Nullkreuz (1d),MDT,198.0,32.8,-0.054,-10.6,0.95,-38.2,-0.196
+Vergleich: reines MACD-Nullkreuz (1d),MGM,210.0,31.0,-0.253,-53.1,0.81,-106.5,-1.025
+Vergleich: reines MACD-Nullkreuz (1d),MMM,184.0,28.8,-0.011,-1.9,0.99,-68.2,-0.188
+Vergleich: reines MACD-Nullkreuz (1d),MO,206.0,30.1,0.111,22.8,1.1,-47.0,0.049
+Vergleich: reines MACD-Nullkreuz (1d),MOS,201.0,28.9,-0.003,-0.7,1.0,-60.6,-0.016
+Vergleich: reines MACD-Nullkreuz (1d),MPWR,185.0,35.1,0.065,12.0,1.06,-26.1,0.251
+Vergleich: reines MACD-Nullkreuz (1d),MRK.DE,172.0,36.0,0.092,15.9,1.08,-33.3,0.159
+Vergleich: reines MACD-Nullkreuz (1d),MRVL,169.0,34.9,0.446,75.5,1.35,-20.7,1.951
+Vergleich: reines MACD-Nullkreuz (1d),MSCI,154.0,28.6,0.22,33.8,1.17,-42.7,0.213
+Vergleich: reines MACD-Nullkreuz (1d),MTB,227.0,24.7,-0.243,-55.2,0.8,-115.5,-0.558
+Vergleich: reines MACD-Nullkreuz (1d),MTD,146.0,38.4,0.725,105.8,1.59,-31.1,1.9
+Vergleich: reines MACD-Nullkreuz (1d),MTX.DE,209.0,27.3,-0.139,-29.1,0.89,-63.5,-0.421
+Vergleich: reines MACD-Nullkreuz (1d),MUV2.DE,198.0,27.3,-0.22,-43.6,0.81,-60.1,-0.509
+Vergleich: reines MACD-Nullkreuz (1d),NKE,207.0,28.5,-0.27,-55.8,0.81,-72.0,-0.901
+Vergleich: reines MACD-Nullkreuz (1d),NUE,228.0,27.6,-0.233,-53.1,0.81,-101.6,-0.671
+Vergleich: reines MACD-Nullkreuz (1d),NVDA,195.0,30.8,0.815,158.8,1.61,-50.5,2.965
+Vergleich: reines MACD-Nullkreuz (1d),NWS,121.0,31.4,-0.047,-5.7,0.96,-25.9,0.186
+Vergleich: reines MACD-Nullkreuz (1d),NWSA,119.0,29.4,-0.204,-24.3,0.84,-32.6,0.01
+Vergleich: reines MACD-Nullkreuz (1d),O,202.0,32.7,-0.106,-21.4,0.9,-32.7,-0.228
+Vergleich: reines MACD-Nullkreuz (1d),OXY,199.0,29.1,-0.142,-28.2,0.89,-49.5,-0.392
+Vergleich: reines MACD-Nullkreuz (1d),P,86.0,40.7,0.685,58.9,1.56,-17.9,2.309
+Vergleich: reines MACD-Nullkreuz (1d),PAH3.DE,167.0,25.1,-0.012,-2.0,0.99,-45.4,-0.815
+Vergleich: reines MACD-Nullkreuz (1d),PCAR,216.0,25.5,-0.293,-63.2,0.76,-68.9,-0.8
+Vergleich: reines MACD-Nullkreuz (1d),PCG,204.0,29.9,-0.151,-30.7,0.87,-59.3,-0.132
+Vergleich: reines MACD-Nullkreuz (1d),PFE,188.0,30.9,-0.041,-7.8,0.96,-36.7,-0.319
+Vergleich: reines MACD-Nullkreuz (1d),PH,192.0,30.2,-0.066,-12.8,0.95,-54.3,0.119
+Vergleich: reines MACD-Nullkreuz (1d),PLD,205.0,27.8,-0.154,-31.6,0.86,-70.3,-0.182
+Vergleich: reines MACD-Nullkreuz (1d),PODD,152.0,36.2,0.353,53.7,1.34,-30.8,1.377
+Vergleich: reines MACD-Nullkreuz (1d),PPG,182.0,31.3,-0.088,-16.0,0.93,-35.0,-0.1
+Vergleich: reines MACD-Nullkreuz (1d),PSA,212.0,25.5,-0.302,-64.0,0.74,-86.8,-0.982
+Vergleich: reines MACD-Nullkreuz (1d),PSX,109.0,37.6,0.322,35.1,1.29,-36.6,0.621
+Vergleich: reines MACD-Nullkreuz (1d),Q,5.0,40.0,-0.858,-4.3,0.26,-5.8,-2.778
+Vergleich: reines MACD-Nullkreuz (1d),QCOM,183.0,32.8,0.203,37.2,1.17,-61.3,0.443
+Vergleich: reines MACD-Nullkreuz (1d),QIA.DE,201.0,30.3,-0.322,-64.6,0.75,-84.0,-0.817
+Vergleich: reines MACD-Nullkreuz (1d),REG,192.0,29.7,0.057,11.0,1.06,-48.6,-0.053
+Vergleich: reines MACD-Nullkreuz (1d),REGN,172.0,33.1,0.509,87.5,1.4,-34.5,1.23
+Vergleich: reines MACD-Nullkreuz (1d),RHM.DE,191.0,30.4,1.027,196.1,1.93,-24.1,2.747
+Vergleich: reines MACD-Nullkreuz (1d),RL,200.0,28.0,-0.161,-32.2,0.88,-97.1,-0.627
+Vergleich: reines MACD-Nullkreuz (1d),ROL,192.0,28.1,-0.322,-61.9,0.74,-81.9,-1.236
+Vergleich: reines MACD-Nullkreuz (1d),ROST,177.0,30.5,0.31,54.8,1.25,-55.6,0.635
+Vergleich: reines MACD-Nullkreuz (1d),RWE.DE,188.0,31.4,0.255,47.9,1.22,-40.3,0.275
+Vergleich: reines MACD-Nullkreuz (1d),SAP.DE,184.0,29.9,0.104,19.1,1.08,-54.4,0.408
+Vergleich: reines MACD-Nullkreuz (1d),SBAC,173.0,29.5,0.105,18.1,1.09,-30.5,0.092
+Vergleich: reines MACD-Nullkreuz (1d),SHL.DE,90.0,26.7,-0.648,-58.3,0.55,-70.0,-1.208
+Vergleich: reines MACD-Nullkreuz (1d),SHW,184.0,29.9,0.032,5.9,1.03,-33.6,0.03
+Vergleich: reines MACD-Nullkreuz (1d),SIE.DE,211.0,26.1,-0.134,-28.4,0.89,-57.7,-0.296
+Vergleich: reines MACD-Nullkreuz (1d),SLB,179.0,34.1,0.265,47.5,1.22,-57.9,0.304
+Vergleich: reines MACD-Nullkreuz (1d),SNA,183.0,29.0,-0.353,-64.5,0.75,-73.1,-0.874
+Vergleich: reines MACD-Nullkreuz (1d),SO,206.0,28.2,-0.148,-30.4,0.86,-54.4,-0.207
+Vergleich: reines MACD-Nullkreuz (1d),STE,176.0,28.4,-0.286,-50.4,0.78,-63.2,-0.564
+Vergleich: reines MACD-Nullkreuz (1d),SY1.DE,165.0,37.6,0.4,66.0,1.42,-17.2,0.611
+Vergleich: reines MACD-Nullkreuz (1d),SYK,207.0,21.7,-0.683,-141.4,0.56,-146.6,-1.199
+Vergleich: reines MACD-Nullkreuz (1d),T,188.0,34.6,-0.014,-2.7,0.99,-44.8,-0.193
+Vergleich: reines MACD-Nullkreuz (1d),TEL,168.0,31.5,-0.106,-17.7,0.92,-55.7,-0.115
+Vergleich: reines MACD-Nullkreuz (1d),TER,190.0,28.9,0.354,67.3,1.29,-72.1,1.473
+Vergleich: reines MACD-Nullkreuz (1d),TFC,199.0,30.7,-0.212,-42.2,0.83,-67.5,-0.581
+Vergleich: reines MACD-Nullkreuz (1d),TGT,180.0,32.2,0.103,18.5,1.09,-35.5,0.442
+Vergleich: reines MACD-Nullkreuz (1d),TJX,189.0,25.9,-0.119,-22.5,0.91,-51.1,-0.311
+Vergleich: reines MACD-Nullkreuz (1d),TPR,170.0,30.0,0.352,59.9,1.27,-48.7,1.666
+Vergleich: reines MACD-Nullkreuz (1d),TRMB,181.0,34.8,0.22,39.8,1.17,-35.2,0.598
+Vergleich: reines MACD-Nullkreuz (1d),TRV,210.0,24.8,-0.253,-53.1,0.8,-68.8,-0.663
+Vergleich: reines MACD-Nullkreuz (1d),TSCO,189.0,28.6,-0.123,-23.3,0.9,-57.7,-0.466
+Vergleich: reines MACD-Nullkreuz (1d),TSLA,135.0,34.1,1.351,182.4,2.25,-32.3,4.831
+Vergleich: reines MACD-Nullkreuz (1d),TSN,194.0,27.3,-0.012,-2.3,0.99,-58.9,-0.082
+Vergleich: reines MACD-Nullkreuz (1d),TWLO,73.0,37.0,0.893,65.2,1.66,-22.4,3.769
+Vergleich: reines MACD-Nullkreuz (1d),TXT,212.0,26.9,-0.294,-62.3,0.79,-98.2,-0.285
+Vergleich: reines MACD-Nullkreuz (1d),UAL,204.0,21.6,0.033,6.8,1.03,-74.6,-0.396
+Vergleich: reines MACD-Nullkreuz (1d),UBER,70.0,35.7,-0.151,-10.6,0.87,-24.9,-0.807
+Vergleich: reines MACD-Nullkreuz (1d),UHS,210.0,29.0,0.106,22.3,1.09,-58.2,0.097
+Vergleich: reines MACD-Nullkreuz (1d),UNP,203.0,27.1,-0.317,-64.3,0.75,-68.7,-0.767
+Vergleich: reines MACD-Nullkreuz (1d),URI,172.0,34.9,0.474,81.4,1.35,-24.8,2.506
+Vergleich: reines MACD-Nullkreuz (1d),V,148.0,29.7,0.033,4.8,1.03,-46.8,-0.363
+Vergleich: reines MACD-Nullkreuz (1d),VNA.DE,118.0,31.4,-0.204,-24.1,0.85,-68.8,-0.735
+Vergleich: reines MACD-Nullkreuz (1d),VOW3.DE,184.0,34.2,0.421,77.4,1.37,-42.5,0.747
+Vergleich: reines MACD-Nullkreuz (1d),VRSK,140.0,27.9,-0.13,-18.2,0.9,-44.3,-0.269
+Vergleich: reines MACD-Nullkreuz (1d),VRT,52.0,36.5,2.1,109.2,2.73,-15.6,8.458
+Vergleich: reines MACD-Nullkreuz (1d),VST,97.0,25.8,0.285,27.7,1.22,-43.7,0.137
+Vergleich: reines MACD-Nullkreuz (1d),WY,204.0,29.4,-0.216,-44.0,0.83,-67.3,-0.382
+Vergleich: reines MACD-Nullkreuz (1d),XOM,191.0,31.4,-0.008,-1.5,0.99,-60.7,-0.06
+Vergleich: reines MACD-Nullkreuz (1d),XYZ,90.0,40.0,0.629,56.6,1.56,-22.6,3.332
+Vergleich: reines MACD-Nullkreuz (1d),ZAL.DE,104.0,33.7,0.078,8.1,1.07,-32.8,0.585
+Vergleich: reines MACD-Nullkreuz (1d),ZBRA,173.0,35.3,0.152,26.3,1.1,-34.8,0.342
+"Vergleich: reines MACD-Nullkreuz (1d, nur Long)",AAPL,87.0,44.8,2.193,190.8,3.02,-11.6,5.956
+"Vergleich: reines MACD-Nullkreuz (1d, nur Long)",ADBE,92.0,33.7,0.736,67.7,1.6,-34.8,1.372
+"Vergleich: reines MACD-Nullkreuz (1d, nur Long)",ADS.DE,103.0,36.9,0.327,33.7,1.29,-27.6,0.646
+"Vergleich: reines MACD-Nullkreuz (1d, nur Long)",AEE,104.0,35.6,-0.073,-7.6,0.93,-29.4,-0.292
+"Vergleich: reines MACD-Nullkreuz (1d, nur Long)",AFL,89.0,39.3,0.407,36.3,1.33,-26.0,1.466
+"Vergleich: reines MACD-Nullkreuz (1d, nur Long)",AIR.DE,106.0,34.9,0.336,35.6,1.31,-27.1,0.365
+"Vergleich: reines MACD-Nullkreuz (1d, nur Long)",AKAM,91.0,36.3,0.703,64.0,1.46,-28.0,1.636
+"Vergleich: reines MACD-Nullkreuz (1d, nur Long)",ALGN,74.0,36.5,1.975,146.1,2.51,-12.5,7.676
+"Vergleich: reines MACD-Nullkreuz (1d, nur Long)",ALV.DE,106.0,32.1,0.116,12.3,1.1,-26.4,0.181
+"Vergleich: reines MACD-Nullkreuz (1d, nur Long)",AMD,90.0,35.6,1.606,144.6,2.39,-17.5,7.203
+"Vergleich: reines MACD-Nullkreuz (1d, nur Long)",AME,93.0,38.7,0.701,65.2,1.74,-14.8,1.519
+"Vergleich: reines MACD-Nullkreuz (1d, nur Long)",AMGN,98.0,40.8,0.573,56.2,1.55,-20.5,0.858
+"Vergleich: reines MACD-Nullkreuz (1d, nur Long)",AMP,78.0,44.9,1.171,91.4,2.22,-11.1,3.665
+"Vergleich: reines MACD-Nullkreuz (1d, nur Long)",ANET,53.0,41.5,1.051,55.7,1.85,-23.1,3.12
+"Vergleich: reines MACD-Nullkreuz (1d, nur Long)",APO,73.0,43.8,0.654,47.7,1.68,-14.0,2.294
+"Vergleich: reines MACD-Nullkreuz (1d, nur Long)",ATO,109.0,33.0,0.175,19.0,1.15,-38.3,0.192
+"Vergleich: reines MACD-Nullkreuz (1d, nur Long)",AVY,103.0,29.1,0.225,23.1,1.18,-29.6,0.482
+"Vergleich: reines MACD-Nullkreuz (1d, nur Long)",AWK,88.0,35.2,0.553,48.7,1.59,-15.6,0.745
+"Vergleich: reines MACD-Nullkreuz (1d, nur Long)",AXON,90.0,34.4,1.429,128.7,2.02,-21.2,4.476
+"Vergleich: reines MACD-Nullkreuz (1d, nur Long)",AZO,93.0,41.9,1.026,95.4,1.98,-13.3,2.216
+"Vergleich: reines MACD-Nullkreuz (1d, nur Long)",BAC,89.0,33.7,0.344,30.6,1.29,-20.5,1.305
+"Vergleich: reines MACD-Nullkreuz (1d, nur Long)",BAS.DE,97.0,35.1,0.25,24.3,1.24,-31.4,0.401
+"Vergleich: reines MACD-Nullkreuz (1d, nur Long)",BAYN.DE,100.0,37.0,0.154,15.4,1.14,-28.9,0.508
+"Vergleich: reines MACD-Nullkreuz (1d, nur Long)",BE,33.0,39.4,2.73,90.1,3.62,-15.3,18.181
+"Vergleich: reines MACD-Nullkreuz (1d, nur Long)",BEI.DE,102.0,32.4,-0.008,-0.8,0.99,-32.3,-0.23
+"Vergleich: reines MACD-Nullkreuz (1d, nur Long)",BF-B,99.0,31.3,0.151,15.0,1.12,-33.6,-0.156
+"Vergleich: reines MACD-Nullkreuz (1d, nur Long)",BIIB,98.0,33.7,0.475,46.6,1.33,-51.9,0.365
+"Vergleich: reines MACD-Nullkreuz (1d, nur Long)",BLK,93.0,36.6,1.176,109.4,2.16,-12.7,2.951
+"Vergleich: reines MACD-Nullkreuz (1d, nur Long)",BMW.DE,106.0,34.0,0.126,13.3,1.11,-23.0,0.324
+"Vergleich: reines MACD-Nullkreuz (1d, nur Long)",BNR.DE,69.0,33.3,0.35,24.1,1.27,-33.9,1.227
+"Vergleich: reines MACD-Nullkreuz (1d, nur Long)",BNY,94.0,34.0,0.281,26.4,1.25,-35.3,0.094
+"Vergleich: reines MACD-Nullkreuz (1d, nur Long)",BRO,93.0,33.3,0.929,86.4,1.81,-30.7,1.309
+"Vergleich: reines MACD-Nullkreuz (1d, nur Long)",C,92.0,35.9,0.331,30.4,1.3,-28.9,0.886
+"Vergleich: reines MACD-Nullkreuz (1d, nur Long)",CBK.DE,85.0,35.3,0.71,60.3,1.62,-15.3,2.567
+"Vergleich: reines MACD-Nullkreuz (1d, nur Long)",CCL,106.0,24.5,-0.133,-14.1,0.9,-54.6,-0.217
+"Vergleich: reines MACD-Nullkreuz (1d, nur Long)",CEG,20.0,35.0,2.311,46.2,2.78,-13.3,5.433
+"Vergleich: reines MACD-Nullkreuz (1d, nur Long)",CF,90.0,35.6,1.101,99.1,2.02,-27.1,4.121
+"Vergleich: reines MACD-Nullkreuz (1d, nur Long)",CFG,53.0,30.2,0.683,36.2,1.74,-20.9,2.167
+"Vergleich: reines MACD-Nullkreuz (1d, nur Long)",CHD,105.0,34.3,0.518,54.4,1.43,-20.1,0.967
+"Vergleich: reines MACD-Nullkreuz (1d, nur Long)",CINF,87.0,34.5,0.407,35.4,1.35,-17.6,0.935
+"Vergleich: reines MACD-Nullkreuz (1d, nur Long)",CMI,90.0,37.8,1.08,97.2,2.03,-14.3,2.933
+"Vergleich: reines MACD-Nullkreuz (1d, nur Long)",CNC,92.0,34.8,0.619,56.9,1.54,-27.4,1.373
+"Vergleich: reines MACD-Nullkreuz (1d, nur Long)",COF,104.0,30.8,-0.051,-5.3,0.96,-39.0,0.386
+"Vergleich: reines MACD-Nullkreuz (1d, nur Long)",CON.DE,105.0,39.0,0.305,32.0,1.31,-41.4,1.274
+"Vergleich: reines MACD-Nullkreuz (1d, nur Long)",COST,96.0,39.6,1.139,109.4,2.21,-11.0,1.832
+"Vergleich: reines MACD-Nullkreuz (1d, nur Long)",CPAY,71.0,32.4,0.903,64.1,1.76,-33.6,2.104
+"Vergleich: reines MACD-Nullkreuz (1d, nur Long)",CSX,95.0,30.5,0.662,62.9,1.56,-19.2,1.712
+"Vergleich: reines MACD-Nullkreuz (1d, nur Long)",CTSH,81.0,43.2,0.639,51.8,1.5,-18.5,1.989
+"Vergleich: reines MACD-Nullkreuz (1d, nur Long)",CVS,107.0,38.3,0.24,25.7,1.19,-45.6,0.302
+"Vergleich: reines MACD-Nullkreuz (1d, nur Long)",DASH,21.0,38.1,1.086,22.8,1.97,-11.2,4.657
+"Vergleich: reines MACD-Nullkreuz (1d, nur Long)",DB1.DE,101.0,34.7,0.376,38.0,1.28,-36.2,1.009
+"Vergleich: reines MACD-Nullkreuz (1d, nur Long)",DBK.DE,98.0,28.6,-0.013,-1.3,0.99,-53.1,0.178
+"Vergleich: reines MACD-Nullkreuz (1d, nur Long)",DD,99.0,34.3,0.215,21.3,1.18,-26.0,1.298
+"Vergleich: reines MACD-Nullkreuz (1d, nur Long)",DDOG,30.0,30.0,1.36,40.8,2.13,-13.4,5.915
+"Vergleich: reines MACD-Nullkreuz (1d, nur Long)",DELL,33.0,39.4,3.753,123.8,3.15,-17.5,12.438
+"Vergleich: reines MACD-Nullkreuz (1d, nur Long)",DGX,94.0,46.8,0.43,40.4,1.49,-10.3,1.074
+"Vergleich: reines MACD-Nullkreuz (1d, nur Long)",DHL.DE,92.0,35.9,0.572,52.7,1.51,-22.8,1.372
+"Vergleich: reines MACD-Nullkreuz (1d, nur Long)",DHR,92.0,35.9,0.55,50.6,1.5,-25.3,1.263
+"Vergleich: reines MACD-Nullkreuz (1d, nur Long)",DLTR,83.0,38.6,1.106,91.8,1.98,-13.8,2.85
+"Vergleich: reines MACD-Nullkreuz (1d, nur Long)",DPZ,80.0,45.0,2.172,173.8,3.47,-16.6,5.269
+"Vergleich: reines MACD-Nullkreuz (1d, nur Long)",DTE.DE,104.0,30.8,-0.117,-12.2,0.91,-37.0,-0.435
+"Vergleich: reines MACD-Nullkreuz (1d, nur Long)",DTG.DE,22.0,45.5,0.766,16.8,1.82,-7.8,1.702
+"Vergleich: reines MACD-Nullkreuz (1d, nur Long)",DVA,97.0,37.1,0.297,28.8,1.22,-37.0,0.882
+"Vergleich: reines MACD-Nullkreuz (1d, nur Long)",DVN,96.0,30.2,0.339,32.5,1.26,-40.1,1.475
+"Vergleich: reines MACD-Nullkreuz (1d, nur Long)",ED,91.0,39.6,0.355,32.3,1.35,-17.1,0.336
+"Vergleich: reines MACD-Nullkreuz (1d, nur Long)",EL,91.0,40.7,0.632,57.5,1.48,-33.0,1.286
+"Vergleich: reines MACD-Nullkreuz (1d, nur Long)",ELV,103.0,35.0,0.199,20.5,1.18,-21.3,0.585
+"Vergleich: reines MACD-Nullkreuz (1d, nur Long)",EMR,99.0,42.4,0.03,3.0,1.03,-25.1,0.516
+"Vergleich: reines MACD-Nullkreuz (1d, nur Long)",ENR.DE,18.0,38.9,3.642,65.6,4.26,-12.6,16.569
+"Vergleich: reines MACD-Nullkreuz (1d, nur Long)",EOAN.DE,87.0,37.9,0.555,48.3,1.55,-31.5,0.985
+"Vergleich: reines MACD-Nullkreuz (1d, nur Long)",EQIX,95.0,36.8,0.686,65.2,1.63,-14.0,2.333
+"Vergleich: reines MACD-Nullkreuz (1d, nur Long)",EQT,101.0,32.7,0.155,15.6,1.14,-26.0,0.942
+"Vergleich: reines MACD-Nullkreuz (1d, nur Long)",EW,88.0,36.4,0.918,80.8,1.69,-19.4,2.007
+"Vergleich: reines MACD-Nullkreuz (1d, nur Long)",EXC,101.0,30.7,-0.025,-2.5,0.98,-41.9,-0.19
+"Vergleich: reines MACD-Nullkreuz (1d, nur Long)",FICO,83.0,42.2,1.528,126.8,2.52,-13.4,4.749
+"Vergleich: reines MACD-Nullkreuz (1d, nur Long)",FISV,109.0,33.0,0.704,76.7,1.73,-27.0,0.989
+"Vergleich: reines MACD-Nullkreuz (1d, nur Long)",FITB,97.0,36.1,0.517,50.1,1.51,-17.5,2.732
+"Vergleich: reines MACD-Nullkreuz (1d, nur Long)",FIX,87.0,37.9,1.851,161.0,2.73,-25.1,7.19
+"Vergleich: reines MACD-Nullkreuz (1d, nur Long)",FME.DE,102.0,33.3,-0.029,-2.9,0.98,-33.2,0.119
+"Vergleich: reines MACD-Nullkreuz (1d, nur Long)",FOXA,32.0,34.4,0.972,31.1,1.98,-7.7,1.945
+"Vergleich: reines MACD-Nullkreuz (1d, nur Long)",FRE.DE,100.0,40.0,0.683,68.3,1.63,-24.7,1.539
+"Vergleich: reines MACD-Nullkreuz (1d, nur Long)",FTV,49.0,34.7,0.212,10.4,1.18,-22.6,0.186
+"Vergleich: reines MACD-Nullkreuz (1d, nur Long)",G1A.DE,96.0,44.8,0.626,60.1,1.69,-17.9,1.659
+"Vergleich: reines MACD-Nullkreuz (1d, nur Long)",G24.DE,48.0,52.1,0.678,32.5,1.82,-16.1,1.854
+"Vergleich: reines MACD-Nullkreuz (1d, nur Long)",GD,100.0,41.0,0.595,59.5,1.66,-15.8,1.327
+"Vergleich: reines MACD-Nullkreuz (1d, nur Long)",GL,85.0,40.0,0.933,79.3,2.1,-17.3,1.904
+"Vergleich: reines MACD-Nullkreuz (1d, nur Long)",GOOG,82.0,47.6,2.279,186.9,3.69,-15.0,4.747
+"Vergleich: reines MACD-Nullkreuz (1d, nur Long)",GOOGL,84.0,47.6,2.184,183.4,3.56,-16.3,4.62
+"Vergleich: reines MACD-Nullkreuz (1d, nur Long)",HEI.DE,93.0,34.4,1.118,104.0,2.01,-14.1,2.927
+"Vergleich: reines MACD-Nullkreuz (1d, nur Long)",HEN3.DE,102.0,34.3,0.444,45.3,1.41,-36.3,1.007
+"Vergleich: reines MACD-Nullkreuz (1d, nur Long)",HNR1.DE,96.0,38.5,0.57,54.7,1.61,-18.7,1.001
+"Vergleich: reines MACD-Nullkreuz (1d, nur Long)",HPE,42.0,40.5,1.531,64.3,2.38,-11.6,6.223
+"Vergleich: reines MACD-Nullkreuz (1d, nur Long)",IBKR,86.0,29.1,1.155,99.4,1.92,-32.6,2.024
+"Vergleich: reines MACD-Nullkreuz (1d, nur Long)",IBM,95.0,34.7,0.048,4.5,1.03,-59.4,0.166
+"Vergleich: reines MACD-Nullkreuz (1d, nur Long)",ICE,95.0,37.9,0.783,74.3,1.91,-11.1,1.952
+"Vergleich: reines MACD-Nullkreuz (1d, nur Long)",IEX,101.0,37.6,0.481,48.6,1.48,-23.6,0.842
+"Vergleich: reines MACD-Nullkreuz (1d, nur Long)",IFF,94.0,30.9,0.187,17.6,1.13,-53.1,-0.042
+"Vergleich: reines MACD-Nullkreuz (1d, nur Long)",IFX.DE,107.0,37.4,0.857,91.7,1.82,-17.3,5.144
+"Vergleich: reines MACD-Nullkreuz (1d, nur Long)",IR,40.0,40.0,0.726,29.1,1.64,-16.7,2.348
+"Vergleich: reines MACD-Nullkreuz (1d, nur Long)",IRM,91.0,41.8,0.822,74.8,1.69,-16.3,1.948
+"Vergleich: reines MACD-Nullkreuz (1d, nur Long)",ITW,100.0,41.0,0.355,35.5,1.36,-12.8,1.06
+"Vergleich: reines MACD-Nullkreuz (1d, nur Long)",JBHT,99.0,38.4,0.267,26.4,1.25,-16.4,0.936
+"Vergleich: reines MACD-Nullkreuz (1d, nur Long)",JNJ,108.0,32.4,0.417,45.0,1.39,-20.5,0.585
+"Vergleich: reines MACD-Nullkreuz (1d, nur Long)",JPM,96.0,35.4,0.526,50.5,1.46,-17.8,1.015
+"Vergleich: reines MACD-Nullkreuz (1d, nur Long)",KEYS,52.0,42.3,1.04,54.1,1.85,-20.0,2.497
+"Vergleich: reines MACD-Nullkreuz (1d, nur Long)",KLAC,86.0,43.0,1.177,101.2,2.16,-13.2,3.652
+"Vergleich: reines MACD-Nullkreuz (1d, nur Long)",KMI,76.0,27.6,0.016,1.2,1.01,-35.4,-0.07
+"Vergleich: reines MACD-Nullkreuz (1d, nur Long)",KO,106.0,35.8,0.158,16.7,1.14,-35.5,0.142
+"Vergleich: reines MACD-Nullkreuz (1d, nur Long)",LEN,92.0,35.9,0.173,16.0,1.16,-23.0,0.534
+"Vergleich: reines MACD-Nullkreuz (1d, nur Long)",LIN,99.0,40.4,0.299,29.6,1.3,-25.4,0.8
+"Vergleich: reines MACD-Nullkreuz (1d, nur Long)",LNT,102.0,42.2,0.394,40.1,1.41,-21.7,0.31
+"Vergleich: reines MACD-Nullkreuz (1d, nur Long)",LYV,93.0,34.4,0.858,79.8,1.77,-29.0,2.315
+"Vergleich: reines MACD-Nullkreuz (1d, nur Long)",MAA,94.0,33.0,0.38,35.7,1.37,-16.7,0.611
+"Vergleich: reines MACD-Nullkreuz (1d, nur Long)",MAR,105.0,32.4,0.782,82.2,1.7,-23.3,1.259
+"Vergleich: reines MACD-Nullkreuz (1d, nur Long)",MBG.DE,90.0,41.1,0.909,81.8,1.88,-13.6,2.245
+"Vergleich: reines MACD-Nullkreuz (1d, nur Long)",MCD,92.0,39.1,0.794,73.0,1.77,-14.6,1.391
+"Vergleich: reines MACD-Nullkreuz (1d, nur Long)",MDLZ,97.0,34.0,-0.172,-16.7,0.85,-28.4,-0.326
+"Vergleich: reines MACD-Nullkreuz (1d, nur Long)",MDT,99.0,42.4,0.208,20.6,1.21,-20.2,0.322
+"Vergleich: reines MACD-Nullkreuz (1d, nur Long)",MGM,105.0,35.2,-0.024,-2.5,0.98,-40.5,-0.003
+"Vergleich: reines MACD-Nullkreuz (1d, nur Long)",MMM,92.0,31.5,0.458,42.2,1.4,-48.2,0.622
+"Vergleich: reines MACD-Nullkreuz (1d, nur Long)",MO,103.0,39.8,0.472,48.6,1.45,-22.9,0.541
+"Vergleich: reines MACD-Nullkreuz (1d, nur Long)",MOS,101.0,28.7,0.078,7.8,1.06,-40.6,1.259
+"Vergleich: reines MACD-Nullkreuz (1d, nur Long)",MPWR,93.0,46.2,0.99,92.1,2.13,-12.6,3.987
+"Vergleich: reines MACD-Nullkreuz (1d, nur Long)",MRK.DE,86.0,41.9,0.647,55.6,1.58,-24.8,1.462
+"Vergleich: reines MACD-Nullkreuz (1d, nur Long)",MRVL,84.0,38.1,1.097,92.2,1.93,-21.5,4.868
+"Vergleich: reines MACD-Nullkreuz (1d, nur Long)",MSCI,77.0,41.6,1.343,103.4,2.24,-18.8,2.863
+"Vergleich: reines MACD-Nullkreuz (1d, nur Long)",MTB,113.0,28.3,0.004,0.5,1.0,-41.9,0.075
+"Vergleich: reines MACD-Nullkreuz (1d, nur Long)",MTD,73.0,50.7,2.0,146.0,2.95,-14.3,5.052
+"Vergleich: reines MACD-Nullkreuz (1d, nur Long)",MTX.DE,105.0,35.2,0.502,52.7,1.46,-12.2,1.265
+"Vergleich: reines MACD-Nullkreuz (1d, nur Long)",MUV2.DE,99.0,31.3,0.354,35.1,1.33,-19.7,0.617
+"Vergleich: reines MACD-Nullkreuz (1d, nur Long)",NKE,103.0,31.1,0.203,20.9,1.15,-47.2,-0.03
+"Vergleich: reines MACD-Nullkreuz (1d, nur Long)",NUE,114.0,31.6,0.159,18.1,1.15,-46.0,0.843
+"Vergleich: reines MACD-Nullkreuz (1d, nur Long)",NVDA,97.0,40.2,2.306,223.7,3.07,-17.6,8.631
+"Vergleich: reines MACD-Nullkreuz (1d, nur Long)",NWS,60.0,38.3,0.211,12.7,1.19,-16.4,1.038
+"Vergleich: reines MACD-Nullkreuz (1d, nur Long)",NWSA,59.0,33.9,0.005,0.3,1.0,-19.3,0.872
+"Vergleich: reines MACD-Nullkreuz (1d, nur Long)",O,101.0,34.7,0.198,20.0,1.21,-16.4,0.402
+"Vergleich: reines MACD-Nullkreuz (1d, nur Long)",OXY,99.0,31.3,0.028,2.8,1.02,-27.7,0.553
+"Vergleich: reines MACD-Nullkreuz (1d, nur Long)",P,43.0,48.8,1.549,66.6,2.36,-8.7,5.862
+"Vergleich: reines MACD-Nullkreuz (1d, nur Long)",PAH3.DE,83.0,21.7,0.074,6.2,1.06,-41.0,-0.342
+"Vergleich: reines MACD-Nullkreuz (1d, nur Long)",PCAR,108.0,31.5,0.044,4.8,1.04,-18.1,0.213
+"Vergleich: reines MACD-Nullkreuz (1d, nur Long)",PCG,102.0,34.3,-0.082,-8.3,0.93,-29.3,-0.072
+"Vergleich: reines MACD-Nullkreuz (1d, nur Long)",PFE,94.0,33.0,0.184,17.3,1.15,-29.8,-0.085
+"Vergleich: reines MACD-Nullkreuz (1d, nur Long)",PH,96.0,38.5,0.636,61.0,1.62,-14.6,2.049
+"Vergleich: reines MACD-Nullkreuz (1d, nur Long)",PLD,102.0,31.4,0.343,34.9,1.31,-16.7,0.752
+"Vergleich: reines MACD-Nullkreuz (1d, nur Long)",PODD,76.0,48.7,1.048,79.7,2.31,-9.8,3.841
+"Vergleich: reines MACD-Nullkreuz (1d, nur Long)",PPG,91.0,35.2,0.236,21.5,1.2,-27.6,0.929
+"Vergleich: reines MACD-Nullkreuz (1d, nur Long)",PSA,106.0,34.0,0.267,28.4,1.26,-22.2,0.076
+"Vergleich: reines MACD-Nullkreuz (1d, nur Long)",PSX,54.0,48.1,0.823,44.4,1.86,-11.2,2.318
+"Vergleich: reines MACD-Nullkreuz (1d, nur Long)",Q,2.0,0.0,-2.468,-4.9,0.0,-1.4,-9.866
+"Vergleich: reines MACD-Nullkreuz (1d, nur Long)",QCOM,91.0,34.1,0.654,59.5,1.57,-25.4,1.702
+"Vergleich: reines MACD-Nullkreuz (1d, nur Long)",QIA.DE,101.0,36.6,0.081,8.2,1.07,-29.6,0.173
+"Vergleich: reines MACD-Nullkreuz (1d, nur Long)",REG,96.0,30.2,0.329,31.6,1.33,-22.0,0.378
+"Vergleich: reines MACD-Nullkreuz (1d, nur Long)",REGN,86.0,43.0,1.607,138.2,2.51,-15.1,5.231
+"Vergleich: reines MACD-Nullkreuz (1d, nur Long)",RHM.DE,95.0,35.8,2.224,211.3,3.16,-20.4,5.771
+"Vergleich: reines MACD-Nullkreuz (1d, nur Long)",RL,100.0,33.0,0.366,36.6,1.28,-47.6,1.18
+"Vergleich: reines MACD-Nullkreuz (1d, nur Long)",ROL,96.0,38.5,0.526,50.5,1.54,-18.0,0.494
+"Vergleich: reines MACD-Nullkreuz (1d, nur Long)",ROST,88.0,36.4,1.268,111.6,2.22,-22.1,3.103
+"Vergleich: reines MACD-Nullkreuz (1d, nur Long)",RWE.DE,94.0,37.2,0.493,46.3,1.43,-25.8,0.898
+"Vergleich: reines MACD-Nullkreuz (1d, nur Long)",SAP.DE,92.0,37.0,0.763,70.2,1.69,-14.0,1.685
+"Vergleich: reines MACD-Nullkreuz (1d, nur Long)",SBAC,86.0,34.9,0.905,77.8,1.93,-11.8,2.404
+"Vergleich: reines MACD-Nullkreuz (1d, nur Long)",SHL.DE,45.0,26.7,-0.465,-20.9,0.66,-41.2,-0.867
+"Vergleich: reines MACD-Nullkreuz (1d, nur Long)",SHW,92.0,37.0,0.931,85.6,1.87,-17.0,2.169
+"Vergleich: reines MACD-Nullkreuz (1d, nur Long)",SIE.DE,105.0,31.4,0.256,26.9,1.22,-20.2,0.766
+"Vergleich: reines MACD-Nullkreuz (1d, nur Long)",SLB,89.0,38.2,0.438,39.0,1.36,-32.9,1.235
+"Vergleich: reines MACD-Nullkreuz (1d, nur Long)",SNA,91.0,40.7,0.426,38.8,1.39,-24.8,0.701
+"Vergleich: reines MACD-Nullkreuz (1d, nur Long)",SO,103.0,34.0,0.226,23.3,1.22,-15.8,0.393
+"Vergleich: reines MACD-Nullkreuz (1d, nur Long)",STE,88.0,37.5,0.496,43.6,1.47,-15.6,1.041
+"Vergleich: reines MACD-Nullkreuz (1d, nur Long)",SY1.DE,83.0,44.6,0.955,79.2,2.11,-11.7,1.872
+"Vergleich: reines MACD-Nullkreuz (1d, nur Long)",SYK,103.0,32.0,-0.13,-13.4,0.91,-32.7,-0.042
+"Vergleich: reines MACD-Nullkreuz (1d, nur Long)",T,94.0,36.2,0.208,19.5,1.2,-24.0,0.054
+"Vergleich: reines MACD-Nullkreuz (1d, nur Long)",TEL,84.0,40.5,0.451,37.9,1.41,-18.1,1.447
+"Vergleich: reines MACD-Nullkreuz (1d, nur Long)",TER,95.0,32.6,1.15,109.2,2.08,-31.4,4.516
+"Vergleich: reines MACD-Nullkreuz (1d, nur Long)",TFC,99.0,34.3,-0.089,-8.8,0.92,-23.9,-0.19
+"Vergleich: reines MACD-Nullkreuz (1d, nur Long)",TGT,90.0,35.6,0.475,42.8,1.43,-16.8,1.568
+"Vergleich: reines MACD-Nullkreuz (1d, nur Long)",TJX,94.0,34.0,0.78,73.3,1.76,-17.8,1.725
+"Vergleich: reines MACD-Nullkreuz (1d, nur Long)",TPR,85.0,30.6,0.817,69.4,1.58,-36.8,3.966
+"Vergleich: reines MACD-Nullkreuz (1d, nur Long)",TRMB,90.0,40.0,0.797,71.7,1.7,-21.3,2.293
+"Vergleich: reines MACD-Nullkreuz (1d, nur Long)",TRV,105.0,33.3,0.416,43.7,1.38,-17.0,0.616
+"Vergleich: reines MACD-Nullkreuz (1d, nur Long)",TSCO,94.0,38.3,0.517,48.6,1.5,-16.7,1.683
+"Vergleich: reines MACD-Nullkreuz (1d, nur Long)",TSLA,67.0,35.8,3.211,215.1,4.36,-16.5,12.263
+"Vergleich: reines MACD-Nullkreuz (1d, nur Long)",TSN,97.0,35.1,0.415,40.2,1.3,-22.1,1.118
+"Vergleich: reines MACD-Nullkreuz (1d, nur Long)",TWLO,36.0,41.7,2.089,75.2,2.59,-17.2,8.709
+"Vergleich: reines MACD-Nullkreuz (1d, nur Long)",TXT,106.0,34.0,0.139,14.8,1.11,-29.9,0.892
+"Vergleich: reines MACD-Nullkreuz (1d, nur Long)",UAL,102.0,22.5,0.49,50.0,1.4,-39.1,2.143
+"Vergleich: reines MACD-Nullkreuz (1d, nur Long)",UBER,35.0,37.1,0.234,8.2,1.2,-12.4,0.741
+"Vergleich: reines MACD-Nullkreuz (1d, nur Long)",UHS,105.0,36.2,0.6,63.0,1.53,-27.1,1.512
+"Vergleich: reines MACD-Nullkreuz (1d, nur Long)",UNP,101.0,39.6,0.479,48.4,1.49,-18.4,0.928
+"Vergleich: reines MACD-Nullkreuz (1d, nur Long)",URI,86.0,39.5,1.4,120.4,2.14,-22.2,6.571
+"Vergleich: reines MACD-Nullkreuz (1d, nur Long)",V,74.0,44.6,1.28,94.7,2.27,-13.9,2.036
+"Vergleich: reines MACD-Nullkreuz (1d, nur Long)",VNA.DE,59.0,35.6,0.155,9.2,1.11,-43.2,-0.081
+"Vergleich: reines MACD-Nullkreuz (1d, nur Long)",VOW3.DE,92.0,34.8,0.972,89.4,1.86,-35.0,2.043
+"Vergleich: reines MACD-Nullkreuz (1d, nur Long)",VRSK,70.0,35.7,0.656,46.0,1.62,-17.7,1.442
+"Vergleich: reines MACD-Nullkreuz (1d, nur Long)",VRT,26.0,50.0,4.618,120.1,6.35,-10.1,18.156
+"Vergleich: reines MACD-Nullkreuz (1d, nur Long)",VST,48.0,29.2,1.432,68.7,2.18,-17.2,3.57
+"Vergleich: reines MACD-Nullkreuz (1d, nur Long)",WY,102.0,31.4,-0.249,-25.4,0.81,-45.5,-0.427
+"Vergleich: reines MACD-Nullkreuz (1d, nur Long)",XOM,95.0,33.7,0.289,27.5,1.26,-29.4,0.815
+"Vergleich: reines MACD-Nullkreuz (1d, nur Long)",XYZ,45.0,46.7,1.573,70.8,2.66,-10.6,7.401
+"Vergleich: reines MACD-Nullkreuz (1d, nur Long)",ZAL.DE,52.0,38.5,0.351,18.2,1.3,-16.5,1.787
+"Vergleich: reines MACD-Nullkreuz (1d, nur Long)",ZBRA,86.0,45.3,0.775,66.6,1.57,-20.9,2.106
 Vergleich: roter Tag > SMA200 (1d),AAPL,910.0,68.0,0.123,111.6,1.38,-12.0,0.25
 Vergleich: roter Tag > SMA200 (1d),ADBE,812.0,68.6,0.096,78.2,1.32,-27.0,0.223
 Vergleich: roter Tag > SMA200 (1d),ADS.DE,774.0,65.6,0.088,68.4,1.28,-14.5,0.203
@@ -21494,6 +22887,204 @@ Wochen-Ausbruch + MACD-Ausstieg (1w),XOM,33.0,30.3,0.025,0.8,1.04,-6.6,0.559
 Wochen-Ausbruch + MACD-Ausstieg (1w),XYZ,4.0,50.0,4.058,16.2,9.1,-2.0,35.032
 Wochen-Ausbruch + MACD-Ausstieg (1w),ZAL.DE,12.0,0.0,-0.945,-11.3,0.0,-10.3,-6.355
 Wochen-Ausbruch + MACD-Ausstieg (1w),ZBRA,34.0,32.4,0.248,8.4,1.42,-10.4,2.24
+WunderTrading Keltner + DMI (1d),AAPL,20.0,45.0,1.574,31.5,5.42,-2.1,5.953
+WunderTrading Keltner + DMI (1d),ADBE,29.0,31.0,0.478,13.9,1.85,-4.5,1.802
+WunderTrading Keltner + DMI (1d),ADS.DE,33.0,39.4,0.845,27.9,3.22,-3.3,3.543
+WunderTrading Keltner + DMI (1d),AEE,26.0,30.8,-0.172,-4.5,0.71,-4.5,-0.534
+WunderTrading Keltner + DMI (1d),AFL,20.0,35.0,0.75,15.0,2.54,-2.3,3.297
+WunderTrading Keltner + DMI (1d),AIR.DE,36.0,30.6,0.296,10.6,1.35,-16.6,1.259
+WunderTrading Keltner + DMI (1d),AKAM,28.0,21.4,-1.104,-30.9,0.41,-36.8,-0.186
+WunderTrading Keltner + DMI (1d),ALGN,39.0,30.8,0.32,12.5,1.27,-17.8,1.306
+WunderTrading Keltner + DMI (1d),ALV.DE,27.0,18.5,-0.151,-4.1,0.77,-11.3,-0.512
+WunderTrading Keltner + DMI (1d),AMD,47.0,25.5,-0.025,-1.2,0.97,-12.1,0.905
+WunderTrading Keltner + DMI (1d),AME,32.0,25.0,-0.139,-4.5,0.8,-11.1,-0.409
+WunderTrading Keltner + DMI (1d),AMGN,32.0,25.0,0.165,5.3,1.31,-5.5,0.691
+WunderTrading Keltner + DMI (1d),AMP,21.0,33.3,0.552,11.6,1.85,-7.1,1.862
+WunderTrading Keltner + DMI (1d),ANET,18.0,33.3,0.289,5.2,1.45,-5.4,0.877
+WunderTrading Keltner + DMI (1d),APO,22.0,36.4,0.086,1.9,1.11,-7.4,0.617
+WunderTrading Keltner + DMI (1d),ATO,26.0,30.8,0.174,4.5,1.3,-7.9,0.346
+WunderTrading Keltner + DMI (1d),AVY,30.0,33.3,0.006,0.2,1.01,-7.7,0.014
+WunderTrading Keltner + DMI (1d),AWK,19.0,42.1,0.804,15.3,2.58,-4.4,3.031
+WunderTrading Keltner + DMI (1d),AXON,32.0,37.5,0.43,13.8,1.67,-7.0,1.532
+WunderTrading Keltner + DMI (1d),AZO,26.0,26.9,0.299,7.8,1.52,-7.4,1.282
+WunderTrading Keltner + DMI (1d),BAC,26.0,30.8,0.153,4.0,1.17,-9.8,0.383
+WunderTrading Keltner + DMI (1d),BAS.DE,25.0,16.0,-0.549,-13.7,0.27,-13.7,-1.922
+WunderTrading Keltner + DMI (1d),BAYN.DE,29.0,27.6,0.151,4.4,1.23,-5.8,0.878
+WunderTrading Keltner + DMI (1d),BE,12.0,41.7,1.413,17.0,3.4,-2.6,7.464
+WunderTrading Keltner + DMI (1d),BEI.DE,20.0,25.0,0.182,3.6,1.24,-8.6,0.595
+WunderTrading Keltner + DMI (1d),BF-B,34.0,29.4,-0.034,-1.2,0.95,-11.7,-0.089
+WunderTrading Keltner + DMI (1d),BIIB,33.0,27.3,-0.034,-1.1,0.95,-15.0,-0.204
+WunderTrading Keltner + DMI (1d),BLK,28.0,32.1,0.406,11.4,1.56,-7.0,1.501
+WunderTrading Keltner + DMI (1d),BMW.DE,26.0,34.6,-0.072,-1.9,0.88,-7.8,-0.24
+WunderTrading Keltner + DMI (1d),BNR.DE,16.0,25.0,-0.101,-1.6,0.85,-7.2,-0.274
+WunderTrading Keltner + DMI (1d),BNY,23.0,17.4,-0.452,-10.4,0.57,-17.5,-0.665
+WunderTrading Keltner + DMI (1d),BRO,21.0,42.9,1.291,27.1,3.77,-3.0,4.431
+WunderTrading Keltner + DMI (1d),C,23.0,26.1,-0.47,-10.8,0.54,-17.4,-1.478
+WunderTrading Keltner + DMI (1d),CBK.DE,38.0,18.4,0.066,2.5,1.1,-18.7,-1.069
+WunderTrading Keltner + DMI (1d),CCL,39.0,30.8,0.288,11.2,1.52,-11.2,0.737
+WunderTrading Keltner + DMI (1d),CEG,3.0,66.7,1.649,4.9,37.29,-0.1,5.683
+WunderTrading Keltner + DMI (1d),CF,32.0,37.5,0.469,15.0,1.93,-7.4,1.985
+WunderTrading Keltner + DMI (1d),CFG,14.0,21.4,-0.692,-9.7,0.46,-16.6,-0.618
+WunderTrading Keltner + DMI (1d),CHD,34.0,38.2,0.102,3.5,1.17,-5.4,0.221
+WunderTrading Keltner + DMI (1d),CINF,31.0,22.6,-0.192,-5.9,0.73,-10.9,-0.495
+WunderTrading Keltner + DMI (1d),CMI,33.0,36.4,0.243,8.0,1.44,-6.4,0.908
+WunderTrading Keltner + DMI (1d),CNC,32.0,28.1,0.064,2.0,1.08,-11.0,0.126
+WunderTrading Keltner + DMI (1d),COF,34.0,29.4,0.041,1.4,1.06,-7.6,0.082
+WunderTrading Keltner + DMI (1d),CON.DE,34.0,35.3,0.277,9.4,1.44,-12.0,1.385
+WunderTrading Keltner + DMI (1d),COST,25.0,40.0,1.094,27.3,3.73,-2.6,4.486
+WunderTrading Keltner + DMI (1d),CPAY,23.0,17.4,-0.216,-5.0,0.68,-11.0,-0.845
+WunderTrading Keltner + DMI (1d),CSX,32.0,34.4,0.438,14.0,1.64,-6.5,1.868
+WunderTrading Keltner + DMI (1d),CTSH,35.0,28.6,-0.06,-2.1,0.93,-17.6,0.584
+WunderTrading Keltner + DMI (1d),CVS,21.0,38.1,0.492,10.3,1.98,-5.1,2.591
+WunderTrading Keltner + DMI (1d),DASH,5.0,60.0,2.023,10.1,6.61,-1.8,9.537
+WunderTrading Keltner + DMI (1d),DB1.DE,26.0,34.6,0.539,14.0,1.98,-6.7,2.074
+WunderTrading Keltner + DMI (1d),DBK.DE,31.0,32.3,0.553,17.1,2.0,-7.0,2.366
+WunderTrading Keltner + DMI (1d),DD,24.0,37.5,0.85,20.4,2.42,-5.2,3.738
+WunderTrading Keltner + DMI (1d),DDOG,13.0,46.2,0.453,5.9,1.83,-3.3,2.283
+WunderTrading Keltner + DMI (1d),DELL,14.0,50.0,0.922,12.9,3.29,-1.5,4.2
+WunderTrading Keltner + DMI (1d),DGX,31.0,41.9,0.073,2.3,1.1,-8.4,0.539
+WunderTrading Keltner + DMI (1d),DHL.DE,32.0,25.0,-0.069,-2.2,0.92,-8.6,-0.247
+WunderTrading Keltner + DMI (1d),DHR,33.0,39.4,0.584,19.3,2.16,-5.4,2.568
+WunderTrading Keltner + DMI (1d),DLTR,27.0,33.3,0.479,12.9,1.69,-7.3,1.598
+WunderTrading Keltner + DMI (1d),DPZ,33.0,33.3,0.482,15.9,1.85,-6.2,1.715
+WunderTrading Keltner + DMI (1d),DTE.DE,21.0,28.6,-0.043,-0.9,0.92,-7.0,-0.156
+WunderTrading Keltner + DMI (1d),DTG.DE,6.0,16.7,-0.568,-3.4,0.14,-2.6,-2.471
+WunderTrading Keltner + DMI (1d),DVA,28.0,42.9,0.472,13.2,1.62,-11.4,1.996
+WunderTrading Keltner + DMI (1d),DVN,41.0,26.8,0.168,6.9,1.23,-10.1,1.061
+WunderTrading Keltner + DMI (1d),ED,20.0,35.0,0.058,1.2,1.12,-7.2,-0.394
+WunderTrading Keltner + DMI (1d),EL,27.0,11.1,-0.429,-11.6,0.52,-17.6,-1.853
+WunderTrading Keltner + DMI (1d),ELV,30.0,16.7,-0.143,-4.3,0.82,-12.6,-0.57
+WunderTrading Keltner + DMI (1d),EMR,28.0,39.3,0.261,7.3,1.44,-5.9,0.719
+WunderTrading Keltner + DMI (1d),ENR.DE,3.0,33.3,0.757,2.3,2.43,-0.5,4.1
+WunderTrading Keltner + DMI (1d),EOAN.DE,26.0,30.8,0.266,6.9,1.4,-7.8,0.932
+WunderTrading Keltner + DMI (1d),EQIX,23.0,47.8,0.822,18.9,2.89,-3.1,3.606
+WunderTrading Keltner + DMI (1d),EQT,38.0,26.3,0.048,1.8,1.07,-9.1,0.176
+WunderTrading Keltner + DMI (1d),EW,34.0,20.6,-0.168,-5.7,0.8,-13.0,-0.675
+WunderTrading Keltner + DMI (1d),EXC,22.0,22.7,-0.01,-0.2,0.98,-6.3,-0.075
+WunderTrading Keltner + DMI (1d),FICO,27.0,18.5,-0.275,-7.4,0.69,-11.9,-1.079
+WunderTrading Keltner + DMI (1d),FISV,23.0,30.4,0.607,14.0,2.08,-4.6,2.17
+WunderTrading Keltner + DMI (1d),FITB,19.0,36.8,1.433,27.2,3.82,-3.2,2.401
+WunderTrading Keltner + DMI (1d),FIX,32.0,37.5,0.643,20.6,2.13,-10.4,2.576
+WunderTrading Keltner + DMI (1d),FME.DE,35.0,20.0,-0.125,-4.4,0.84,-12.1,-0.404
+WunderTrading Keltner + DMI (1d),FOXA,14.0,21.4,-0.389,-5.4,0.51,-5.5,-1.28
+WunderTrading Keltner + DMI (1d),FRE.DE,35.0,31.4,0.248,8.7,1.42,-9.6,0.895
+WunderTrading Keltner + DMI (1d),FTV,16.0,25.0,-0.067,-1.1,0.9,-8.3,0.083
+WunderTrading Keltner + DMI (1d),G1A.DE,43.0,32.6,-0.049,-2.1,0.91,-17.9,-0.391
+WunderTrading Keltner + DMI (1d),G24.DE,23.0,34.8,-0.32,-7.4,0.54,-9.6,-1.08
+WunderTrading Keltner + DMI (1d),GD,28.0,17.9,-0.319,-8.9,0.57,-14.9,-1.153
+WunderTrading Keltner + DMI (1d),GL,30.0,16.7,-0.231,-6.9,0.7,-11.2,-1.06
+WunderTrading Keltner + DMI (1d),GOOG,29.0,41.4,1.212,35.2,3.19,-5.3,4.638
+WunderTrading Keltner + DMI (1d),GOOGL,30.0,40.0,1.039,31.2,3.04,-3.8,4.199
+WunderTrading Keltner + DMI (1d),HEI.DE,33.0,33.3,0.432,14.3,1.65,-9.9,2.177
+WunderTrading Keltner + DMI (1d),HEN3.DE,32.0,37.5,0.107,3.4,1.21,-11.7,0.585
+WunderTrading Keltner + DMI (1d),HNR1.DE,39.0,23.1,-0.029,-1.1,0.95,-6.3,0.032
+WunderTrading Keltner + DMI (1d),HPE,18.0,27.8,0.315,5.7,1.43,-10.1,1.372
+WunderTrading Keltner + DMI (1d),IBKR,29.0,31.0,0.235,6.8,1.37,-9.2,0.92
+WunderTrading Keltner + DMI (1d),IBM,35.0,25.7,-0.181,-6.3,0.76,-19.7,-0.766
+WunderTrading Keltner + DMI (1d),ICE,28.0,28.6,0.186,5.2,1.25,-10.1,1.222
+WunderTrading Keltner + DMI (1d),IEX,32.0,28.1,0.031,1.0,1.05,-9.6,0.093
+WunderTrading Keltner + DMI (1d),IFF,26.0,19.2,-0.315,-8.2,0.66,-13.5,-1.105
+WunderTrading Keltner + DMI (1d),IFX.DE,38.0,31.6,0.077,2.9,1.12,-8.5,0.634
+WunderTrading Keltner + DMI (1d),IR,14.0,21.4,-0.483,-6.8,0.46,-12.0,-2.092
+WunderTrading Keltner + DMI (1d),IRM,33.0,39.4,0.738,24.4,2.09,-7.0,2.866
+WunderTrading Keltner + DMI (1d),ITW,28.0,46.4,0.381,10.7,1.68,-7.2,1.931
+WunderTrading Keltner + DMI (1d),JBHT,36.0,30.6,0.143,5.1,1.23,-10.6,0.669
+WunderTrading Keltner + DMI (1d),JNJ,19.0,52.6,0.739,14.0,4.09,-2.0,2.363
+WunderTrading Keltner + DMI (1d),JPM,24.0,37.5,0.489,11.7,1.74,-6.4,1.845
+WunderTrading Keltner + DMI (1d),KEYS,22.0,13.6,-0.652,-14.3,0.37,-13.3,-2.261
+WunderTrading Keltner + DMI (1d),KLAC,32.0,28.1,0.24,7.7,1.34,-9.2,0.645
+WunderTrading Keltner + DMI (1d),KMI,13.0,23.1,-0.184,-2.4,0.7,-7.0,-0.908
+WunderTrading Keltner + DMI (1d),KO,20.0,50.0,0.119,2.4,1.22,-4.1,0.425
+WunderTrading Keltner + DMI (1d),LEN,34.0,29.4,0.182,6.2,1.32,-10.3,0.527
+WunderTrading Keltner + DMI (1d),LIN,28.0,35.7,0.82,23.0,2.61,-5.1,3.223
+WunderTrading Keltner + DMI (1d),LNT,26.0,34.6,-0.075,-1.9,0.85,-5.8,-0.082
+WunderTrading Keltner + DMI (1d),LYV,31.0,35.5,0.519,16.1,1.89,-5.3,2.375
+WunderTrading Keltner + DMI (1d),MAA,19.0,31.6,0.195,3.7,1.29,-5.9,0.633
+WunderTrading Keltner + DMI (1d),MAR,39.0,38.5,0.391,15.3,1.64,-8.7,1.798
+WunderTrading Keltner + DMI (1d),MBG.DE,30.0,23.3,-0.161,-4.8,0.77,-7.5,-0.772
+WunderTrading Keltner + DMI (1d),MCD,28.0,39.3,0.643,18.0,2.12,-6.1,2.237
+WunderTrading Keltner + DMI (1d),MDLZ,28.0,32.1,-0.418,-11.7,0.5,-15.8,-1.598
+WunderTrading Keltner + DMI (1d),MDT,31.0,25.8,-0.062,-1.9,0.89,-7.9,-0.381
+WunderTrading Keltner + DMI (1d),MGM,27.0,18.5,-0.292,-7.9,0.64,-11.3,-1.365
+WunderTrading Keltner + DMI (1d),MMM,26.0,34.6,0.188,4.9,1.31,-8.3,1.011
+WunderTrading Keltner + DMI (1d),MO,26.0,38.5,0.165,4.3,1.4,-6.0,0.579
+WunderTrading Keltner + DMI (1d),MOS,28.0,21.4,-0.02,-0.6,0.97,-6.8,-0.14
+WunderTrading Keltner + DMI (1d),MPWR,38.0,34.2,0.172,6.5,1.29,-6.2,0.605
+WunderTrading Keltner + DMI (1d),MRK.DE,28.0,32.1,0.353,9.9,1.49,-8.3,0.47
+WunderTrading Keltner + DMI (1d),MRVL,29.0,34.5,1.712,49.6,4.24,-3.3,2.899
+WunderTrading Keltner + DMI (1d),MSCI,30.0,26.7,-0.055,-1.6,0.93,-9.6,-0.357
+WunderTrading Keltner + DMI (1d),MTB,30.0,36.7,0.27,8.1,1.58,-3.8,0.943
+WunderTrading Keltner + DMI (1d),MTD,21.0,33.3,0.682,14.3,1.92,-6.3,2.606
+WunderTrading Keltner + DMI (1d),MTX.DE,31.0,35.5,0.331,10.3,1.58,-8.1,0.993
+WunderTrading Keltner + DMI (1d),MUV2.DE,33.0,27.3,0.162,5.3,1.28,-7.0,0.709
+WunderTrading Keltner + DMI (1d),NKE,27.0,29.6,0.284,7.7,1.47,-4.6,1.396
+WunderTrading Keltner + DMI (1d),NUE,28.0,25.0,-0.312,-8.7,0.61,-9.6,-1.599
+WunderTrading Keltner + DMI (1d),NVDA,32.0,34.4,0.812,26.0,2.47,-8.2,1.705
+WunderTrading Keltner + DMI (1d),NWS,20.0,35.0,0.19,3.8,1.42,-4.0,0.809
+WunderTrading Keltner + DMI (1d),NWSA,17.0,35.3,0.476,8.1,1.93,-2.9,1.312
+WunderTrading Keltner + DMI (1d),O,20.0,10.0,-0.302,-6.0,0.62,-10.5,-1.386
+WunderTrading Keltner + DMI (1d),OXY,35.0,28.6,0.421,14.7,1.49,-16.7,0.856
+WunderTrading Keltner + DMI (1d),P,17.0,29.4,-0.224,-3.8,0.78,-7.4,-0.152
+WunderTrading Keltner + DMI (1d),PAH3.DE,35.0,8.6,-0.465,-16.3,0.28,-16.2,-2.184
+WunderTrading Keltner + DMI (1d),PCAR,34.0,29.4,0.128,4.4,1.23,-4.1,0.523
+WunderTrading Keltner + DMI (1d),PCG,27.0,37.0,0.033,0.9,1.06,-5.8,0.423
+WunderTrading Keltner + DMI (1d),PFE,23.0,43.5,0.558,12.8,2.14,-4.5,2.384
+WunderTrading Keltner + DMI (1d),PH,28.0,28.6,0.309,8.6,1.52,-6.9,0.825
+WunderTrading Keltner + DMI (1d),PLD,34.0,32.4,0.409,13.9,1.74,-6.1,1.632
+WunderTrading Keltner + DMI (1d),PODD,28.0,28.6,-0.268,-7.5,0.71,-13.3,-1.588
+WunderTrading Keltner + DMI (1d),PPG,32.0,25.0,-0.001,-0.0,1.0,-9.2,-0.317
+WunderTrading Keltner + DMI (1d),PSA,28.0,32.1,0.072,2.0,1.11,-5.1,0.377
+WunderTrading Keltner + DMI (1d),PSX,22.0,40.9,0.659,14.5,2.09,-4.7,2.058
+WunderTrading Keltner + DMI (1d),QCOM,23.0,17.4,-0.01,-0.2,0.99,-11.4,-0.384
+WunderTrading Keltner + DMI (1d),QIA.DE,24.0,25.0,-0.051,-1.2,0.93,-13.1,-0.328
+WunderTrading Keltner + DMI (1d),REG,22.0,40.9,0.375,8.3,1.71,-4.6,1.565
+WunderTrading Keltner + DMI (1d),REGN,28.0,53.6,1.847,51.7,7.25,-2.4,7.106
+WunderTrading Keltner + DMI (1d),RHM.DE,35.0,31.4,0.316,11.0,1.48,-8.8,1.541
+WunderTrading Keltner + DMI (1d),RL,37.0,24.3,-0.249,-9.2,0.73,-19.3,-0.744
+WunderTrading Keltner + DMI (1d),ROL,32.0,25.0,-0.324,-10.4,0.45,-13.9,-1.583
+WunderTrading Keltner + DMI (1d),ROST,20.0,30.0,0.213,4.3,1.35,-3.9,0.937
+WunderTrading Keltner + DMI (1d),RWE.DE,30.0,40.0,1.558,46.7,4.09,-5.0,2.991
+WunderTrading Keltner + DMI (1d),SAP.DE,23.0,52.2,0.975,22.4,3.46,-5.2,3.695
+WunderTrading Keltner + DMI (1d),SBAC,16.0,25.0,0.322,5.2,1.49,-3.9,0.652
+WunderTrading Keltner + DMI (1d),SHL.DE,13.0,38.5,0.049,0.6,1.07,-6.1,-0.081
+WunderTrading Keltner + DMI (1d),SHW,31.0,25.8,-0.047,-1.5,0.93,-6.7,-0.023
+WunderTrading Keltner + DMI (1d),SIE.DE,30.0,30.0,0.412,12.4,1.73,-6.3,1.749
+WunderTrading Keltner + DMI (1d),SLB,19.0,31.6,0.378,7.2,1.64,-6.3,1.073
+WunderTrading Keltner + DMI (1d),SNA,29.0,24.1,0.101,2.9,1.15,-7.0,0.053
+WunderTrading Keltner + DMI (1d),SO,23.0,34.8,0.016,0.4,1.03,-3.9,-0.04
+WunderTrading Keltner + DMI (1d),STE,29.0,20.7,-0.387,-11.2,0.49,-10.8,-1.642
+WunderTrading Keltner + DMI (1d),SY1.DE,36.0,30.6,0.029,1.1,1.05,-5.5,0.134
+WunderTrading Keltner + DMI (1d),SYK,38.0,28.9,0.293,11.1,1.42,-7.6,1.104
+WunderTrading Keltner + DMI (1d),T,29.0,27.6,0.254,7.4,1.41,-8.7,0.189
+WunderTrading Keltner + DMI (1d),TEL,26.0,30.8,0.917,23.9,2.57,-7.5,1.95
+WunderTrading Keltner + DMI (1d),TER,37.0,29.7,0.149,5.5,1.19,-14.1,1.369
+WunderTrading Keltner + DMI (1d),TFC,32.0,21.9,-0.293,-9.4,0.53,-11.8,-1.496
+WunderTrading Keltner + DMI (1d),TGT,34.0,23.5,0.099,3.4,1.12,-15.0,-0.063
+WunderTrading Keltner + DMI (1d),TJX,24.0,33.3,0.529,12.7,2.0,-7.9,1.977
+WunderTrading Keltner + DMI (1d),TPR,31.0,38.7,0.566,17.6,1.95,-8.1,2.224
+WunderTrading Keltner + DMI (1d),TRMB,24.0,33.3,0.728,17.5,2.23,-4.8,2.673
+WunderTrading Keltner + DMI (1d),TRV,28.0,35.7,0.092,2.6,1.15,-6.1,0.59
+WunderTrading Keltner + DMI (1d),TSCO,21.0,19.0,-0.095,-2.0,0.85,-8.3,-0.098
+WunderTrading Keltner + DMI (1d),TSLA,37.0,27.0,1.093,40.5,2.45,-11.3,0.547
+WunderTrading Keltner + DMI (1d),TSN,26.0,34.6,0.565,14.7,2.12,-3.6,2.445
+WunderTrading Keltner + DMI (1d),TWLO,23.0,21.7,-0.621,-14.3,0.48,-15.9,-2.53
+WunderTrading Keltner + DMI (1d),TXT,28.0,17.9,-0.537,-15.0,0.44,-14.4,-1.652
+WunderTrading Keltner + DMI (1d),UAL,36.0,30.6,0.177,6.4,1.24,-12.1,0.288
+WunderTrading Keltner + DMI (1d),UBER,12.0,16.7,-0.468,-5.6,0.39,-8.9,-1.458
+WunderTrading Keltner + DMI (1d),UHS,34.0,32.4,0.416,14.1,1.74,-7.0,1.64
+WunderTrading Keltner + DMI (1d),UNP,36.0,30.6,0.362,13.0,1.56,-9.5,1.429
+WunderTrading Keltner + DMI (1d),URI,33.0,21.2,-0.117,-3.9,0.86,-12.5,-0.581
+WunderTrading Keltner + DMI (1d),V,26.0,42.3,0.726,18.9,2.53,-3.9,2.85
+WunderTrading Keltner + DMI (1d),VNA.DE,15.0,40.0,0.443,6.6,1.85,-6.7,1.962
+WunderTrading Keltner + DMI (1d),VOW3.DE,29.0,34.5,0.583,16.9,2.11,-5.1,1.467
+WunderTrading Keltner + DMI (1d),VRSK,29.0,37.9,0.371,10.8,1.63,-4.9,1.329
+WunderTrading Keltner + DMI (1d),VRT,14.0,50.0,1.276,17.9,3.49,-5.4,3.782
+WunderTrading Keltner + DMI (1d),VST,14.0,28.6,-0.163,-2.3,0.8,-6.0,0.267
+WunderTrading Keltner + DMI (1d),WY,25.0,20.0,-0.071,-1.8,0.9,-9.8,-0.071
+WunderTrading Keltner + DMI (1d),XOM,25.0,12.0,-0.583,-14.6,0.3,-15.4,-1.874
+WunderTrading Keltner + DMI (1d),XYZ,20.0,40.0,0.516,10.3,1.89,-7.6,1.944
+WunderTrading Keltner + DMI (1d),ZAL.DE,17.0,29.4,0.32,5.4,1.55,-5.1,1.389
+WunderTrading Keltner + DMI (1d),ZBRA,27.0,22.2,-0.075,-2.0,0.93,-10.4,0.11
 pmk07 SR Trend (1d),AAPL,134.0,41.8,1.138,152.5,1.77,-25.2,3.015
 pmk07 SR Trend (1d),ADBE,151.0,29.1,-0.61,-92.1,0.68,-88.8,-1.793
 pmk07 SR Trend (1d),ADS.DE,141.0,36.2,-0.037,-5.2,0.98,-52.1,-0.018
@@ -21892,3 +23483,401 @@ pmk07 SR Trend (1d),ZBRA,124.0,44.4,0.975,120.9,1.69,-24.6,2.781
 "pmk07 SR Trend (1d, nur Long)",XYZ,34.0,41.2,2.903,98.7,3.15,-18.4,10.642
 "pmk07 SR Trend (1d, nur Long)",ZAL.DE,40.0,42.5,0.323,12.9,1.21,-15.4,2.357
 "pmk07 SR Trend (1d, nur Long)",ZBRA,62.0,53.2,1.751,108.6,2.46,-14.4,5.117
+tbiktag Delta-RSI (1d),AAPL,522.0,39.7,-0.03,-15.9,0.97,-61.5,-0.085
+tbiktag Delta-RSI (1d),ADBE,531.0,43.1,0.023,12.1,1.03,-77.3,0.099
+tbiktag Delta-RSI (1d),ADS.DE,557.0,38.4,-0.104,-58.2,0.89,-82.6,-0.256
+tbiktag Delta-RSI (1d),AEE,548.0,36.9,-0.048,-26.5,0.94,-63.2,-0.062
+tbiktag Delta-RSI (1d),AFL,542.0,37.3,-0.132,-71.6,0.85,-89.1,-0.271
+tbiktag Delta-RSI (1d),AIR.DE,510.0,40.4,0.028,14.1,1.03,-57.1,0.211
+tbiktag Delta-RSI (1d),AKAM,528.0,37.9,-0.166,-87.6,0.84,-129.1,-0.462
+tbiktag Delta-RSI (1d),ALGN,517.0,39.1,-0.006,-3.2,0.99,-59.7,0.029
+tbiktag Delta-RSI (1d),ALV.DE,494.0,41.5,0.138,68.2,1.16,-46.1,0.061
+tbiktag Delta-RSI (1d),AMD,510.0,38.4,0.046,23.2,1.05,-35.2,-0.032
+tbiktag Delta-RSI (1d),AME,507.0,43.4,-0.053,-26.9,0.94,-43.4,-0.224
+tbiktag Delta-RSI (1d),AMGN,511.0,43.2,0.112,57.1,1.14,-52.8,0.252
+tbiktag Delta-RSI (1d),AMP,506.0,38.9,-0.048,-24.3,0.95,-52.6,-0.161
+tbiktag Delta-RSI (1d),ANET,280.0,40.7,0.087,24.3,1.09,-33.9,0.183
+tbiktag Delta-RSI (1d),APO,349.0,43.6,0.173,60.3,1.23,-29.6,0.585
+tbiktag Delta-RSI (1d),ATO,525.0,36.0,-0.122,-64.0,0.85,-79.1,-0.151
+tbiktag Delta-RSI (1d),AVY,542.0,37.1,-0.089,-48.0,0.9,-106.1,-0.126
+tbiktag Delta-RSI (1d),AWK,463.0,33.0,-0.215,-99.6,0.75,-144.4,-0.458
+tbiktag Delta-RSI (1d),AXON,504.0,41.3,-0.064,-32.4,0.94,-82.3,0.045
+tbiktag Delta-RSI (1d),AZO,511.0,38.9,-0.038,-19.4,0.96,-74.2,-0.048
+tbiktag Delta-RSI (1d),BAC,513.0,41.1,0.049,24.9,1.05,-46.6,-0.206
+tbiktag Delta-RSI (1d),BAS.DE,514.0,41.2,0.077,39.4,1.09,-56.9,0.089
+tbiktag Delta-RSI (1d),BAYN.DE,525.0,40.6,-0.089,-46.8,0.91,-152.2,0.089
+tbiktag Delta-RSI (1d),BE,185.0,37.8,0.232,42.9,1.25,-43.3,1.672
+tbiktag Delta-RSI (1d),BEI.DE,543.0,37.8,-0.201,-109.0,0.78,-148.5,-0.331
+tbiktag Delta-RSI (1d),BF-B,517.0,44.3,0.072,37.3,1.09,-36.0,0.216
+tbiktag Delta-RSI (1d),BIIB,491.0,40.3,-0.061,-30.0,0.94,-101.1,-0.191
+tbiktag Delta-RSI (1d),BLK,541.0,39.4,-0.068,-36.8,0.93,-91.9,-0.185
+tbiktag Delta-RSI (1d),BMW.DE,533.0,38.1,-0.088,-46.8,0.9,-134.1,-0.289
+tbiktag Delta-RSI (1d),BNR.DE,408.0,37.3,-0.156,-63.5,0.83,-77.5,-0.307
+tbiktag Delta-RSI (1d),BNY,537.0,39.3,-0.098,-52.7,0.89,-72.5,-0.343
+tbiktag Delta-RSI (1d),BRO,510.0,42.5,0.108,54.9,1.13,-35.8,0.193
+tbiktag Delta-RSI (1d),C,514.0,39.7,0.015,7.6,1.02,-44.1,-0.019
+tbiktag Delta-RSI (1d),CBK.DE,512.0,42.2,0.17,86.8,1.21,-53.7,0.479
+tbiktag Delta-RSI (1d),CCL,522.0,42.7,-0.006,-3.1,0.99,-59.3,0.437
+tbiktag Delta-RSI (1d),CEG,101.0,44.6,0.03,3.0,1.03,-19.2,0.413
+tbiktag Delta-RSI (1d),CF,478.0,40.4,-0.028,-13.4,0.97,-50.2,-0.142
+tbiktag Delta-RSI (1d),CFG,274.0,38.7,-0.078,-21.3,0.92,-43.4,-0.221
+tbiktag Delta-RSI (1d),CHD,564.0,35.5,-0.177,-99.7,0.8,-100.0,-0.31
+tbiktag Delta-RSI (1d),CINF,523.0,40.0,-0.117,-61.4,0.87,-85.1,-0.042
+tbiktag Delta-RSI (1d),CMI,516.0,38.8,-0.024,-12.5,0.97,-65.0,-0.339
+tbiktag Delta-RSI (1d),CNC,543.0,39.0,-0.167,-90.4,0.82,-121.3,-0.558
+tbiktag Delta-RSI (1d),COF,549.0,37.2,-0.211,-116.1,0.78,-167.5,-0.98
+tbiktag Delta-RSI (1d),CON.DE,515.0,41.0,-0.082,-42.3,0.91,-85.2,-0.447
+tbiktag Delta-RSI (1d),COST,535.0,40.2,-0.039,-20.8,0.95,-40.9,-0.081
+tbiktag Delta-RSI (1d),CPAY,365.0,43.0,-0.084,-30.6,0.91,-61.4,-0.216
+tbiktag Delta-RSI (1d),CSX,549.0,37.2,-0.177,-97.0,0.81,-122.3,-0.34
+tbiktag Delta-RSI (1d),CTSH,530.0,37.7,-0.167,-88.7,0.83,-128.2,-0.378
+tbiktag Delta-RSI (1d),CVS,518.0,40.0,-0.162,-83.7,0.83,-93.7,-0.455
+tbiktag Delta-RSI (1d),DASH,133.0,40.6,-0.076,-10.0,0.91,-39.3,-0.553
+tbiktag Delta-RSI (1d),DB1.DE,544.0,39.2,-0.244,-133.0,0.75,-142.7,-0.443
+tbiktag Delta-RSI (1d),DBK.DE,514.0,42.6,0.091,46.7,1.11,-35.5,0.334
+tbiktag Delta-RSI (1d),DD,510.0,41.6,0.023,12.0,1.03,-45.0,0.299
+tbiktag Delta-RSI (1d),DDOG,167.0,35.9,-0.032,-5.4,0.97,-47.6,0.327
+tbiktag Delta-RSI (1d),DELL,242.0,39.3,0.0,0.1,1.0,-47.9,-0.104
+tbiktag Delta-RSI (1d),DGX,515.0,42.9,0.019,9.8,1.02,-54.0,0.162
+tbiktag Delta-RSI (1d),DHL.DE,560.0,36.8,-0.251,-140.5,0.75,-150.7,-0.506
+tbiktag Delta-RSI (1d),DHR,526.0,34.8,-0.194,-102.2,0.79,-118.6,-0.278
+tbiktag Delta-RSI (1d),DLTR,553.0,35.1,-0.216,-119.5,0.78,-127.8,-0.661
+tbiktag Delta-RSI (1d),DPZ,541.0,36.0,-0.044,-23.7,0.95,-69.4,-0.106
+tbiktag Delta-RSI (1d),DTE.DE,527.0,39.5,0.025,13.3,1.03,-46.3,-0.018
+tbiktag Delta-RSI (1d),DTG.DE,123.0,41.5,0.002,0.3,1.0,-32.8,-0.02
+tbiktag Delta-RSI (1d),DVA,501.0,38.9,0.049,24.8,1.05,-45.7,0.106
+tbiktag Delta-RSI (1d),DVN,521.0,39.9,-0.026,-13.4,0.97,-49.6,-0.104
+tbiktag Delta-RSI (1d),ED,506.0,40.7,0.056,28.4,1.07,-53.0,0.076
+tbiktag Delta-RSI (1d),EL,549.0,39.3,-0.093,-50.8,0.9,-110.9,-0.14
+tbiktag Delta-RSI (1d),ELV,533.0,38.5,-0.164,-87.4,0.82,-116.8,-0.33
+tbiktag Delta-RSI (1d),EMR,527.0,38.5,-0.053,-27.9,0.94,-68.5,-0.142
+tbiktag Delta-RSI (1d),ENR.DE,147.0,36.7,-0.166,-24.4,0.84,-29.7,-0.571
+tbiktag Delta-RSI (1d),EOAN.DE,531.0,40.9,-0.033,-17.4,0.96,-39.5,-0.066
+tbiktag Delta-RSI (1d),EQIX,530.0,37.0,-0.263,-139.2,0.72,-152.4,-0.722
+tbiktag Delta-RSI (1d),EQT,525.0,40.6,-0.108,-56.9,0.88,-74.3,-0.177
+tbiktag Delta-RSI (1d),EW,513.0,38.4,0.053,27.4,1.06,-45.7,0.071
+tbiktag Delta-RSI (1d),EXC,521.0,39.2,0.023,11.8,1.03,-41.6,-0.011
+tbiktag Delta-RSI (1d),FICO,531.0,36.9,-0.044,-23.6,0.95,-86.0,-0.231
+tbiktag Delta-RSI (1d),FISV,517.0,37.1,-0.133,-68.6,0.85,-113.3,-0.308
+tbiktag Delta-RSI (1d),FITB,527.0,38.9,-0.075,-39.5,0.92,-104.0,-0.61
+tbiktag Delta-RSI (1d),FIX,511.0,37.4,-0.054,-27.7,0.94,-62.4,-0.294
+tbiktag Delta-RSI (1d),FME.DE,508.0,39.8,-0.012,-6.3,0.99,-52.4,-0.003
+tbiktag Delta-RSI (1d),FOXA,175.0,40.6,-0.134,-23.5,0.86,-29.8,-0.359
+tbiktag Delta-RSI (1d),FRE.DE,536.0,38.8,-0.043,-23.1,0.95,-51.5,-0.083
+tbiktag Delta-RSI (1d),FTV,239.0,36.0,-0.212,-50.7,0.79,-67.6,-0.502
+tbiktag Delta-RSI (1d),G1A.DE,519.0,41.0,-0.015,-7.9,0.98,-92.9,-0.078
+tbiktag Delta-RSI (1d),G24.DE,272.0,37.1,-0.304,-82.6,0.71,-85.3,-0.704
+tbiktag Delta-RSI (1d),GD,516.0,39.9,-0.129,-66.6,0.85,-107.0,-0.157
+tbiktag Delta-RSI (1d),GL,558.0,35.5,-0.176,-98.4,0.8,-106.4,-0.205
+tbiktag Delta-RSI (1d),GOOG,536.0,38.4,-0.126,-67.3,0.88,-92.6,-0.3
+tbiktag Delta-RSI (1d),GOOGL,536.0,37.5,-0.139,-74.4,0.86,-99.2,-0.319
+tbiktag Delta-RSI (1d),HEI.DE,519.0,40.7,-0.083,-43.0,0.91,-94.4,-0.146
+tbiktag Delta-RSI (1d),HEN3.DE,514.0,37.7,-0.168,-86.4,0.83,-100.0,-0.316
+tbiktag Delta-RSI (1d),HNR1.DE,557.0,36.3,-0.264,-147.1,0.72,-148.6,-0.727
+tbiktag Delta-RSI (1d),HPE,259.0,42.9,0.129,33.4,1.15,-32.3,0.221
+tbiktag Delta-RSI (1d),IBKR,458.0,39.3,-0.051,-23.3,0.94,-61.0,-0.264
+tbiktag Delta-RSI (1d),IBM,520.0,40.4,0.168,87.5,1.2,-24.6,0.24
+tbiktag Delta-RSI (1d),ICE,493.0,41.8,-0.004,-1.7,1.0,-36.2,-0.153
+tbiktag Delta-RSI (1d),IEX,515.0,38.6,-0.058,-29.6,0.94,-60.9,-0.154
+tbiktag Delta-RSI (1d),IFF,518.0,40.9,0.015,7.7,1.02,-53.0,0.012
+tbiktag Delta-RSI (1d),IFX.DE,510.0,43.1,0.07,35.6,1.08,-43.9,0.539
+tbiktag Delta-RSI (1d),IR,213.0,39.0,-0.046,-9.7,0.95,-49.7,0.017
+tbiktag Delta-RSI (1d),IRM,514.0,39.3,-0.031,-16.1,0.97,-64.5,-0.211
+tbiktag Delta-RSI (1d),ITW,524.0,40.3,0.062,32.7,1.08,-38.0,0.049
+tbiktag Delta-RSI (1d),JBHT,523.0,37.9,-0.031,-16.2,0.96,-50.5,-0.05
+tbiktag Delta-RSI (1d),JNJ,509.0,41.7,0.016,8.3,1.02,-50.0,-0.043
+tbiktag Delta-RSI (1d),JPM,510.0,43.3,0.142,72.6,1.19,-31.4,0.321
+tbiktag Delta-RSI (1d),KEYS,292.0,39.0,-0.058,-17.0,0.94,-40.7,-0.162
+tbiktag Delta-RSI (1d),KLAC,542.0,40.4,-0.019,-10.2,0.98,-54.5,-0.003
+tbiktag Delta-RSI (1d),KMI,413.0,33.9,-0.284,-117.1,0.69,-126.0,-0.74
+tbiktag Delta-RSI (1d),KO,550.0,36.5,-0.176,-96.5,0.79,-103.1,-0.332
+tbiktag Delta-RSI (1d),LEN,544.0,36.9,-0.163,-88.8,0.82,-101.1,-0.571
+tbiktag Delta-RSI (1d),LIN,549.0,38.3,-0.231,-127.0,0.75,-135.8,-0.517
+tbiktag Delta-RSI (1d),LNT,537.0,36.3,-0.063,-34.1,0.92,-73.6,-0.153
+tbiktag Delta-RSI (1d),LYV,480.0,39.6,-0.015,-7.4,0.98,-90.1,-0.03
+tbiktag Delta-RSI (1d),MAA,541.0,39.4,-0.065,-34.9,0.92,-58.7,-0.451
+tbiktag Delta-RSI (1d),MAR,521.0,39.9,-0.033,-17.1,0.96,-57.2,-0.111
+tbiktag Delta-RSI (1d),MBG.DE,517.0,41.0,0.042,21.8,1.05,-44.9,0.101
+tbiktag Delta-RSI (1d),MCD,536.0,35.4,-0.172,-91.9,0.81,-108.6,-0.225
+tbiktag Delta-RSI (1d),MDLZ,518.0,40.9,-0.019,-10.1,0.98,-58.9,-0.021
+tbiktag Delta-RSI (1d),MDT,531.0,38.6,-0.075,-39.6,0.91,-91.8,-0.215
+tbiktag Delta-RSI (1d),MGM,520.0,38.7,-0.023,-12.1,0.97,-92.9,-0.625
+tbiktag Delta-RSI (1d),MMM,534.0,37.5,-0.066,-35.5,0.93,-73.2,-0.063
+tbiktag Delta-RSI (1d),MO,525.0,40.2,-0.126,-66.0,0.87,-80.8,-0.284
+tbiktag Delta-RSI (1d),MOS,517.0,38.1,-0.14,-72.4,0.86,-88.0,-0.253
+tbiktag Delta-RSI (1d),MPWR,555.0,38.2,-0.163,-90.6,0.81,-133.2,-0.454
+tbiktag Delta-RSI (1d),MRK.DE,545.0,40.6,-0.055,-30.1,0.94,-67.8,-0.075
+tbiktag Delta-RSI (1d),MRVL,523.0,39.2,-0.117,-61.4,0.87,-84.9,-0.483
+tbiktag Delta-RSI (1d),MSCI,447.0,39.1,-0.01,-4.3,0.99,-37.6,-0.246
+tbiktag Delta-RSI (1d),MTB,513.0,41.1,0.045,23.3,1.05,-85.3,0.0
+tbiktag Delta-RSI (1d),MTD,502.0,38.6,-0.002,-0.9,1.0,-36.8,-0.065
+tbiktag Delta-RSI (1d),MTX.DE,529.0,38.0,-0.214,-113.0,0.77,-136.8,-0.644
+tbiktag Delta-RSI (1d),MUV2.DE,538.0,38.3,-0.073,-39.2,0.92,-101.4,-0.181
+tbiktag Delta-RSI (1d),NKE,522.0,36.4,-0.234,-121.9,0.77,-141.3,-0.416
+tbiktag Delta-RSI (1d),NUE,523.0,39.6,-0.012,-6.3,0.99,-48.9,0.088
+tbiktag Delta-RSI (1d),NVDA,518.0,36.7,-0.158,-81.8,0.85,-100.9,-0.727
+tbiktag Delta-RSI (1d),NWS,290.0,44.5,0.066,19.1,1.08,-31.3,0.101
+tbiktag Delta-RSI (1d),NWSA,312.0,43.3,-0.074,-23.2,0.91,-48.8,-0.239
+tbiktag Delta-RSI (1d),O,518.0,44.4,0.151,78.2,1.2,-54.9,0.174
+tbiktag Delta-RSI (1d),OXY,530.0,38.9,-0.087,-46.1,0.9,-70.2,-0.465
+tbiktag Delta-RSI (1d),P,251.0,42.2,0.125,31.4,1.12,-40.4,0.305
+tbiktag Delta-RSI (1d),PAH3.DE,430.0,37.7,-0.21,-90.1,0.78,-110.3,-0.61
+tbiktag Delta-RSI (1d),PCAR,504.0,38.7,0.023,11.7,1.03,-60.7,-0.014
+tbiktag Delta-RSI (1d),PCG,537.0,36.3,-0.143,-76.8,0.83,-103.4,-0.005
+tbiktag Delta-RSI (1d),PFE,512.0,38.9,-0.035,-17.7,0.96,-45.1,-0.076
+tbiktag Delta-RSI (1d),PH,525.0,38.5,-0.028,-14.6,0.97,-72.7,-0.165
+tbiktag Delta-RSI (1d),PLD,536.0,39.7,-0.056,-30.0,0.94,-44.9,-0.298
+tbiktag Delta-RSI (1d),PODD,472.0,36.7,-0.104,-49.3,0.88,-60.3,-0.32
+tbiktag Delta-RSI (1d),PPG,551.0,37.0,-0.153,-84.3,0.83,-98.3,-0.265
+tbiktag Delta-RSI (1d),PSA,495.0,39.8,0.036,17.9,1.04,-52.8,-0.149
+tbiktag Delta-RSI (1d),PSX,339.0,40.7,0.03,10.2,1.03,-41.3,0.036
+tbiktag Delta-RSI (1d),Q,18.0,22.2,-0.966,-17.4,0.25,-18.2,-4.39
+tbiktag Delta-RSI (1d),QCOM,522.0,38.3,-0.092,-48.0,0.91,-93.6,-0.45
+tbiktag Delta-RSI (1d),QIA.DE,511.0,39.9,0.083,42.5,1.1,-40.4,0.107
+tbiktag Delta-RSI (1d),REG,548.0,35.2,-0.13,-71.4,0.85,-88.3,-0.336
+tbiktag Delta-RSI (1d),REGN,519.0,38.5,-0.048,-25.0,0.94,-76.9,0.0
+tbiktag Delta-RSI (1d),RHM.DE,538.0,35.3,-0.343,-184.7,0.69,-213.6,-1.351
+tbiktag Delta-RSI (1d),RL,509.0,38.1,-0.12,-61.0,0.88,-70.3,-0.411
+tbiktag Delta-RSI (1d),ROL,525.0,39.6,-0.058,-30.3,0.93,-66.3,-0.199
+tbiktag Delta-RSI (1d),ROST,537.0,38.2,-0.148,-79.5,0.84,-92.1,-0.405
+tbiktag Delta-RSI (1d),RWE.DE,524.0,38.9,0.012,6.2,1.01,-56.1,0.017
+tbiktag Delta-RSI (1d),SAP.DE,510.0,40.6,0.006,3.0,1.01,-62.8,0.156
+tbiktag Delta-RSI (1d),SBAC,539.0,39.3,-0.188,-101.2,0.79,-118.1,-0.51
+tbiktag Delta-RSI (1d),SHL.DE,215.0,40.5,-0.248,-53.3,0.73,-72.2,-0.461
+tbiktag Delta-RSI (1d),SHW,551.0,32.8,-0.311,-171.4,0.69,-177.8,-0.653
+tbiktag Delta-RSI (1d),SIE.DE,526.0,40.5,-0.157,-82.5,0.83,-84.4,-0.268
+tbiktag Delta-RSI (1d),SLB,501.0,40.5,0.032,15.9,1.04,-50.4,-0.141
+tbiktag Delta-RSI (1d),SNA,541.0,38.3,-0.065,-35.3,0.93,-89.5,-0.025
+tbiktag Delta-RSI (1d),SO,552.0,39.5,-0.126,-69.8,0.85,-97.9,-0.241
+tbiktag Delta-RSI (1d),STE,520.0,38.5,-0.054,-28.0,0.94,-73.7,-0.043
+tbiktag Delta-RSI (1d),SY1.DE,497.0,34.8,-0.294,-146.3,0.69,-171.0,-0.914
+tbiktag Delta-RSI (1d),SYK,505.0,38.4,-0.148,-74.6,0.85,-97.9,-0.211
+tbiktag Delta-RSI (1d),T,511.0,38.9,0.025,12.7,1.03,-41.6,-0.091
+tbiktag Delta-RSI (1d),TEL,448.0,39.5,-0.066,-29.6,0.93,-57.6,-0.124
+tbiktag Delta-RSI (1d),TER,528.0,40.0,-0.012,-6.1,0.99,-56.7,-0.149
+tbiktag Delta-RSI (1d),TFC,523.0,42.6,0.128,67.1,1.17,-45.8,0.364
+tbiktag Delta-RSI (1d),TGT,557.0,36.3,-0.172,-96.0,0.82,-100.4,-0.45
+tbiktag Delta-RSI (1d),TJX,559.0,38.8,-0.114,-63.7,0.86,-97.8,-0.285
+tbiktag Delta-RSI (1d),TPR,528.0,39.2,-0.096,-50.4,0.9,-71.5,-0.274
+tbiktag Delta-RSI (1d),TRMB,522.0,41.6,0.066,34.4,1.08,-68.7,0.113
+tbiktag Delta-RSI (1d),TRV,557.0,37.0,-0.167,-93.0,0.82,-103.1,-0.305
+tbiktag Delta-RSI (1d),TSCO,533.0,37.5,-0.155,-82.5,0.83,-112.6,-0.249
+tbiktag Delta-RSI (1d),TSLA,392.0,38.5,0.114,44.6,1.13,-98.0,0.557
+tbiktag Delta-RSI (1d),TSN,523.0,40.0,-0.009,-4.7,0.99,-61.3,-0.171
+tbiktag Delta-RSI (1d),TWLO,255.0,35.7,-0.346,-88.2,0.69,-100.1,-1.734
+tbiktag Delta-RSI (1d),TXT,532.0,38.5,-0.058,-31.0,0.94,-55.3,-0.085
+tbiktag Delta-RSI (1d),UAL,485.0,41.9,0.005,2.3,1.01,-55.5,0.34
+tbiktag Delta-RSI (1d),UBER,162.0,47.5,0.094,15.2,1.11,-20.5,0.563
+tbiktag Delta-RSI (1d),UHS,517.0,38.5,-0.153,-79.4,0.84,-96.7,-0.398
+tbiktag Delta-RSI (1d),UNP,535.0,36.8,-0.153,-82.0,0.83,-126.4,-0.299
+tbiktag Delta-RSI (1d),URI,498.0,44.0,0.181,90.0,1.2,-45.8,0.56
+tbiktag Delta-RSI (1d),V,467.0,35.8,-0.342,-159.7,0.65,-161.5,-0.694
+tbiktag Delta-RSI (1d),VNA.DE,286.0,40.2,0.094,26.9,1.11,-45.3,0.216
+tbiktag Delta-RSI (1d),VOW3.DE,522.0,43.1,0.026,13.3,1.03,-43.6,-0.077
+tbiktag Delta-RSI (1d),VRSK,415.0,40.0,-0.041,-17.2,0.95,-50.3,-0.089
+tbiktag Delta-RSI (1d),VRT,208.0,39.9,-0.236,-49.1,0.77,-66.5,-0.915
+tbiktag Delta-RSI (1d),VST,251.0,37.1,-0.113,-28.4,0.87,-39.8,-0.283
+tbiktag Delta-RSI (1d),WY,492.0,43.1,0.075,37.0,1.08,-34.0,0.029
+tbiktag Delta-RSI (1d),XOM,531.0,39.4,-0.021,-11.2,0.98,-52.3,-0.307
+tbiktag Delta-RSI (1d),XYZ,248.0,38.3,0.007,1.6,1.01,-37.2,-0.301
+tbiktag Delta-RSI (1d),ZAL.DE,281.0,40.9,0.142,39.8,1.17,-57.4,0.614
+tbiktag Delta-RSI (1d),ZBRA,525.0,39.4,-0.096,-50.2,0.9,-73.7,-0.212
+"tbiktag Delta-RSI (1d, nur Long)",AAPL,261.0,49.4,0.55,143.7,1.79,-13.2,1.193
+"tbiktag Delta-RSI (1d, nur Long)",ADBE,265.0,48.3,0.275,72.8,1.35,-28.0,0.662
+"tbiktag Delta-RSI (1d, nur Long)",ADS.DE,279.0,43.7,0.073,20.4,1.09,-27.8,0.217
+"tbiktag Delta-RSI (1d, nur Long)",AEE,274.0,43.1,0.057,15.5,1.08,-26.1,0.162
+"tbiktag Delta-RSI (1d, nur Long)",AFL,271.0,44.3,0.068,18.4,1.09,-18.8,0.234
+"tbiktag Delta-RSI (1d, nur Long)",AIR.DE,255.0,43.9,0.27,68.8,1.33,-23.2,0.901
+"tbiktag Delta-RSI (1d, nur Long)",AKAM,264.0,40.9,0.027,7.1,1.03,-42.2,0.284
+"tbiktag Delta-RSI (1d, nur Long)",ALGN,258.0,42.2,0.31,80.0,1.35,-41.1,1.162
+"tbiktag Delta-RSI (1d, nur Long)",ALV.DE,247.0,46.6,0.369,91.1,1.5,-26.4,0.555
+"tbiktag Delta-RSI (1d, nur Long)",AMD,255.0,40.0,0.356,90.7,1.38,-36.3,1.385
+"tbiktag Delta-RSI (1d, nur Long)",AME,254.0,51.2,0.288,73.2,1.4,-19.1,0.502
+"tbiktag Delta-RSI (1d, nur Long)",AMGN,256.0,48.4,0.359,91.9,1.52,-17.4,0.765
+"tbiktag Delta-RSI (1d, nur Long)",AMP,253.0,46.6,0.22,55.5,1.29,-20.7,0.541
+"tbiktag Delta-RSI (1d, nur Long)",ANET,140.0,48.6,0.583,81.6,1.82,-9.6,1.807
+"tbiktag Delta-RSI (1d, nur Long)",APO,174.0,46.6,0.405,70.5,1.57,-24.5,1.393
+"tbiktag Delta-RSI (1d, nur Long)",ATO,263.0,43.3,0.103,27.0,1.15,-18.1,0.261
+"tbiktag Delta-RSI (1d, nur Long)",AVY,271.0,41.3,0.065,17.6,1.08,-26.8,0.248
+"tbiktag Delta-RSI (1d, nur Long)",AWK,232.0,40.5,0.06,13.8,1.08,-17.4,0.079
+"tbiktag Delta-RSI (1d, nur Long)",AXON,252.0,44.8,0.268,67.7,1.33,-16.7,1.147
+"tbiktag Delta-RSI (1d, nur Long)",AZO,255.0,45.1,0.323,82.5,1.45,-20.6,0.768
+"tbiktag Delta-RSI (1d, nur Long)",BAC,256.0,43.0,0.138,35.3,1.16,-40.5,0.215
+"tbiktag Delta-RSI (1d, nur Long)",BAS.DE,257.0,46.7,0.139,35.8,1.19,-20.8,0.373
+"tbiktag Delta-RSI (1d, nur Long)",BAYN.DE,263.0,40.7,0.066,17.4,1.08,-63.8,0.429
+"tbiktag Delta-RSI (1d, nur Long)",BE,93.0,37.6,0.627,58.3,1.73,-13.2,5.112
+"tbiktag Delta-RSI (1d, nur Long)",BEI.DE,272.0,42.3,-0.056,-15.2,0.93,-50.3,-0.056
+"tbiktag Delta-RSI (1d, nur Long)",BF-B,259.0,47.9,0.258,66.9,1.35,-25.1,0.546
+"tbiktag Delta-RSI (1d, nur Long)",BIIB,246.0,42.3,0.202,49.8,1.23,-49.6,0.417
+"tbiktag Delta-RSI (1d, nur Long)",BLK,271.0,45.0,0.212,57.4,1.27,-30.3,0.469
+"tbiktag Delta-RSI (1d, nur Long)",BMW.DE,267.0,41.2,-0.003,-0.8,1.0,-51.6,-0.007
+"tbiktag Delta-RSI (1d, nur Long)",BNR.DE,204.0,39.2,-0.023,-4.7,0.97,-28.3,0.088
+"tbiktag Delta-RSI (1d, nur Long)",BNY,269.0,44.2,0.095,25.6,1.13,-33.0,0.097
+"tbiktag Delta-RSI (1d, nur Long)",BRO,255.0,44.7,0.381,97.2,1.54,-30.0,0.677
+"tbiktag Delta-RSI (1d, nur Long)",C,257.0,43.2,0.082,21.0,1.09,-37.3,0.093
+"tbiktag Delta-RSI (1d, nur Long)",CBK.DE,256.0,44.5,0.284,72.8,1.38,-47.9,0.7
+"tbiktag Delta-RSI (1d, nur Long)",CCL,261.0,45.6,0.043,11.1,1.05,-31.3,0.711
+"tbiktag Delta-RSI (1d, nur Long)",CEG,51.0,52.9,0.603,30.7,1.92,-11.2,2.268
+"tbiktag Delta-RSI (1d, nur Long)",CF,239.0,45.2,0.314,74.9,1.39,-15.6,0.997
+"tbiktag Delta-RSI (1d, nur Long)",CFG,137.0,43.1,0.04,5.5,1.05,-21.9,0.329
+"tbiktag Delta-RSI (1d, nur Long)",CHD,282.0,42.2,0.128,36.1,1.17,-20.6,0.22
+"tbiktag Delta-RSI (1d, nur Long)",CINF,261.0,46.0,0.075,19.7,1.1,-24.7,0.369
+"tbiktag Delta-RSI (1d, nur Long)",CMI,258.0,43.4,0.257,66.3,1.34,-21.6,0.474
+"tbiktag Delta-RSI (1d, nur Long)",CNC,272.0,42.6,0.039,10.6,1.04,-38.8,0.178
+"tbiktag Delta-RSI (1d, nur Long)",COF,274.0,40.1,-0.091,-24.9,0.89,-61.3,-0.544
+"tbiktag Delta-RSI (1d, nur Long)",CON.DE,258.0,47.3,0.027,6.9,1.03,-35.3,0.057
+"tbiktag Delta-RSI (1d, nur Long)",COST,267.0,47.2,0.346,92.5,1.48,-13.4,0.58
+"tbiktag Delta-RSI (1d, nur Long)",CPAY,183.0,52.5,0.257,47.0,1.34,-16.3,0.677
+"tbiktag Delta-RSI (1d, nur Long)",CSX,274.0,42.7,0.121,33.2,1.15,-29.4,0.39
+"tbiktag Delta-RSI (1d, nur Long)",CTSH,265.0,41.9,-0.002,-0.5,1.0,-29.2,0.165
+"tbiktag Delta-RSI (1d, nur Long)",CVS,259.0,46.7,0.009,2.4,1.01,-31.9,-0.071
+"tbiktag Delta-RSI (1d, nur Long)",DASH,67.0,44.8,0.174,11.6,1.23,-20.5,0.052
+"tbiktag Delta-RSI (1d, nur Long)",DB1.DE,272.0,44.1,0.025,6.8,1.03,-29.4,0.09
+"tbiktag Delta-RSI (1d, nur Long)",DBK.DE,257.0,41.6,0.128,32.9,1.16,-40.2,0.538
+"tbiktag Delta-RSI (1d, nur Long)",DD,255.0,46.7,0.13,33.2,1.17,-25.1,0.691
+"tbiktag Delta-RSI (1d, nur Long)",DDOG,84.0,41.7,0.303,25.4,1.33,-14.9,2.132
+"tbiktag Delta-RSI (1d, nur Long)",DELL,121.0,49.6,0.491,59.5,1.77,-17.1,1.514
+"tbiktag Delta-RSI (1d, nur Long)",DGX,257.0,49.4,0.167,42.9,1.22,-20.5,0.622
+"tbiktag Delta-RSI (1d, nur Long)",DHL.DE,280.0,41.4,-0.088,-24.7,0.9,-44.1,-0.129
+"tbiktag Delta-RSI (1d, nur Long)",DHR,263.0,41.4,0.089,23.4,1.11,-30.3,0.288
+"tbiktag Delta-RSI (1d, nur Long)",DLTR,276.0,40.6,-0.016,-4.5,0.98,-33.1,0.029
+"tbiktag Delta-RSI (1d, nur Long)",DPZ,270.0,40.7,0.314,84.7,1.42,-27.2,0.741
+"tbiktag Delta-RSI (1d, nur Long)",DTE.DE,263.0,41.8,0.118,31.2,1.15,-34.0,0.168
+"tbiktag Delta-RSI (1d, nur Long)",DTG.DE,62.0,43.5,0.245,15.2,1.31,-14.9,0.673
+"tbiktag Delta-RSI (1d, nur Long)",DVA,251.0,43.4,0.266,66.8,1.31,-25.3,0.714
+"tbiktag Delta-RSI (1d, nur Long)",DVN,261.0,40.2,0.033,8.6,1.04,-24.3,0.331
+"tbiktag Delta-RSI (1d, nur Long)",ED,253.0,47.0,0.214,54.1,1.3,-21.1,0.343
+"tbiktag Delta-RSI (1d, nur Long)",EL,275.0,42.5,0.121,33.3,1.15,-25.2,0.353
+"tbiktag Delta-RSI (1d, nur Long)",ELV,267.0,43.8,0.036,9.5,1.04,-37.2,0.192
+"tbiktag Delta-RSI (1d, nur Long)",EMR,264.0,43.6,0.104,27.4,1.13,-32.7,0.277
+"tbiktag Delta-RSI (1d, nur Long)",ENR.DE,74.0,48.6,0.124,9.2,1.14,-24.5,0.851
+"tbiktag Delta-RSI (1d, nur Long)",EOAN.DE,266.0,43.6,0.02,5.3,1.02,-42.1,0.058
+"tbiktag Delta-RSI (1d, nur Long)",EQIX,265.0,44.2,0.005,1.3,1.01,-33.7,0.07
+"tbiktag Delta-RSI (1d, nur Long)",EQT,263.0,43.0,0.006,1.6,1.01,-35.2,0.369
+"tbiktag Delta-RSI (1d, nur Long)",EW,257.0,42.8,0.384,98.7,1.53,-26.5,0.916
+"tbiktag Delta-RSI (1d, nur Long)",EXC,260.0,42.3,0.086,22.5,1.11,-36.2,0.157
+"tbiktag Delta-RSI (1d, nur Long)",FICO,265.0,42.3,0.251,66.5,1.33,-20.9,0.613
+"tbiktag Delta-RSI (1d, nur Long)",FISV,258.0,44.6,0.146,37.7,1.19,-38.5,0.151
+"tbiktag Delta-RSI (1d, nur Long)",FITB,263.0,44.1,-0.037,-9.6,0.96,-48.0,-0.056
+"tbiktag Delta-RSI (1d, nur Long)",FIX,255.0,43.1,0.33,84.3,1.49,-17.6,0.995
+"tbiktag Delta-RSI (1d, nur Long)",FME.DE,254.0,41.7,0.084,21.3,1.09,-42.4,0.25
+"tbiktag Delta-RSI (1d, nur Long)",FOXA,88.0,45.5,0.101,8.9,1.12,-13.8,0.269
+"tbiktag Delta-RSI (1d, nur Long)",FRE.DE,268.0,42.5,0.161,43.1,1.22,-41.8,0.402
+"tbiktag Delta-RSI (1d, nur Long)",FTV,119.0,37.0,-0.078,-9.2,0.92,-28.2,-0.047
+"tbiktag Delta-RSI (1d, nur Long)",G1A.DE,260.0,46.9,0.176,45.7,1.23,-38.6,0.554
+"tbiktag Delta-RSI (1d, nur Long)",G24.DE,136.0,39.7,-0.115,-15.6,0.87,-33.8,-0.165
+"tbiktag Delta-RSI (1d, nur Long)",GD,258.0,46.9,0.154,39.7,1.21,-27.4,0.341
+"tbiktag Delta-RSI (1d, nur Long)",GL,279.0,41.2,0.025,6.9,1.04,-25.1,0.294
+"tbiktag Delta-RSI (1d, nur Long)",GOOG,268.0,45.1,0.331,88.8,1.43,-16.2,0.609
+"tbiktag Delta-RSI (1d, nur Long)",GOOGL,268.0,44.4,0.31,83.1,1.42,-15.9,0.592
+"tbiktag Delta-RSI (1d, nur Long)",HEI.DE,260.0,44.2,0.094,24.4,1.12,-29.7,0.408
+"tbiktag Delta-RSI (1d, nur Long)",HEN3.DE,257.0,40.9,0.018,4.5,1.02,-43.7,0.063
+"tbiktag Delta-RSI (1d, nur Long)",HNR1.DE,279.0,44.4,-0.024,-6.8,0.97,-29.2,-0.189
+"tbiktag Delta-RSI (1d, nur Long)",HPE,130.0,46.9,0.337,43.8,1.44,-19.5,1.152
+"tbiktag Delta-RSI (1d, nur Long)",IBKR,229.0,44.5,0.276,63.3,1.4,-20.2,0.505
+"tbiktag Delta-RSI (1d, nur Long)",IBM,260.0,42.7,0.31,80.5,1.4,-21.4,0.58
+"tbiktag Delta-RSI (1d, nur Long)",ICE,247.0,47.0,0.301,74.3,1.43,-10.9,0.609
+"tbiktag Delta-RSI (1d, nur Long)",IEX,258.0,44.6,0.183,47.2,1.23,-27.5,0.403
+"tbiktag Delta-RSI (1d, nur Long)",IFF,259.0,45.2,0.126,32.7,1.16,-23.6,0.275
+"tbiktag Delta-RSI (1d, nur Long)",IFX.DE,255.0,47.8,0.296,75.4,1.4,-15.9,1.43
+"tbiktag Delta-RSI (1d, nur Long)",IR,107.0,42.1,0.224,23.9,1.31,-21.6,0.912
+"tbiktag Delta-RSI (1d, nur Long)",IRM,257.0,43.2,0.131,33.7,1.16,-29.0,0.311
+"tbiktag Delta-RSI (1d, nur Long)",ITW,262.0,46.6,0.254,66.6,1.35,-15.9,0.511
+"tbiktag Delta-RSI (1d, nur Long)",JBHT,261.0,41.4,0.177,46.1,1.23,-17.5,0.557
+"tbiktag Delta-RSI (1d, nur Long)",JNJ,254.0,43.3,0.262,66.6,1.37,-21.4,0.293
+"tbiktag Delta-RSI (1d, nur Long)",JPM,255.0,48.2,0.38,96.8,1.58,-18.6,0.88
+"tbiktag Delta-RSI (1d, nur Long)",KEYS,146.0,45.2,0.268,39.2,1.32,-17.9,0.746
+"tbiktag Delta-RSI (1d, nur Long)",KLAC,271.0,44.6,0.257,69.8,1.35,-35.2,0.888
+"tbiktag Delta-RSI (1d, nur Long)",KMI,207.0,35.7,-0.25,-51.6,0.71,-72.2,-0.575
+"tbiktag Delta-RSI (1d, nur Long)",KO,275.0,40.4,0.043,11.9,1.06,-28.4,-0.004
+"tbiktag Delta-RSI (1d, nur Long)",LEN,272.0,39.0,-0.092,-25.1,0.89,-39.3,-0.165
+"tbiktag Delta-RSI (1d, nur Long)",LIN,274.0,45.6,0.011,2.9,1.01,-23.6,0.03
+"tbiktag Delta-RSI (1d, nur Long)",LNT,268.0,42.5,0.146,39.1,1.2,-17.1,0.235
+"tbiktag Delta-RSI (1d, nur Long)",LYV,240.0,47.5,0.329,79.1,1.43,-25.4,0.886
+"tbiktag Delta-RSI (1d, nur Long)",MAA,271.0,47.2,0.068,18.5,1.1,-29.7,-0.14
+"tbiktag Delta-RSI (1d, nur Long)",MAR,261.0,46.4,0.271,70.8,1.37,-29.0,0.573
+"tbiktag Delta-RSI (1d, nur Long)",MBG.DE,259.0,43.2,0.107,27.6,1.13,-29.0,0.356
+"tbiktag Delta-RSI (1d, nur Long)",MCD,268.0,42.9,0.085,22.7,1.12,-28.4,0.249
+"tbiktag Delta-RSI (1d, nur Long)",MDLZ,259.0,44.4,0.098,25.3,1.12,-28.7,0.196
+"tbiktag Delta-RSI (1d, nur Long)",MDT,265.0,44.5,0.037,9.8,1.05,-35.1,-0.009
+"tbiktag Delta-RSI (1d, nur Long)",MGM,260.0,40.0,0.09,23.4,1.11,-38.1,-0.035
+"tbiktag Delta-RSI (1d, nur Long)",MMM,267.0,43.1,0.093,24.7,1.11,-27.7,0.234
+"tbiktag Delta-RSI (1d, nur Long)",MO,263.0,49.0,0.029,7.7,1.03,-52.6,-0.054
+"tbiktag Delta-RSI (1d, nur Long)",MOS,259.0,39.0,-0.088,-22.7,0.91,-58.0,0.215
+"tbiktag Delta-RSI (1d, nur Long)",MPWR,278.0,46.0,0.176,49.0,1.26,-36.4,0.853
+"tbiktag Delta-RSI (1d, nur Long)",MRK.DE,273.0,44.3,0.146,40.0,1.18,-23.9,0.373
+"tbiktag Delta-RSI (1d, nur Long)",MRVL,262.0,43.1,0.112,29.4,1.13,-30.2,0.352
+"tbiktag Delta-RSI (1d, nur Long)",MSCI,224.0,47.8,0.349,78.2,1.46,-17.0,0.624
+"tbiktag Delta-RSI (1d, nur Long)",MTB,256.0,48.4,0.112,28.6,1.15,-34.3,0.323
+"tbiktag Delta-RSI (1d, nur Long)",MTD,251.0,45.8,0.396,99.4,1.52,-15.6,0.809
+"tbiktag Delta-RSI (1d, nur Long)",MTX.DE,265.0,44.9,0.044,11.6,1.05,-25.3,0.078
+"tbiktag Delta-RSI (1d, nur Long)",MUV2.DE,269.0,44.6,0.117,31.6,1.14,-32.5,0.268
+"tbiktag Delta-RSI (1d, nur Long)",NKE,261.0,40.6,-0.071,-18.4,0.92,-54.6,-0.049
+"tbiktag Delta-RSI (1d, nur Long)",NUE,262.0,39.7,0.152,39.9,1.19,-25.3,0.779
+"tbiktag Delta-RSI (1d, nur Long)",NVDA,259.0,45.6,0.38,98.3,1.48,-24.6,0.99
+"tbiktag Delta-RSI (1d, nur Long)",NWS,145.0,44.8,0.172,24.9,1.22,-20.1,0.471
+"tbiktag Delta-RSI (1d, nur Long)",NWSA,156.0,44.9,0.008,1.2,1.01,-23.1,0.067
+"tbiktag Delta-RSI (1d, nur Long)",O,259.0,48.6,0.279,72.3,1.42,-15.6,0.46
+"tbiktag Delta-RSI (1d, nur Long)",OXY,265.0,41.1,-0.025,-6.6,0.97,-35.9,0.015
+"tbiktag Delta-RSI (1d, nur Long)",P,126.0,43.7,0.478,60.3,1.54,-12.3,1.764
+"tbiktag Delta-RSI (1d, nur Long)",PAH3.DE,215.0,35.3,-0.205,-44.0,0.79,-58.1,-0.525
+"tbiktag Delta-RSI (1d, nur Long)",PCAR,252.0,40.9,0.19,47.9,1.26,-20.9,0.481
+"tbiktag Delta-RSI (1d, nur Long)",PCG,268.0,39.9,-0.1,-26.9,0.89,-54.5,0.079
+"tbiktag Delta-RSI (1d, nur Long)",PFE,256.0,38.3,0.038,9.6,1.05,-26.3,0.044
+"tbiktag Delta-RSI (1d, nur Long)",PH,263.0,45.6,0.24,63.1,1.33,-30.7,0.605
+"tbiktag Delta-RSI (1d, nur Long)",PLD,268.0,44.8,0.125,33.6,1.16,-19.2,0.161
+"tbiktag Delta-RSI (1d, nur Long)",PODD,236.0,39.4,0.078,18.4,1.11,-17.9,0.68
+"tbiktag Delta-RSI (1d, nur Long)",PPG,275.0,39.3,-0.039,-10.7,0.95,-38.6,0.106
+"tbiktag Delta-RSI (1d, nur Long)",PSA,248.0,44.0,0.287,71.3,1.38,-24.7,0.34
+"tbiktag Delta-RSI (1d, nur Long)",PSX,170.0,45.9,0.234,39.9,1.29,-22.4,0.842
+"tbiktag Delta-RSI (1d, nur Long)",Q,9.0,22.2,-0.767,-6.9,0.35,-10.6,-3.697
+"tbiktag Delta-RSI (1d, nur Long)",QCOM,261.0,41.4,0.081,21.2,1.09,-44.2,0.044
+"tbiktag Delta-RSI (1d, nur Long)",QIA.DE,256.0,42.2,0.245,62.6,1.32,-28.0,0.573
+"tbiktag Delta-RSI (1d, nur Long)",REG,274.0,36.9,-0.039,-10.8,0.95,-47.4,-0.104
+"tbiktag Delta-RSI (1d, nur Long)",REGN,260.0,42.3,0.321,83.4,1.45,-29.3,1.312
+"tbiktag Delta-RSI (1d, nur Long)",RHM.DE,269.0,40.9,-0.048,-13.0,0.95,-53.0,-0.435
+"tbiktag Delta-RSI (1d, nur Long)",RL,254.0,40.9,0.093,23.7,1.1,-41.5,0.299
+"tbiktag Delta-RSI (1d, nur Long)",ROL,262.0,45.4,0.239,62.7,1.31,-20.8,0.455
+"tbiktag Delta-RSI (1d, nur Long)",ROST,268.0,42.9,0.146,39.1,1.19,-20.7,0.38
+"tbiktag Delta-RSI (1d, nur Long)",RWE.DE,262.0,40.8,0.068,17.9,1.08,-32.1,0.267
+"tbiktag Delta-RSI (1d, nur Long)",SAP.DE,255.0,46.7,0.253,64.5,1.33,-20.1,0.64
+"tbiktag Delta-RSI (1d, nur Long)",SBAC,270.0,44.8,0.088,23.8,1.12,-22.0,0.198
+"tbiktag Delta-RSI (1d, nur Long)",SHL.DE,108.0,38.9,-0.188,-20.3,0.78,-37.1,-0.288
+"tbiktag Delta-RSI (1d, nur Long)",SHW,275.0,41.8,0.008,2.1,1.01,-36.0,0.047
+"tbiktag Delta-RSI (1d, nur Long)",SIE.DE,263.0,46.8,0.009,2.3,1.01,-36.0,0.183
+"tbiktag Delta-RSI (1d, nur Long)",SLB,251.0,41.4,0.119,29.9,1.15,-26.8,0.233
+"tbiktag Delta-RSI (1d, nur Long)",SNA,271.0,42.8,0.196,53.0,1.25,-34.8,0.563
+"tbiktag Delta-RSI (1d, nur Long)",SO,276.0,44.6,0.017,4.6,1.02,-19.9,0.004
+"tbiktag Delta-RSI (1d, nur Long)",STE,260.0,44.2,0.22,57.1,1.29,-21.0,0.553
+"tbiktag Delta-RSI (1d, nur Long)",SY1.DE,249.0,41.4,-0.126,-31.3,0.84,-40.5,-0.451
+"tbiktag Delta-RSI (1d, nur Long)",SYK,252.0,45.2,0.103,25.9,1.13,-17.1,0.277
+"tbiktag Delta-RSI (1d, nur Long)",T,255.0,38.4,0.071,18.1,1.09,-24.3,0.025
+"tbiktag Delta-RSI (1d, nur Long)",TEL,224.0,43.3,0.186,41.7,1.24,-21.6,0.479
+"tbiktag Delta-RSI (1d, nur Long)",TER,264.0,44.7,0.232,61.2,1.31,-27.0,0.701
+"tbiktag Delta-RSI (1d, nur Long)",TFC,261.0,47.9,0.165,43.0,1.23,-18.6,0.594
+"tbiktag Delta-RSI (1d, nur Long)",TGT,278.0,38.5,-0.046,-12.7,0.95,-44.9,-0.063
+"tbiktag Delta-RSI (1d, nur Long)",TJX,279.0,45.5,0.183,50.9,1.29,-20.6,0.366
+"tbiktag Delta-RSI (1d, nur Long)",TPR,264.0,44.3,0.017,4.5,1.02,-50.4,0.336
+"tbiktag Delta-RSI (1d, nur Long)",TRMB,261.0,44.1,0.257,67.0,1.3,-27.0,0.73
+"tbiktag Delta-RSI (1d, nur Long)",TRV,278.0,42.4,0.077,21.4,1.09,-35.3,0.2
+"tbiktag Delta-RSI (1d, nur Long)",TSCO,266.0,42.5,0.071,18.8,1.09,-36.4,0.512
+"tbiktag Delta-RSI (1d, nur Long)",TSLA,196.0,42.9,0.605,118.5,1.79,-23.3,2.69
+"tbiktag Delta-RSI (1d, nur Long)",TSN,261.0,43.7,0.187,48.9,1.23,-33.9,0.253
+"tbiktag Delta-RSI (1d, nur Long)",TWLO,128.0,39.1,-0.06,-7.7,0.94,-32.8,-0.623
+"tbiktag Delta-RSI (1d, nur Long)",TXT,266.0,43.6,0.099,26.4,1.13,-17.5,0.403
+"tbiktag Delta-RSI (1d, nur Long)",UAL,243.0,45.3,0.192,46.7,1.23,-28.6,1.404
+"tbiktag Delta-RSI (1d, nur Long)",UBER,81.0,45.7,0.273,22.1,1.35,-14.2,1.279
+"tbiktag Delta-RSI (1d, nur Long)",UHS,259.0,43.2,0.042,11.0,1.05,-36.7,0.203
+"tbiktag Delta-RSI (1d, nur Long)",UNP,267.0,43.8,0.143,38.3,1.18,-32.5,0.357
+"tbiktag Delta-RSI (1d, nur Long)",URI,249.0,50.6,0.47,117.0,1.59,-16.8,1.869
+"tbiktag Delta-RSI (1d, nur Long)",V,234.0,44.0,0.061,14.3,1.08,-21.9,0.058
+"tbiktag Delta-RSI (1d, nur Long)",VNA.DE,143.0,44.8,0.25,35.7,1.33,-16.3,0.511
+"tbiktag Delta-RSI (1d, nur Long)",VOW3.DE,261.0,46.4,0.222,57.9,1.28,-30.9,0.387
+"tbiktag Delta-RSI (1d, nur Long)",VRSK,208.0,48.1,0.25,52.1,1.37,-16.2,0.497
+"tbiktag Delta-RSI (1d, nur Long)",VRT,104.0,50.0,0.352,36.6,1.49,-16.1,1.115
+"tbiktag Delta-RSI (1d, nur Long)",VST,126.0,41.3,0.229,28.9,1.32,-17.5,0.854
+"tbiktag Delta-RSI (1d, nur Long)",WY,246.0,43.5,0.06,14.8,1.07,-24.6,0.087
+"tbiktag Delta-RSI (1d, nur Long)",XOM,266.0,43.6,0.085,22.6,1.11,-37.6,0.011
+"tbiktag Delta-RSI (1d, nur Long)",XYZ,124.0,45.2,0.357,44.3,1.49,-19.7,1.129
+"tbiktag Delta-RSI (1d, nur Long)",ZAL.DE,140.0,45.0,0.208,29.1,1.29,-25.4,1.084
+"tbiktag Delta-RSI (1d, nur Long)",ZBRA,262.0,41.6,0.112,29.5,1.12,-29.4,0.375

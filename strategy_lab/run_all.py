@@ -364,7 +364,7 @@ def main():
     df["_t"] = pd.to_datetime(df.entry_time, utc=True, format="mixed")
     df = df.sort_values(["strategy", "_t"], kind="stable").drop(columns="_t").reset_index(drop=True)
     os.makedirs(RESULTS, exist_ok=True)
-    df.to_csv(os.path.join(RESULTS, "trades.csv"), index=False)
+    df.to_csv(os.path.join(RESULTS, "trades.csv.gz"), index=False)  # gzip: Datei sonst > 100 MB (GitHub-Grenze)
 
     rows = []
     for name, g in df.groupby("strategy", sort=False):

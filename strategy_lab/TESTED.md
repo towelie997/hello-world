@@ -71,3 +71,13 @@ Format: Datum | Quelle | ID/Link | Titel | Ergebnis
 | 2026-11-29 | TradingView | GKgxKjlC | TradeChartist – Bollinger Bands Breakout Strategy | getestet, PF 1,18 / 1,04 (L/S), 2,16 / 1,74 nur Long; Vergleich Kurs kreuzt SMA55 1,11 / 1,02 bzw. 1,69 / 1,47; Zufall 1,99; nicht robust, kein Stop |
 | 2026-11-29 | StockCharts ChartSchool | cvr3-vix-market-timing | Connors/Landry – CVR3 VIX Market Timing | getestet, PF 1,00 / 1,01 (VIX-Ausstieg), 0,97 / 1,01 (3 Tage), 1,09 / 1,08 nur Long; Vergleich 10-%-Regel 0,99 / 0,99; nicht robust, kein Stop |
 | 2026-11-29 | StockCharts ChartSchool | the-last-stochastic-technique | The Last Stochastic Technique | getestet, PF 1,04 / 1,02 (L/S), 1,90 / 1,67 nur Long; Vergleich Stochastik(39) kreuzt 50 1,09 / 1,01 bzw. 1,59 / 1,41; nicht robust, kein Stop |
+| 2026-12-06 | YouTube | rf_EQvubKlk | – | offen, Transkript-Abruf in dieser Umgebung blockiert |
+| 2026-12-06 | YouTube | 9JEmsSItdt4 | – | offen, Transkript-Abruf in dieser Umgebung blockiert |
+| 2026-12-06 | YouTube | 7JqyrSiQGFI | – | offen, Transkript-Abruf in dieser Umgebung blockiert |
+| 2026-12-06 | YouTube | sUcvpDSsQz0 | – | offen, Transkript-Abruf in dieser Umgebung blockiert |
+| 2026-12-06 | YouTube | QD4SmvOR350 | – | offen, Transkript-Abruf in dieser Umgebung blockiert |
+| 2026-12-06 | TradingView | ezSBm5MS | WunderTrading – Keltner Channel - Trend Based Strategy | getestet, PF 1,18 / 1,33 (26 / 200, nur Long); Vergleich nur Keltner-Ausbruch 1,17 / 1,32; nicht robust, Stop nur auf Schlusskurs |
+| 2026-12-06 | TradingView | oIHW2xG2 | tbiktag – Delta-RSI Oscillator Strategy | getestet, PF 0,95 / 0,93 (L/S), 1,29 / 1,18 nur Long; Vergleich lineare RSI-Steigung 1,01 / 1,00 bzw. 1,49 / 1,38; nicht robust, kein Stop |
+| 2026-12-06 | TradingView | hyYvFjux | millerrh – Donchian Breakout | übersprungen, entspricht Turtle 20/10 (Q1O23zJP, schon getestet) |
+| 2026-12-06 | StockCharts ChartSchool | macd-zero-line-crosses-with-swing-points | MACD Zero Line Crosses With Swing Points | getestet, PF 0,96 / 0,95 (L/S), 1,45 / 1,26 nur Long; Vergleich reines MACD-Nullkreuz 1,17 / 1,02 bzw. 1,89 / 1,55; nicht robust |
+| 2026-12-06 | StockCharts ChartSchool | fabers-sector-rotation-trading-strategy | Faber's Sector Rotation Trading Strategy | getestet, PF 2,17 (9 Sektor-ETFs); Vergleich alle Sektoren mit SPY-Filter 4,73; Zufall 1,89 / 4,10; nicht robust, kein Stop |

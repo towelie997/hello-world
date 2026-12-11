@@ -1,4 +1,4 @@
-"""Robustheits-Prüfung für alle Strategien in results/trades.csv.
+"""Robustheits-Prüfung für alle Strategien in results/trades.csv.gz.
 
 Grundsatz: Kein einzelner, von Hand gewählter Zeitraum darf das Urteil bestimmen.
 Darum gibt es keine feste Trennung in "Entwicklung" und "Test", sondern:
@@ -20,7 +20,7 @@ Darum gibt es keine feste Trennung in "Entwicklung" und "Test", sondern:
    letzten 5 Kalenderjahre, Anteil positiver Jahre mit Gewichtung nach Alter
    (letzte 5 Jahre x3, die 8 Jahre davor x2, ältere x1) und ein Hinweis, wenn die
    Strategie zuletzt klar schwächer ist (PF letzte 5 Jahre <= 1 oder < 80 % des
-   Gesamt-PF). Die Jahre zählen relativ zum jüngsten Trade-Jahr in trades.csv.
+   Gesamt-PF). Die Jahre zählen relativ zum jüngsten Trade-Jahr in trades.csv.gz.
 
 Urteil "robust" (Kriterien vorab festgelegt, nicht nachträglich angepasst):
   a) Zufallstest: Holm-korrigiertes p < 0,05
@@ -176,7 +176,7 @@ def analyze(name: str, g: pd.DataFrame, bear: pd.Series, rng, last_year: int) ->
     return row
 
 
-def main(src: str = "trades.csv", dst: str = "robustness.csv"):
+def main(src: str = "trades.csv.gz", dst: str = "robustness.csv"):
     """src/dst relativ zu results/ (großer Test: big/trades.csv.gz -> big/robustness.csv)."""
     df = read_trades(os.path.join(RESULTS, src))
     rng = np.random.default_rng(SEED)
