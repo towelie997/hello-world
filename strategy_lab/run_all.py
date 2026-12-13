@@ -13,7 +13,8 @@ from dataclasses import asdict
 import pandas as pd
 
 from .engine import DEFAULT_COST, make_trade, summarize
-from .strategies import (keltner_wt, delta_rsi, macd_zero_swing, faber_sectors,
+from .strategies import (ichimoku_mizuki, philakone55, davin_pullback, trend_quant,
+                         keltner_wt, delta_rsi, macd_zero_swing, faber_sectors,
                          bb_breakout_tc, cvr3_vix, last_stochastic, sr_trend,
                          ha_psar, nr7, pre_holiday, tradedots_breakout,
                          chartart_stoch_rsi, macd_reloaded, six_month_macd, slope_performance,
@@ -184,6 +185,18 @@ VIDEOS = {
     "Vergleich: reines MACD-Nullkreuz (1d, nur Long)": ("–", "", "Tageskerzen seit 2005"),
     "Faber Sektor-Rotation Top 3 (1M)": ("StockCharts ChartSchool (Faber)", "https://chartschool.stockcharts.com/table-of-contents/trading-strategies-and-models/trading-strategies/fabers-sector-rotation-trading-strategy", "9 Sektor-ETFs, Monatsschluss seit 2005"),
     "Vergleich: alle Sektoren mit SPY-Filter (1M)": ("–", "", "9 Sektor-ETFs, Monatsschluss seit 2005"),
+    "Mizuki32 Ichimoku Basic (1d)": ("TradingView: Mizuki32", "https://www.tradingview.com/script/XZcsLIEW-Ichimoku-Kinko-Hyo-Basic-Strategy/", "Tageskerzen seit 2005"),
+    "Vergleich: nur Tenkan/Kijun-Kreuz (1d)": ("–", "", "Tageskerzen seit 2005"),
+    "Philakone 55 EMA (1d)": ("TradingView: prosum_solutions", "https://www.tradingview.com/script/tOKp5kg4-Philakone-55-EMA-Swing-Trading-Strategy/", "Tageskerzen seit 2005"),
+    "Vergleich: jedes EMA21/55-Kreuz (1d)": ("–", "", "Tageskerzen seit 2005"),
+    "Mizuki32 Ichimoku Basic (1d, nur Long)": ("TradingView: Mizuki32", "https://www.tradingview.com/script/XZcsLIEW-Ichimoku-Kinko-Hyo-Basic-Strategy/", "Tageskerzen seit 2005"),
+    "Vergleich: nur Tenkan/Kijun-Kreuz (1d, nur Long)": ("–", "", "Tageskerzen seit 2005"),
+    "Philakone 55 EMA (1d, nur Long)": ("TradingView: prosum_solutions", "https://www.tradingview.com/script/tOKp5kg4-Philakone-55-EMA-Swing-Trading-Strategy/", "Tageskerzen seit 2005"),
+    "Vergleich: jedes EMA21/55-Kreuz (1d, nur Long)": ("–", "", "Tageskerzen seit 2005"),
+    "Davin 10/200 Pullback + Dip (1d)": ("TradingView: Gold_D_Roger", "https://www.tradingview.com/script/Gkib6KgL-Davin-s-10-200MA-Pullback-on-SPY-Strategy-v2-0/", "Tageskerzen seit 2005"),
+    "Vergleich: 10/200-Rücksetzer ohne Dip-Kauf (1d)": ("–", "", "Tageskerzen seit 2005"),
+    "ChartSchool Trend-Quantifizierung 4×PPO (1d)": ("StockCharts ChartSchool", "https://chartschool.stockcharts.com/table-of-contents/trading-strategies-and-models/trading-strategies/trend-quantification-and-asset-allocation", "Tageskerzen seit 2005"),
+    "Vergleich: nur EMA50 über EMA200 (1d)": ("–", "", "Tageskerzen seit 2005"),
 }
 
 
@@ -349,6 +362,18 @@ def main():
         ("Vergleich MACD0 Long", lambda: macd_zero_swing.run(SWING, baseline=True, shorts=False)),
         ("Faber", lambda: faber_sectors.run()),
         ("Vergleich Faber", lambda: faber_sectors.run(baseline=True)),
+        ("Ichimoku Mizuki", lambda: ichimoku_mizuki.run(SWING)),
+        ("Ichimoku Mizuki Long", lambda: ichimoku_mizuki.run(SWING, shorts=False)),
+        ("Vergleich Ichimoku TK", lambda: ichimoku_mizuki.run(SWING, baseline=True)),
+        ("Vergleich Ichimoku TK Long", lambda: ichimoku_mizuki.run(SWING, baseline=True, shorts=False)),
+        ("Philakone55", lambda: philakone55.run(SWING)),
+        ("Philakone55 Long", lambda: philakone55.run(SWING, shorts=False)),
+        ("Vergleich Philakone55", lambda: philakone55.run(SWING, baseline=True)),
+        ("Vergleich Philakone55 Long", lambda: philakone55.run(SWING, baseline=True, shorts=False)),
+        ("Davin Pullback", lambda: davin_pullback.run(SWING)),
+        ("Vergleich Davin Pullback", lambda: davin_pullback.run(SWING, baseline=True)),
+        ("TrendQuant", lambda: trend_quant.run(SWING)),
+        ("Vergleich TrendQuant", lambda: trend_quant.run(SWING, baseline=True)),
         ("DataTrader 30m", lambda: dt_stoch_rsi_macd.run(FOREX_WIDE, "30m", "60d")),
         ("DataTrader 1h", lambda: dt_stoch_rsi_macd.run(FOREX_WIDE, "1h", "730d")),
         ("Vergleich DT 30m", lambda: dt_stoch_rsi_macd.run(FOREX_WIDE, "30m", "60d", baseline=True)),

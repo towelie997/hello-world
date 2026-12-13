@@ -27,7 +27,8 @@ from . import momentum_filter, robustness
 from .engine import summarize
 from .tradestore import read_trades, write_trades
 from .run_all import RESULTS, VIDEOS
-from .strategies import (keltner_wt, delta_rsi, macd_zero_swing, faber_sectors,
+from .strategies import (ichimoku_mizuki, philakone55, davin_pullback, trend_quant,
+                         keltner_wt, delta_rsi, macd_zero_swing, faber_sectors,
                          bb_breakout_tc, cvr3_vix, last_stochastic, sr_trend,
                          ha_psar, nr7, pre_holiday, tradedots_breakout,
                          chartart_stoch_rsi, macd_reloaded, six_month_macd, slope_performance,
@@ -166,6 +167,18 @@ def jobs_for(U):
         ("MACD0 Swing Long", lambda: macd_zero_swing.run(U, shorts=False)),
         ("Vergleich MACD0", lambda: macd_zero_swing.run(U, baseline=True)),
         ("Vergleich MACD0 Long", lambda: macd_zero_swing.run(U, baseline=True, shorts=False)),
+        ("Ichimoku Mizuki", lambda: ichimoku_mizuki.run(U)),
+        ("Ichimoku Mizuki Long", lambda: ichimoku_mizuki.run(U, shorts=False)),
+        ("Vergleich Ichimoku TK", lambda: ichimoku_mizuki.run(U, baseline=True)),
+        ("Vergleich Ichimoku TK Long", lambda: ichimoku_mizuki.run(U, baseline=True, shorts=False)),
+        ("Philakone55", lambda: philakone55.run(U)),
+        ("Philakone55 Long", lambda: philakone55.run(U, shorts=False)),
+        ("Vergleich Philakone55", lambda: philakone55.run(U, baseline=True)),
+        ("Vergleich Philakone55 Long", lambda: philakone55.run(U, baseline=True, shorts=False)),
+        ("Davin Pullback", lambda: davin_pullback.run(U)),
+        ("Vergleich Davin Pullback", lambda: davin_pullback.run(U, baseline=True)),
+        ("TrendQuant", lambda: trend_quant.run(U)),
+        ("Vergleich TrendQuant", lambda: trend_quant.run(U, baseline=True)),
     ]
 
 
