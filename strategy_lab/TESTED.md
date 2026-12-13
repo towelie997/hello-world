@@ -81,3 +81,12 @@ Format: Datum | Quelle | ID/Link | Titel | Ergebnis
 | 2026-12-06 | TradingView | hyYvFjux | millerrh – Donchian Breakout | übersprungen, entspricht Turtle 20/10 (Q1O23zJP, schon getestet) |
 | 2026-12-06 | StockCharts ChartSchool | macd-zero-line-crosses-with-swing-points | MACD Zero Line Crosses With Swing Points | getestet, PF 0,96 / 0,95 (L/S), 1,45 / 1,26 nur Long; Vergleich reines MACD-Nullkreuz 1,17 / 1,02 bzw. 1,89 / 1,55; nicht robust |
 | 2026-12-06 | StockCharts ChartSchool | fabers-sector-rotation-trading-strategy | Faber's Sector Rotation Trading Strategy | getestet, PF 2,17 (9 Sektor-ETFs); Vergleich alle Sektoren mit SPY-Filter 4,73; Zufall 1,89 / 4,10; nicht robust, kein Stop |
+| 2026-12-13 | YouTube | rf_EQvubKlk | – | offen, Transkript-Abruf in dieser Umgebung blockiert |
+| 2026-12-13 | YouTube | 9JEmsSItdt4 | – | offen, Transkript-Abruf in dieser Umgebung blockiert |
+| 2026-12-13 | YouTube | 7JqyrSiQGFI | – | offen, Transkript-Abruf in dieser Umgebung blockiert |
+| 2026-12-13 | YouTube | sUcvpDSsQz0 | – | offen, Transkript-Abruf in dieser Umgebung blockiert |
+| 2026-12-13 | YouTube | QD4SmvOR350 | – | offen, Transkript-Abruf in dieser Umgebung blockiert |
+| 2026-12-13 | TradingView | XZcsLIEW | Mizuki32 – Ichimoku Kinko Hyo: Basic Strategy | getestet, PF 1,22 / 1,05 (L/S), 2,16 / 1,74 nur Long; Vergleich Tenkan/Kijun-Kreuz 1,11 / 1,02 bzw. 1,68 / 1,46; nicht robust, kein Stop |
+| 2026-12-13 | TradingView | tOKp5kg4 | prosum_solutions – Philakone 55 EMA Swing Trading Strategy | getestet, PF 1,24 / 1,08 (L/S), 2,26 / 1,85 nur Long; Vergleich jedes EMA21/55-Kreuz 1,26 / 1,08 bzw. 2,23 / 1,81; nicht robust, kein Stop |
+| 2026-12-13 | TradingView | Gkib6KgL | Gold_D_Roger – Davin's 10/200MA Pullback on SPY Strategy v2.0 | getestet, PF 1,50 / 1,41; Vergleich ohne Dip-Kauf 1,64 / 1,45; nicht robust, Stop 15 % nur auf Schlusskurs |
+| 2026-12-13 | StockCharts ChartSchool | trend-quantification-and-asset-allocation | Trend Quantification and Asset Allocation | getestet, PF 3,94 / 2,81; Vergleich EMA50 über EMA200 4,21 / 3,03; Zufall 5,02 / 3,73; nicht robust, kein Stop |
