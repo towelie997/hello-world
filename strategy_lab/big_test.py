@@ -27,7 +27,8 @@ from . import momentum_filter, robustness
 from .engine import summarize
 from .tradestore import read_trades, write_trades
 from .run_all import RESULTS, VIDEOS
-from .strategies import (ichimoku_mizuki, philakone55, davin_pullback, trend_quant,
+from .strategies import (tk_ema200, mrst_sherwind, pct_above50,
+                         ichimoku_mizuki, philakone55, davin_pullback, trend_quant,
                          keltner_wt, delta_rsi, macd_zero_swing, faber_sectors,
                          bb_breakout_tc, cvr3_vix, last_stochastic, sr_trend,
                          ha_psar, nr7, pre_holiday, tradedots_breakout,
@@ -179,6 +180,12 @@ def jobs_for(U):
         ("Vergleich Davin Pullback", lambda: davin_pullback.run(U, baseline=True)),
         ("TrendQuant", lambda: trend_quant.run(U)),
         ("Vergleich TrendQuant", lambda: trend_quant.run(U, baseline=True)),
+        ("TK EMA200", lambda: tk_ema200.run(U)),
+        ("Vergleich TK EMA200", lambda: tk_ema200.run(U, baseline=True)),
+        ("MRST", lambda: mrst_sherwind.run(U)),
+        ("MRST Long", lambda: mrst_sherwind.run(U, shorts=False)),
+        ("Vergleich MRST", lambda: mrst_sherwind.run(U, baseline=True)),
+        ("Vergleich MRST Long", lambda: mrst_sherwind.run(U, baseline=True, shorts=False)),
     ]
 
 
