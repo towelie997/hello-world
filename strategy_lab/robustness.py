@@ -140,8 +140,11 @@ def analyze(name: str, g: pd.DataFrame, bear: pd.Series, rng, last_year: int) ->
     yearly = {y: profit_factor(v.to_numpy()) for y, v in years if len(v) >= MIN_TRADES_YEAR}
     row["jahre"] = len(yearly)
     row["jahre_pf>1_%"] = round(100 * np.mean([v > 1 for v in yearly.values()]), 0)
-    worst = min(yearly, key=yearly.get)
-    row["schlechtestes_jahr"] = f"{worst} ({yearly[worst]:.2f})"
+    if yearly:
+        worst = min(yearly, key=yearly.get)
+        row["schlechtestes_jahr"] = f"{worst} ({yearly[worst]:.2f})"
+    else:  # zu wenige Trades je Jahr (z. B. Markt-Timing auf 4 ETFs): keine Jahreswertung
+        row["schlechtestes_jahr"] = "–"
 
     recent = (t.dt.year > last_year - RECENT_YEARS).to_numpy()
     recent_years = {y: v for y, v in yearly.items() if y > last_year - RECENT_YEARS}
@@ -149,8 +152,9 @@ def analyze(name: str, g: pd.DataFrame, bear: pd.Series, rng, last_year: int) ->
     row["pf_letzte5"] = round(profit_factor(r[recent]), 2) if recent.sum() >= 10 else math.nan
     row["trades_letzte5"] = int(recent.sum())
     row["jahre_letzte5_pf>1"] = f"{sum(v > 1 for v in recent_years.values())}/{len(recent_years)}"
-    row["jahre_pf>1_gewichtet_%"] = round(
+    row["jahre_pf>1_gewichtet_%"] = (round(
         100 * sum(w for y, w in weights.items() if yearly[y] > 1) / sum(weights.values()), 0)
+        if weights else math.nan)
     pf5 = row["pf_letzte5"]
     row["hinweis_letzte5"] = ("zuletzt schwächer" if not math.isnan(pf5)
                               and (pf5 <= 1 or pf5 < RECENT_WARN_RATIO * row["pf"]) else "")
